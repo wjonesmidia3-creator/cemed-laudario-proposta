@@ -16,34 +16,36 @@
   "resumo": {
     "eyebrow": "Report semanal · todas as marcas",
     "manchete": [
-      "Black Friday: leilão *mais caro*.",
-      "CEMED e Luisa puxam os destaques."
+      "Black Friday: mesmo gasto, *menos conversas*.",
+      "Destaques: CEMED no Google e Luisa no Meta."
     ],
     "subtitulo": "Resultados de **anúncios Meta, Google Ads, Instagram e Facebook** das 9 marcas do Grupo Opera, comparando a semana de 22 a 28/11 com a semana anterior.",
     "destaque": {
       "numero": "+57%",
       "rotulo": "conversões",
-      "titulo": "Google Ads do *CEMED* teve a melhor semana: *69 conversões*.",
-      "texto": "Custo por conversão caiu de R$ 17,15 para R$ 13,49. Do outro lado, a Luisa Alves Tattoo fechou 72 conversas a R$ 4,85, o menor custo do grupo."
+      "titulo": "Google Ads do *CEMED* fez *69 conversões*, o maior volume desde setembro.",
+      "texto": "Custo por conversão caiu de R$ 17,15 para R$ 13,49. No Meta, a Luisa Alves Tattoo teve o menor custo do grupo (72 conversas a R$ 4,85), mas abaixo das 86 conversas da semana anterior."
     },
     "proximos": [
       {
         "titulo": "Reativar Meta do CEMED",
-        "texto": "Anúncios parados desde 09/11. O Google mostra demanda (69 conversões na semana)."
+        "texto": "Anúncios parados desde 09/11, sem motivo registrado. O Google mostra demanda (69 conversões na semana). Checar pagamento, saldo e data de término das campanhas."
       },
       {
-        "titulo": "Revisar criativos da Sanrire",
-        "texto": "Mesmo investimento, metade das conversas. Testar novos criativos e públicos na CA 03."
+        "titulo": "Revisar campanhas da Sanrire",
+        "texto": "Mesmo investimento, metade das conversas (36 para 18). Os cliques quase não caíram (279 para 260), mas só 6,9% viraram conversa, contra 12,9% antes. Revisar o caminho do clique à conversa na CA 03."
       },
       {
         "titulo": "Responder avaliações da Trait",
-        "texto": "5 avaliações novas no Google, nenhuma respondida. Resposta rápida pesa no ranqueamento local."
+        "texto": "21 avaliações no Google sem resposta desde 01/10 (nota média 4,9). Responder as pendentes e criar uma rotina semanal."
       },
       {
         "titulo": "Fechar lacunas no Reportei",
-        "texto": "Reconectar Instagram da Sanrire e Facebook de Fiorini e Trait; conectar Instagram de CEMED, Dreisson e Fiorini."
+        "texto": "Conectar a conta de anúncios Meta da All Star e o Instagram de CEMED, Dreisson e Fiorini; reconectar Instagram da Sanrire e Facebook de Fiorini e Trait."
       }
-    ]
+    ],
+    "panorama": "Isso explica só parte da queda: as 7 marcas com Meta ativo mantiveram o investimento e todas tiveram menos conversas (281 contra 393, −28,5%). As conversas por mil impressões caíram de 1,44 para 1,14, e em Dreisson, EGO e Luisa o CPM ficou estável ou caiu.",
+    "nota_panorama": "Alcance do Instagram inclui anúncios quando há campanhas rodando no perfil (EGO, Luisa e Trait)."
   },
   "marcas": {
     "all_star": {
@@ -66,7 +68,7 @@
             0,
             null
           ],
-          "obs": "Conta conectada em 19/11, ainda sem impressões."
+          "obs": "Conta conectada em 19/11, sem impressões desde então."
         }
       ],
       "instagram": {
@@ -89,12 +91,13 @@
         "novos_seguidores": [
           10,
           8
-        ]
+        ],
+        "obs": "sem anúncios no perfil desde 14/11, então os números desta semana são orgânicos."
       },
-      "leitura": "Alcance do Instagram subiu 30% e o perfil ganhou 10 seguidores. As visualizações caíram porque a semana anterior teve um conteúdo fora da curva (36,9 mil views).",
+      "leitura": "Alcance do Instagram subiu 30% e o perfil ganhou 10 seguidores. As visualizações caíram 71%, mas a semana anterior foi atípica: 33,1 mil views entre 18 e 21/11, sem nenhum post daquela semana acima de mil. O Reel de 22/11 já soma 62,5 mil visualizações, o mais visto do perfil desde outubro.",
       "atencao": [
-        "Google Ads conectado, mas sem campanha rodando.",
-        "Sem conta de Meta Ads conectada no Reportei."
+        "Google Ads conectado em 19/11, sem campanha rodando.",
+        "Anúncios Meta rodaram neste Instagram até 14/11 por uma conta não conectada ao Reportei: conectar para o investimento entrar no report."
       ]
     },
     "cemed": {
@@ -130,12 +133,13 @@
           "impressoes": [
             3126,
             3034
-          ]
+          ],
+          "nota": "conversões = ação “Contato” (68) + 1 ligação pelo anúncio. Campanhas rodam de segunda a sexta."
         }
       ],
-      "leitura": "Melhor semana do Google Ads: 69 conversões (+57%) e custo por conversão caindo de R$ 17,15 para R$ 13,49, com 23% a mais de investimento.",
+      "leitura": "Maior volume semanal de conversões no Google desde setembro: 69 (+57%), com custo por conversão caindo de R$ 17,15 para R$ 13,49 e 23% a mais de investimento.",
       "atencao": [
-        "Meta Ads parado desde 09/11.",
+        "Meta Ads parado desde 09/11 (último gasto: R$ 4,72).",
         "Instagram não conectado no Reportei."
       ]
     },
@@ -185,11 +189,13 @@
         "novos_seguidores": [
           5,
           1
-        ]
+        ],
+        "obs": "alcance 100% orgânico (nenhum anúncio atribuído ao perfil)."
       },
-      "leitura": "63 conversas a R$ 11,65 cada, o segundo menor custo do grupo. O volume caiu 36% com o mesmo investimento, num leilão mais caro (CPM +18%).",
+      "leitura": "63 conversas a R$ 11,65 cada, o segundo menor custo do grupo. Com o mesmo investimento, o volume caiu 36%: a campanha [OZ] [PROTOCOLO] foi de 47 para 24 conversas e a [OZ] [DEPOIMENTOS] [NOVA], de 19 para 9.",
       "atencao": [
-        "Alcance orgânico do Instagram caiu 35%: retomar frequência de posts."
+        "Custo por conversa subiu 56% (R$ 7,48 para R$ 11,65).",
+        "Alcance do Instagram caiu 35% com o mesmo volume de stories: rever o conteúdo dos stories."
       ]
     },
     "dreisson": {
@@ -215,11 +221,13 @@
           "impressoes": [
             17636,
             17795
-          ]
+          ],
+          "nota": "inclui R$ 69,90 por semana da campanha de Seguidores (291 visitas ao perfil). Só nas campanhas de WhatsApp: R$ 24,66 por conversa (antes R$ 19,02). A semana anterior teve 6 dias de veiculação."
         }
       ],
-      "leitura": "Semana estável em entrega (CPM praticamente igual), com 17 conversas a R$ 28,78. O custo por conversa subiu 30%.",
+      "leitura": "Investimento igual ao da semana anterior (R$ 489), com 17 conversas a R$ 28,78 (+30%). A queda veio da campanha CARROSSEL (16 para 8 conversas); a de REELS subiu de 6 para 9.",
       "atencao": [
+        "Gasto diário caiu todos os dias, de R$ 92,14 (22/11) para R$ 43,17 (28/11): checar orçamento, saldo e limite da conta.",
         "Instagram não conectado no Reportei."
       ]
     },
@@ -246,7 +254,8 @@
           "impressoes": [
             28818,
             29587
-          ]
+          ],
+          "nota": "36% do investimento (R$ 349,72) foi para uma campanha de tráfego (cliques no link). Só nas campanhas de mensagem: 25 conversas a R$ 25,02 (antes 34 a R$ 19,23)."
         }
       ],
       "google_ads": [
@@ -290,7 +299,8 @@
         "novos_seguidores": [
           23,
           2
-        ]
+        ],
+        "obs": "alcance inclui anúncios (7,4 mil pessoas alcançadas por anúncios na semana)."
       },
       "facebook": {
         "alcance": [
@@ -302,9 +312,10 @@
           26086
         ]
       },
-      "leitura": "Instagram ganhou 23 seguidores na semana (contra 2 na anterior). Nos anúncios, 38 conversas a R$ 25,66; volume 28% menor com investimento igual.",
+      "leitura": "Instagram ganhou 23 seguidores (contra 2). Nos anúncios, 38 conversas a R$ 25,66, 28% a menos com o mesmo investimento: a campanha Sorriso 2027 (WhatsApp) caiu de 16 para 3 conversas com o mesmo gasto.",
       "atencao": [
-        "Google Ads com entrega mínima (242 impressões, R$ 12,81): rever orçamento e palavras-chave."
+        "Custo por conversa subiu 37% (R$ 18,71 para R$ 25,66).",
+        "Google Ads quase sem entrega (1 clique) e sem conversões nas duas semanas: rever orçamento e conversões."
       ]
     },
     "fiorini": {
@@ -352,13 +363,14 @@
             0,
             null
           ],
-          "obs": "Conta conectada, sem impressões nas duas semanas."
+          "obs": "Sem veiculação desde 02/11 (R$ 1.176 entre 01/10 e 02/11)."
         }
       ],
-      "leitura": "Maior alcance do grupo em anúncios (26,7 mil pessoas). 45 conversas a R$ 34,77, com custo por conversa 45% maior que na semana anterior.",
+      "leitura": "Maior alcance do grupo em anúncios (26,7 mil pessoas, 16% menos que na semana anterior). 45 conversas a R$ 34,77 (+45%): a campanha PROTOCOLO, com 40% do investimento, caiu de 16 para 10 conversas; a de Black Friday foi a mais eficiente (14 a R$ 24,95).",
       "atencao": [
-        "Custo por conversa subiu de R$ 24,00 para R$ 34,77.",
-        "Página do Facebook desconectada; Instagram não conectado."
+        "Campanha GO_CONTRATE-SE gerou 8 das 45 conversas: confirmar se é recrutamento (sem ela, R$ 40,62 por conversa).",
+        "Google Ads parado desde 02/11.",
+        "Página do Facebook desconectada desde julho; Instagram não conectado."
       ]
     },
     "sanrire": {
@@ -428,27 +440,43 @@
         "visualizacoes": [
           48154,
           51126
-        ]
+        ],
+        "obs": "Facebook: números da página “Sanrire” (a página “Instituto Sanrire” não teve alcance)."
       },
       "youtube": {
         "visualizacoes": [
           6381,
-          8639
-        ]
+          5718
+        ],
+        "obs": "YouTube: dados só até 26/11, então a comparação é de 22 a 26/11 contra 15 a 19/11."
       },
-      "leitura": "Maior investimento do grupo (R$ 3,6 mil somando Meta e Google). Conversas no Meta caíram pela metade com o mesmo orçamento e o custo por conversa dobrou para R$ 115,17.",
+      "leitura": "Maior investimento do grupo (R$ 3,6 mil em Meta e Google). No Meta, metade das conversas com o mesmo orçamento e custo por conversa dobrado (R$ 115,17): os cliques quase não mudaram, mas só 6,9% viraram conversa, contra 12,9% antes.",
       "atencao": [
         "Custo por conversa no Meta dobrou (R$ 57,43 para R$ 115,17).",
-        "Conversões no Google caíram 38%.",
-        "Integração do Instagram inativa: reconectar no Reportei."
-      ]
+        "Conversões no Google caíram 38% (45 para 28) com 12% menos investimento.",
+        "Instagram desconectado: reconectar no Reportei."
+      ],
+      "instagram": {
+        "alcance": null,
+        "visualizacoes": null,
+        "visitas_perfil": null,
+        "seguidores": [
+          7335,
+          7294
+        ],
+        "novos_seguidores": [
+          41,
+          54
+        ],
+        "obs": "integração inativa, alcance e visualizações indisponíveis."
+      }
     },
     "luisa": {
       "meta_ads": [
         {
           "conta": "LA Tattoo",
           "investimento": [
-            349.03,
+            349.04,
             349.64
           ],
           "conversas": [
@@ -478,7 +506,7 @@
             0,
             0
           ],
-          "obs": "Sem veiculação nas duas semanas."
+          "obs": "Sem veiculação desde 31/10; campanhas migraram para a conta LA Tattoo em 09/11."
         }
       ],
       "instagram": {
@@ -501,7 +529,8 @@
         "novos_seguidores": [
           20,
           15
-        ]
+        ],
+        "obs": "alcance inclui anúncios (7,1 mil pessoas alcançadas por anúncios, contra 5,8 mil antes)."
       },
       "facebook": {
         "alcance": [
@@ -513,8 +542,11 @@
           10270
         ]
       },
-      "leitura": "Destaque da semana: 72 conversas a R$ 4,85, o menor custo do grupo. No Instagram, alcance +31%, visualizações +50% e 20 novos seguidores.",
-      "atencao": []
+      "leitura": "Menor custo por conversa do grupo: 72 conversas a R$ 4,85. Mas, com o mesmo investimento, foram 16% menos conversas que na semana anterior (86 a R$ 4,07), e os cliques no link caíram 47,5% mesmo com CPM menor.",
+      "atencao": [
+        "Cliques no link caíram 47,5% (381 para 200) com CPM menor: revisar criativo e oferta.",
+        "Página do Facebook: alcance −29% e visualizações −32%."
+      ]
     },
     "trait": {
       "meta_ads": [
@@ -561,7 +593,7 @@
             0,
             null
           ],
-          "obs": "Conta conectada, sem impressões nas duas semanas."
+          "obs": "Sem veiculação desde 07/11 (R$ 382 na semana de 01 a 07/11)."
         }
       ],
       "instagram": {
@@ -584,7 +616,8 @@
         "novos_seguidores": [
           1,
           11
-        ]
+        ],
+        "obs": "alcance inclui anúncios (7,5 mil pessoas alcançadas por anúncios na semana)."
       },
       "google_meu_negocio": {
         "avaliacoes": [
@@ -604,10 +637,11 @@
           64
         ]
       },
-      "leitura": "Conversas se mantiveram (28 contra 31) mesmo com CPM 26% mais alto. No Google Meu Negócio, 5 novas avaliações com nota média 4,8.",
+      "leitura": "Conversas caíram 10% (31 para 28) com o mesmo investimento, e o custo por conversa subiu 11% (R$ 25,83 para R$ 28,70), com CPM 26% mais alto. No Google Meu Negócio, 5 novas avaliações com nota média 4,8.",
       "atencao": [
-        "5 avaliações no Google sem resposta (taxa de resposta 0%).",
-        "Página do Facebook desconectada."
+        "21 avaliações no Google sem resposta desde 01/10 (taxa de resposta 0%).",
+        "Google Ads parado desde 07/11.",
+        "Página do Facebook desconectada desde julho."
       ]
     }
   },

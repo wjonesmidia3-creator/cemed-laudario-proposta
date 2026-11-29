@@ -83,8 +83,10 @@ function agregaMeta(contas) {
   const impr = somaPar(contas, 'impressoes');
   const ativo = (spend[0] || 0) > 0 || (spend[1] || 0) > 0;
   const obs = contas.filter((c) => c.obs).map((c) => ({ conta: c.conta, obs: c.obs }));
+  const notas = contas.filter((c) => c.nota).map((c) => c.nota);
   return {
     ativo,
+    notas,
     spend,
     conv,
     cliques,
@@ -104,7 +106,8 @@ function agregaGoogle(contas) {
   const impr = somaPar(contas, 'impressoes');
   const ativo = (impr[0] || 0) > 0 || (spend[0] || 0) > 0 || (impr[1] || 0) > 0;
   const obs = contas.filter((c) => c.obs).map((c) => ({ conta: c.conta, obs: c.obs }));
-  return { ativo, spend, conv, cliques, impr, cpconv: razaoPar(spend, conv), obs };
+  const notas = contas.filter((c) => c.nota).map((c) => c.nota);
+  return { ativo, spend, conv, cliques, impr, cpconv: razaoPar(spend, conv), obs, notas };
 }
 
 const marcas = grupo.marcas.map((cfg) => {
@@ -212,8 +215,6 @@ function cardGoogle(g) {
   </div>`;
 }
 
-// nota curta dentro do card (ex.: "dados até 26/11", "alcance inclui anúncios")
-const nota = (bloco) => (bloco && bloco.obs ? `<div class="card-note">${esc(bloco.obs)}</div>` : '');
 
 function cardInstagram(ig) {
   if (!ig) return null;
@@ -226,7 +227,6 @@ function cardInstagram(ig) {
     ${semInsights ? '' : linha('Visitas ao perfil', ig.visitas_perfil, int, 'bom')}
     ${linha('Novos seguidores', novos, fmtNovos, 'bom')}
     ${semInsights ? linha('Seguidores', ig.seguidores, int, 'bom') : ''}
-    ${nota(ig)}
     ${semInsights ? '' : `<div class="card-note">${int(v0(ig.seguidores))} seguidores no total</div>`}
   </div>`;
 }
@@ -251,18 +251,24 @@ function cardOrganicos(d) {
       ${linha('Visualizações', g.visualizacoes, int, 'bom')}`);
   }
   if (!blocos.length) return null;
-  const notas = [d.facebook, d.youtube, d.google_meu_negocio].map(nota).join('');
-  return `<div class="card"><div class="card-h"><span class="ch-dot org"></span>Outros canais</div>${blocos.join('')}${notas}</div>`;
+  return `<div class="card"><div class="card-h"><span class="ch-dot org"></span>Outros canais</div>${blocos.join('')}</div>`;
 }
 
 function blocoMarca(m, indice) {
   const cards = [cardMeta(m.meta), cardGoogle(m.google), cardInstagram(m.d.instagram), cardOrganicos(m.d)].filter(Boolean);
   const colunas = cards.map((c) => (c.startsWith('<div class="card off"') ? '0.72fr' : '1fr')).join(' ');
   const atencao = m.d.atencao || [];
-  const notas = [m.meta, m.google]
-    .filter((x) => x && x.ativo)
-    .flatMap((x) => x.obs)
-    .map((o) => `${o.conta}: ${o.obs}`);
+  const ativos = (x) => x && x.ativo;
+  const notas = [
+    ...(ativos(m.meta) ? m.meta.notas.map((n) => `Meta: ${n}`) : []),
+    ...(ativos(m.meta) ? m.meta.obs.map((o) => `Meta (${o.conta}): ${o.obs}`) : []),
+    ...(ativos(m.google) ? m.google.notas.map((n) => `Google: ${n}`) : []),
+    ...(ativos(m.google) ? m.google.obs.map((o) => `Google (${o.conta}): ${o.obs}`) : []),
+    ...(m.d.instagram && m.d.instagram.obs ? [`Instagram: ${m.d.instagram.obs}`] : []),
+    ...(m.d.facebook && m.d.facebook.obs ? [m.d.facebook.obs] : []),
+    ...(m.d.youtube && m.d.youtube.obs ? [m.d.youtube.obs] : []),
+    ...(m.d.google_meu_negocio && m.d.google_meu_negocio.obs ? [m.d.google_meu_negocio.obs] : []),
+  ];
   return `<section class="brand">
     <div class="brand-h">
       <div>
@@ -277,13 +283,14 @@ function blocoMarca(m, indice) {
     </div>
     <p class="leitura">${rich(m.d.leitura || '')}</p>
     <div class="cards" style="grid-template-columns:${colunas}">${cards.join('')}</div>
-    ${
-      atencao.length || notas.length
-        ? `<div class="atencao">${atencao.length ? '<span class="at-tag">Atenção</span>' : ''}${atencao
-            .map((a) => `<span class="at-item">${esc(a)}</span>`)
-            .join('')}${notas.map((n) => `<span class="at-note">${esc(n)}</span>`).join('')}</div>`
-        : ''
-    }
+    <div class="brand-foot">
+      ${notas.length ? `<div class="notas"><span class="nt-tag">Notas</span>${notas.map(esc).join(' · ')}</div>` : ''}
+      ${
+        atencao.length
+          ? `<div class="atencao"><span class="at-tag">Atenção</span>${atencao.map((a) => `<span class="at-item">${esc(a)}</span>`).join('')}</div>`
+          : ''
+      }
+    </div>
   </section>`;
 }
 
@@ -398,7 +405,7 @@ function panorama() {
       </div>
       ${barras}
     </div>
-    <div class="fonte">Fonte: ${esc(dados.fonte)}. Coletado em ${dataBR(dados.coletado_em)}/${dados.coletado_em.slice(0, 4)}${dados.nota_coleta ? ` (${esc(dados.nota_coleta)})` : ''}. Setas verdes indicam melhora e vermelhas, piora (em custos, cair é melhora). Investimento sem cor: variação apenas informativa.</div>
+    <div class="fonte">Fonte: ${esc(dados.fonte)}. Coletado em ${dataBR(dados.coletado_em)}/${dados.coletado_em.slice(0, 4)}${dados.nota_coleta ? ` (${esc(dados.nota_coleta)})` : ''}. Setas verdes indicam melhora e vermelhas, piora (em custos, cair é melhora). Investimento sem cor: variação apenas informativa.${R.nota_panorama ? ' ' + esc(R.nota_panorama) : ''}</div>
     ${rodape()}
   </div>`;
 }
@@ -550,8 +557,11 @@ table.pan{width:100%;border-collapse:collapse;font-size:8pt}
 
 /* blocos de marca */
 .brands{display:flex;flex-direction:column;gap:5mm;margin-top:5mm}
-.brand{border:1px solid var(--line);border-radius:14px;padding:5mm 5.5mm 4.5mm;height:119mm;display:flex;flex-direction:column}
-.sec-h.compact + .brands .brand{height:114mm}
+.brand{border:1px solid var(--line);border-radius:14px;padding:4.5mm 5.5mm 4mm;height:124mm;display:flex;flex-direction:column}
+.sec-h.compact + .brands .brand{height:119mm}
+.brand-foot{margin-top:auto;padding-top:2.5mm;display:flex;flex-direction:column;gap:1.8mm}
+.notas{font-size:6.6pt;line-height:1.45;color:var(--muted)}
+.nt-tag{font-family:'Sora',sans-serif;font-size:5.8pt;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:var(--navy);margin-right:6px}
 .brand-h{display:flex;justify-content:space-between;align-items:flex-start}
 .brand-h>div:first-child{display:flex;align-items:baseline;gap:3mm;flex-wrap:wrap}
 .brand-idx{font-size:9pt;font-weight:800;color:var(--orange)}
@@ -561,8 +571,8 @@ table.pan{width:100%;border-collapse:collapse;font-size:8pt}
 .brand-kpis>div{display:flex;flex-direction:column;align-items:flex-end}
 .k-lbl{font-family:'Sora',sans-serif;font-size:6pt;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
 .k-val{font-size:13pt;font-weight:800;color:var(--navy);line-height:1.2}
-.leitura{font-size:8.5pt;line-height:1.5;margin:3mm 0 3.5mm;padding-left:3mm;border-left:3px solid var(--orange);color:#26325e}
-.cards{display:grid;gap:3mm;flex:1;min-height:0;align-items:stretch}
+.leitura{font-size:8.3pt;line-height:1.45;margin:2.5mm 0 3mm;padding-left:3mm;border-left:3px solid var(--orange);color:#26325e}
+.cards{display:grid;gap:3mm;flex:none;align-items:stretch}
 .cards.cols-1{grid-template-columns:1fr}
 .cards.cols-2{grid-template-columns:repeat(2,1fr)}
 .cards.cols-3{grid-template-columns:repeat(3,1fr)}
@@ -586,13 +596,13 @@ table.pan{width:100%;border-collapse:collapse;font-size:8pt}
 .card.off{background:#fff;border:1.5px dashed #d3d9ea}
 .off-msg{font-family:'Poppins',sans-serif;font-weight:700;font-size:9.5pt;color:#8a93b6;margin-top:2mm}
 .off-obs{font-size:7pt;color:var(--muted);margin-top:1.5mm;line-height:1.4}
-.atencao{margin-top:3mm;display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.atencao{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
 .at-tag{font-family:'Sora',sans-serif;font-size:6pt;letter-spacing:.18em;text-transform:uppercase;font-weight:700;color:#fff;background:var(--orange);padding:2px 7px;border-radius:4px}
-.at-item{font-size:7pt;color:#7a2a0f;background:#fff1e8;padding:2px 7px;border-radius:4px}
+.at-item{font-size:6.8pt;color:#7a2a0f;background:#fff1e8;padding:1.5px 7px;border-radius:4px;line-height:1.4}
 .at-note{font-size:6.5pt;color:var(--muted);background:var(--soft);padding:2px 7px;border-radius:4px}
 
 /* próximos passos */
-.next{height:119mm;border-radius:14px;background:linear-gradient(150deg,#0d2f9c,var(--navy-3));color:#fff;padding:6mm 6mm 5mm;display:flex;flex-direction:column}
+.next{height:124mm;border-radius:14px;background:linear-gradient(150deg,#0d2f9c,var(--navy-3));color:#fff;padding:6mm 6mm 5mm;display:flex;flex-direction:column}
 .next .eyebrow .num{color:var(--orange-2)}
 .next .eyebrow{color:#fff}
 .next h2{font-size:15pt;font-weight:800;margin:2mm 0 4mm}

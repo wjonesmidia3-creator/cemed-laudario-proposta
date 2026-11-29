@@ -34,6 +34,28 @@ Requer Node 18+ e Playwright com Chromium. As fontes (Poppins, Inter, Sora) são
 
 Ao entrar uma marca nova ou conectar uma conta, atualizar só o `grupo_opera.json`. O PDF passa a incluir a marca automaticamente.
 
+## Campos do arquivo da semana
+
+- Cada métrica é `[semana atual, semana anterior]`; `null` = sem dado.
+- `leitura`: texto curto da marca. `atencao`: alertas (fundo laranja).
+- `obs` numa conta de anúncios: status da conta (ex.: "Sem veiculação desde 02/11"). Aparece no card quando a conta não rodou, ou na linha "Notas" quando é uma conta secundária.
+- `nota` numa conta de anúncios e `obs` em `instagram`, `facebook`, `youtube`: contexto que aparece na linha "Notas" da marca.
+- Instagram com integração inativa: deixe `alcance`, `visualizacoes` e `visitas_perfil` como `null`; o card mostra só seguidores.
+- `resumo`: capa (`manchete`, `subtitulo`, `destaque`), texto do panorama (`panorama`, `nota_panorama`) e `proximos`.
+
+## Checklist antes de enviar
+
+Itens que a auditoria da semana de 22 a 28/11 mostrou que fazem diferença:
+
+1. Puxar cada conta pelo ID da integração (`get_metrics_data`). O `compare_periods` por projeto lê só uma conta quando há duas do mesmo tipo (aconteceu na Luisa).
+2. Conferir se a semana atual está completa em cada canal. O YouTube costuma chegar com 2 dias de atraso; nesse caso, comparar os mesmos dias.
+3. O alcance do Instagram inclui anúncios. Em perfis com campanha rodando, dizer isso na nota e não tratar a alta como orgânica.
+4. Custo por conversa usa o investimento total da conta. Se houver campanha que não é de mensagem (tráfego, seguidores), registrar na `nota` o custo só das campanhas de mensagem.
+5. Para quedas grandes, abrir a tabela por campanha e citar a campanha que puxou a variação.
+6. Contas paradas: buscar a data do último gasto (`spend_by_date` ou custo diário) e escrever "sem veiculação desde dd/mm".
+7. Conferir o que conta como conversão no Google Ads (`gads:custom_conversion_actions`), porque varia entre as contas.
+8. Toda afirmação de ranking ("menor custo do grupo") ou de causa precisa de número que a sustente.
+
 ## Como ler as métricas
 
 - **Conversas**: conversas por mensagem (WhatsApp, Direct, Messenger) iniciadas a partir dos anúncios Meta (janela de 7 dias).
