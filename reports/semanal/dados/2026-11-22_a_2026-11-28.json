@@ -1,0 +1,614 @@
+{
+  "semana": {
+    "atual": {
+      "inicio": "2026-11-22",
+      "fim": "2026-11-28"
+    },
+    "anterior": {
+      "inicio": "2026-11-15",
+      "fim": "2026-11-21"
+    },
+    "contexto": "Semana da Black Friday (27/11)."
+  },
+  "coletado_em": "2026-11-29",
+  "fonte": "Reportei (Meta Ads, Google Ads, Instagram Business, Página do Facebook, YouTube, Google Meu Negócio)",
+  "formato_valores": "Cada métrica é [semana atual, semana anterior]. null = sem dado no período.",
+  "resumo": {
+    "eyebrow": "Report semanal · todas as marcas",
+    "manchete": [
+      "Black Friday: leilão *mais caro*.",
+      "CEMED e Luisa puxam os destaques."
+    ],
+    "subtitulo": "Resultados de **anúncios Meta, Google Ads, Instagram e Facebook** das 9 marcas do Grupo Opera, comparando a semana de 22 a 28/11 com a semana anterior.",
+    "destaque": {
+      "numero": "+57%",
+      "rotulo": "conversões",
+      "titulo": "Google Ads do *CEMED* teve a melhor semana: *69 conversões*.",
+      "texto": "Custo por conversão caiu de R$ 17,15 para R$ 13,49. Do outro lado, a Luisa Alves Tattoo fechou 72 conversas a R$ 4,85, o menor custo do grupo."
+    },
+    "proximos": [
+      {
+        "titulo": "Reativar Meta do CEMED",
+        "texto": "Anúncios parados desde 09/11. O Google mostra demanda (69 conversões na semana)."
+      },
+      {
+        "titulo": "Revisar criativos da Sanrire",
+        "texto": "Mesmo investimento, metade das conversas. Testar novos criativos e públicos na CA 03."
+      },
+      {
+        "titulo": "Responder avaliações da Trait",
+        "texto": "5 avaliações novas no Google, nenhuma respondida. Resposta rápida pesa no ranqueamento local."
+      },
+      {
+        "titulo": "Fechar lacunas no Reportei",
+        "texto": "Reconectar Instagram da Sanrire e Facebook de Fiorini e Trait; conectar Instagram de CEMED, Dreisson e Fiorini."
+      }
+    ]
+  },
+  "marcas": {
+    "all_star": {
+      "google_ads": [
+        {
+          "conta": "Google Ads 3912700158",
+          "investimento": [
+            0,
+            null
+          ],
+          "conversoes": [
+            0,
+            null
+          ],
+          "cliques": [
+            0,
+            null
+          ],
+          "impressoes": [
+            0,
+            null
+          ],
+          "obs": "Conta conectada em 19/11, ainda sem impressões."
+        }
+      ],
+      "instagram": {
+        "alcance": [
+          4661,
+          3579
+        ],
+        "visualizacoes": [
+          10708,
+          36884
+        ],
+        "visitas_perfil": [
+          225,
+          283
+        ],
+        "seguidores": [
+          946,
+          936
+        ],
+        "novos_seguidores": [
+          10,
+          8
+        ]
+      },
+      "leitura": "Alcance do Instagram subiu 30% e o perfil ganhou 10 seguidores. As visualizações caíram porque a semana anterior teve um conteúdo fora da curva (36,9 mil views).",
+      "atencao": [
+        "Google Ads conectado, mas sem campanha rodando.",
+        "Sem conta de Meta Ads conectada no Reportei."
+      ]
+    },
+    "cemed": {
+      "meta_ads": [
+        {
+          "conta": "CEMED - Mirassol",
+          "investimento": [
+            0,
+            0
+          ],
+          "conversas": [
+            0,
+            0
+          ],
+          "obs": "Sem veiculação desde 09/11 (último gasto: R$ 4,72)."
+        }
+      ],
+      "google_ads": [
+        {
+          "conta": "CEMED - Mirassol",
+          "investimento": [
+            930.633276,
+            754.584525
+          ],
+          "conversoes": [
+            68.998749,
+            44.001251
+          ],
+          "cliques": [
+            281,
+            299
+          ],
+          "impressoes": [
+            3126,
+            3034
+          ]
+        }
+      ],
+      "leitura": "Melhor semana do Google Ads: 69 conversões (+57%) e custo por conversão caindo de R$ 17,15 para R$ 13,49, com 23% a mais de investimento.",
+      "atencao": [
+        "Meta Ads parado desde 09/11.",
+        "Instagram não conectado no Reportei."
+      ]
+    },
+    "dplacido": {
+      "meta_ads": [
+        {
+          "conta": "D`Placido Odonto - Principal",
+          "investimento": [
+            733.77,
+            733.05
+          ],
+          "conversas": [
+            63,
+            98
+          ],
+          "cliques_link": [
+            272,
+            356
+          ],
+          "alcance": [
+            12279,
+            14180
+          ],
+          "impressoes": [
+            20130,
+            23633
+          ]
+        }
+      ],
+      "instagram": {
+        "alcance": [
+          1678,
+          2587
+        ],
+        "visualizacoes": [
+          6155,
+          8152
+        ],
+        "visitas_perfil": [
+          91,
+          109
+        ],
+        "seguidores": [
+          2265,
+          2260
+        ],
+        "novos_seguidores": [
+          5,
+          1
+        ]
+      },
+      "leitura": "63 conversas a R$ 11,65 cada, o segundo menor custo do grupo. O volume caiu 36% com o mesmo investimento, num leilão mais caro (CPM +18%).",
+      "atencao": [
+        "Alcance orgânico do Instagram caiu 35%: retomar frequência de posts."
+      ]
+    },
+    "dreisson": {
+      "meta_ads": [
+        {
+          "conta": "CA - DREISSON VIVO IMÓVEIS",
+          "investimento": [
+            489.18,
+            488.23
+          ],
+          "conversas": [
+            17,
+            22
+          ],
+          "cliques_link": [
+            500,
+            522
+          ],
+          "alcance": [
+            8207,
+            8688
+          ],
+          "impressoes": [
+            17636,
+            17795
+          ]
+        }
+      ],
+      "leitura": "Semana estável em entrega (CPM praticamente igual), com 17 conversas a R$ 28,78. O custo por conversa subiu 30%.",
+      "atencao": [
+        "Instagram não conectado no Reportei."
+      ]
+    },
+    "ego": {
+      "meta_ads": [
+        {
+          "conta": "Clínica EGO - 01",
+          "investimento": [
+            975.2,
+            991.44
+          ],
+          "conversas": [
+            38,
+            53
+          ],
+          "cliques_link": [
+            1010,
+            1047
+          ],
+          "alcance": [
+            16512,
+            17878
+          ],
+          "impressoes": [
+            28818,
+            29587
+          ]
+        }
+      ],
+      "google_ads": [
+        {
+          "conta": "Odontologia - EGO",
+          "investimento": [
+            12.81,
+            7.47
+          ],
+          "conversoes": [
+            0,
+            0
+          ],
+          "cliques": [
+            1,
+            3
+          ],
+          "impressoes": [
+            242,
+            209
+          ]
+        }
+      ],
+      "instagram": {
+        "alcance": [
+          9876,
+          10515
+        ],
+        "visualizacoes": [
+          14482,
+          14496
+        ],
+        "visitas_perfil": [
+          68,
+          66
+        ],
+        "seguidores": [
+          1137,
+          1114
+        ],
+        "novos_seguidores": [
+          23,
+          2
+        ]
+      },
+      "facebook": {
+        "alcance": [
+          19332,
+          20196
+        ],
+        "visualizacoes": [
+          24254,
+          26086
+        ]
+      },
+      "leitura": "Instagram ganhou 23 seguidores na semana (contra 2 na anterior). Nos anúncios, 38 conversas a R$ 25,66; volume 28% menor com investimento igual.",
+      "atencao": [
+        "Google Ads com entrega mínima (242 impressões, R$ 12,81): rever orçamento e palavras-chave."
+      ]
+    },
+    "fiorini": {
+      "meta_ads": [
+        {
+          "conta": "[ID-088] Fiorini Odontologia - Pix",
+          "investimento": [
+            1564.73,
+            1607.98
+          ],
+          "conversas": [
+            45,
+            67
+          ],
+          "cliques_link": [
+            311,
+            413
+          ],
+          "alcance": [
+            26661,
+            31832
+          ],
+          "impressoes": [
+            93905,
+            102288
+          ]
+        }
+      ],
+      "google_ads": [
+        {
+          "conta": "Fiorini Odonto",
+          "investimento": [
+            0,
+            null
+          ],
+          "conversoes": [
+            0,
+            null
+          ],
+          "cliques": [
+            0,
+            null
+          ],
+          "impressoes": [
+            0,
+            null
+          ],
+          "obs": "Conta conectada, sem impressões nas duas semanas."
+        }
+      ],
+      "leitura": "Maior alcance do grupo em anúncios (26,7 mil pessoas). 45 conversas a R$ 34,77, com custo por conversa 45% maior que na semana anterior.",
+      "atencao": [
+        "Custo por conversa subiu de R$ 24,00 para R$ 34,77.",
+        "Página do Facebook desconectada; Instagram não conectado."
+      ]
+    },
+    "sanrire": {
+      "meta_ads": [
+        {
+          "conta": "CA 03 - SANRIRE",
+          "investimento": [
+            2073.1,
+            2067.54
+          ],
+          "conversas": [
+            18,
+            36
+          ],
+          "cliques_link": [
+            260,
+            279
+          ],
+          "alcance": [
+            19647,
+            21747
+          ],
+          "impressoes": [
+            35397,
+            39071
+          ]
+        },
+        {
+          "conta": "CONTA DE ANÚNCIO 02 - SANRIRE",
+          "investimento": [
+            0,
+            0
+          ],
+          "conversas": [
+            0,
+            0
+          ],
+          "obs": "Sem veiculação nas duas semanas."
+        }
+      ],
+      "google_ads": [
+        {
+          "conta": "Dra. Ingrid Aquino",
+          "investimento": [
+            1563.438326,
+            1781.063331
+          ],
+          "conversoes": [
+            27.999758,
+            44.998375
+          ],
+          "cliques": [
+            3648,
+            5127
+          ],
+          "impressoes": [
+            161393,
+            201337
+          ]
+        }
+      ],
+      "facebook": {
+        "alcance": [
+          38210,
+          39807
+        ],
+        "visualizacoes": [
+          48154,
+          51126
+        ]
+      },
+      "youtube": {
+        "visualizacoes": [
+          6381,
+          8639
+        ]
+      },
+      "leitura": "Maior investimento do grupo (R$ 3,6 mil somando Meta e Google). Conversas no Meta caíram pela metade com o mesmo orçamento e o custo por conversa dobrou para R$ 115,17.",
+      "atencao": [
+        "Custo por conversa no Meta dobrou (R$ 57,43 para R$ 115,17).",
+        "Conversões no Google caíram 38%.",
+        "Integração do Instagram inativa: reconectar no Reportei."
+      ]
+    },
+    "luisa": {
+      "meta_ads": [
+        {
+          "conta": "LA Tattoo",
+          "investimento": [
+            349.03,
+            349.64
+          ],
+          "conversas": [
+            72,
+            86
+          ],
+          "cliques_link": [
+            200,
+            381
+          ],
+          "alcance": [
+            11156,
+            10617
+          ],
+          "impressoes": [
+            16067,
+            15348
+          ]
+        },
+        {
+          "conta": "487998908345819",
+          "investimento": [
+            0,
+            0
+          ],
+          "conversas": [
+            0,
+            0
+          ],
+          "obs": "Sem veiculação nas duas semanas."
+        }
+      ],
+      "instagram": {
+        "alcance": [
+          9017,
+          6886
+        ],
+        "visualizacoes": [
+          13743,
+          9142
+        ],
+        "visitas_perfil": [
+          299,
+          246
+        ],
+        "seguidores": [
+          521,
+          501
+        ],
+        "novos_seguidores": [
+          20,
+          15
+        ]
+      },
+      "facebook": {
+        "alcance": [
+          6154,
+          8674
+        ],
+        "visualizacoes": [
+          7013,
+          10270
+        ]
+      },
+      "leitura": "Destaque da semana: 72 conversas a R$ 4,85, o menor custo do grupo. No Instagram, alcance +31%, visualizações +50% e 20 novos seguidores.",
+      "atencao": []
+    },
+    "trait": {
+      "meta_ads": [
+        {
+          "conta": "Traito Odontologia (ID3279)",
+          "investimento": [
+            803.68,
+            800.62
+          ],
+          "conversas": [
+            28,
+            31
+          ],
+          "cliques_link": [
+            85,
+            115
+          ],
+          "alcance": [
+            14164,
+            17769
+          ],
+          "impressoes": [
+            35521,
+            44569
+          ]
+        }
+      ],
+      "google_ads": [
+        {
+          "conta": "Trait Odontologia",
+          "investimento": [
+            0,
+            null
+          ],
+          "conversoes": [
+            0,
+            null
+          ],
+          "cliques": [
+            0,
+            null
+          ],
+          "impressoes": [
+            0,
+            null
+          ],
+          "obs": "Conta conectada, sem impressões nas duas semanas."
+        }
+      ],
+      "instagram": {
+        "alcance": [
+          12890,
+          15245
+        ],
+        "visualizacoes": [
+          22337,
+          26278
+        ],
+        "visitas_perfil": [
+          122,
+          102
+        ],
+        "seguidores": [
+          3767,
+          3766
+        ],
+        "novos_seguidores": [
+          1,
+          11
+        ]
+      },
+      "google_meu_negocio": {
+        "avaliacoes": [
+          5,
+          6
+        ],
+        "nota_media": [
+          4.8,
+          5.0
+        ],
+        "aguardando_resposta": [
+          5,
+          6
+        ],
+        "visualizacoes": [
+          66,
+          64
+        ]
+      },
+      "leitura": "Conversas se mantiveram (28 contra 31) mesmo com CPM 26% mais alto. No Google Meu Negócio, 5 novas avaliações com nota média 4,8.",
+      "atencao": [
+        "5 avaliações no Google sem resposta (taxa de resposta 0%).",
+        "Página do Facebook desconectada."
+      ]
+    }
+  }
+}

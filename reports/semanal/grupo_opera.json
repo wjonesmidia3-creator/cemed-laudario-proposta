@@ -1,0 +1,125 @@
+{
+  "grupo": "Grupo Opera",
+  "reportei_company_id": 592877,
+  "descricao": "Grupo salvo com todas as marcas atendidas e as contas conectadas no Reportei. O report semanal lê este arquivo para saber quais marcas e contas consultar.",
+  "atualizado_em": "2026-11-29",
+  "marcas": [
+    {
+      "slug": "all_star",
+      "nome": "All Star Concept",
+      "segmento": "Moda",
+      "reportei_project_id": 1355919,
+      "contas": {
+        "instagram": [{ "id": 3867761, "nome": "@allstarconcept", "status": "active" }],
+        "google_ads": [{ "id": 3867731, "nome": "Google Ads 3912700158", "status": "active" }]
+      }
+    },
+    {
+      "slug": "cemed",
+      "nome": "CEMED",
+      "segmento": "Saúde · Mirassol",
+      "reportei_project_id": 1341211,
+      "contas": {
+        "meta_ads": [{ "id": 3821261, "nome": "CEMED - Mirassol", "status": "active" }],
+        "google_ads": [{ "id": 3829315, "nome": "CEMED - Centro de Especialidades Médicas de Mirassol", "status": "active" }]
+      }
+    },
+    {
+      "slug": "dplacido",
+      "nome": "D'Placido Odonto",
+      "segmento": "Odontologia",
+      "reportei_project_id": 1302453,
+      "contas": {
+        "meta_ads": [{ "id": 3698205, "nome": "D`Placido Odonto - Principal", "status": "active" }],
+        "instagram": [{ "id": 3698229, "nome": "@dralucianadeplacido", "status": "active" }]
+      }
+    },
+    {
+      "slug": "dreisson",
+      "nome": "Dreisson",
+      "segmento": "Imóveis",
+      "reportei_project_id": 1340198,
+      "contas": {
+        "meta_ads": [{ "id": 3818000, "nome": "CA - DREISSON VIVO IMÓVEIS", "status": "active" }]
+      }
+    },
+    {
+      "slug": "ego",
+      "nome": "EGO Odontologia",
+      "segmento": "Odontologia",
+      "reportei_project_id": 1330234,
+      "contas": {
+        "meta_ads": [{ "id": 3788548, "nome": "Clínica EGO - 01", "status": "active" }],
+        "google_ads": [{ "id": 3833501, "nome": "Odontologia - EGO", "status": "active" }],
+        "instagram": [{ "id": 3789787, "nome": "@egoclinicaodontologica", "status": "active" }],
+        "facebook": [{ "id": 3788544, "nome": "EGO Odontologia", "status": "active" }]
+      }
+    },
+    {
+      "slug": "fiorini",
+      "nome": "Fiorini Odonto",
+      "segmento": "Odontologia",
+      "reportei_project_id": 1289256,
+      "contas": {
+        "meta_ads": [{ "id": 3661951, "nome": "[ID-088] Fiorini Odontologia - Pix", "status": "active" }],
+        "google_ads": [{ "id": 3810152, "nome": "Fiorini Odonto", "status": "active" }],
+        "facebook": [{ "id": 3672503, "nome": "Fiorini Odonto & Estética", "status": "inactive" }]
+      }
+    },
+    {
+      "slug": "sanrire",
+      "nome": "Instituto Sanrire",
+      "segmento": "Odontologia e Health Center",
+      "reportei_project_id": 1292582,
+      "contas": {
+        "meta_ads": [
+          { "id": 3845075, "nome": "CA 03 - SANRIRE", "status": "active" },
+          { "id": 3845074, "nome": "CONTA DE ANÚNCIO 02 - SANRIRE", "status": "active" }
+        ],
+        "google_ads": [{ "id": 3672498, "nome": "Dra. Ingrid Aquino", "status": "active" }],
+        "instagram": [{ "id": 3845079, "nome": "@instituto.sanrire", "status": "inactive" }],
+        "facebook": [
+          { "id": 3845077, "nome": "Instituto Sanrire", "status": "active" },
+          { "id": 3845078, "nome": "Sanrire", "status": "active" }
+        ],
+        "youtube": [{ "id": 3728922, "nome": "Instituto Sanrire", "status": "active" }],
+        "chatgpt_ads": [{ "id": 3844790, "nome": "Instituto Sanrire Odontologia e Health Center", "status": "active" }]
+      }
+    },
+    {
+      "slug": "luisa",
+      "nome": "Luisa Alves Tattoo",
+      "segmento": "Tatuagem",
+      "reportei_project_id": 1350513,
+      "contas": {
+        "meta_ads": [
+          { "id": 3850104, "nome": "LA Tattoo", "status": "active" },
+          { "id": 3850107, "nome": "487998908345819", "status": "active" }
+        ],
+        "instagram": [{ "id": 3850105, "nome": "@luisaalvestattoo", "status": "active" }],
+        "facebook": [{ "id": 3850106, "nome": "_luisaaalves", "status": "active" }]
+      }
+    },
+    {
+      "slug": "trait",
+      "nome": "Trait Odontologia",
+      "segmento": "Odontologia · Guarapuava",
+      "reportei_project_id": 1292584,
+      "contas": {
+        "meta_ads": [{ "id": 3672501, "nome": "Traito Odontologia (ID3279)", "status": "active" }],
+        "google_ads": [{ "id": 3830336, "nome": "Trait Odontologia", "status": "active" }],
+        "instagram": [{ "id": 3697302, "nome": "@traitodontologia", "status": "active" }],
+        "facebook": [{ "id": 3672500, "nome": "Trait Odontologia", "status": "inactive" }],
+        "google_meu_negocio": [{ "id": 3719069, "nome": "Clínica Odontológica Trait em Guarapuava", "status": "active" }]
+      }
+    }
+  ],
+  "metricas_padrao": {
+    "meta_ads": ["fb_ads:spend", "fb_ads:actions_onsite_conversion.messaging_conversation_started_7d", "fb_ads:spend-actions_onsite_conversion.messaging_conversation_started_7d", "fb_ads:inline_link_clicks", "fb_ads:reach", "fb_ads:impressions"],
+    "google_ads": ["gads:cost_micros", "gads:conversions", "gads:clicks", "gads:impressions"],
+    "instagram": ["ig:reach", "ig:views", "ig:profile_views", "ig:followers_count", "ig:new_followers_count"],
+    "facebook": ["fb:page_reach", "fb:page_media_views"],
+    "youtube": ["youtube:views"],
+    "google_meu_negocio": ["gmb:total_reviews_in_period", "gmb:average_rating_in_period", "gmb:reviews_awaiting_reply", "gmb:total_views"]
+  }
+}
