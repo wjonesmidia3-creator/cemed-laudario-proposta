@@ -114,7 +114,7 @@
       ],
       "google_ads": [
         {
-          "conta": "CEMED - Mirassol",
+          "conta": "CEMED - Centro de Especialidades Médicas de Mirassol",
           "investimento": [
             930.633276,
             754.584525
@@ -328,7 +328,7 @@
             31832
           ],
           "impressoes": [
-            93905,
+            93906,
             102288
           ]
         }
@@ -415,7 +415,7 @@
             5127
           ],
           "impressoes": [
-            161393,
+            161394,
             201337
           ]
         }
@@ -464,7 +464,7 @@
             10617
           ],
           "impressoes": [
-            16067,
+            16068,
             15348
           ]
         },
@@ -509,7 +509,7 @@
           8674
         ],
         "visualizacoes": [
-          7013,
+          7014,
           10270
         ]
       },
@@ -537,7 +537,7 @@
             17769
           ],
           "impressoes": [
-            35521,
+            35522,
             44569
           ]
         }
@@ -610,5 +610,6 @@
         "Página do Facebook desconectada."
       ]
     }
-  }
+  },
+  "nota_coleta": "dados da semana atual podem ser ajustados retroativamente pelas plataformas nos próximos dias"
 }

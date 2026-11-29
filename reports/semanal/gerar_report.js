@@ -212,16 +212,22 @@ function cardGoogle(g) {
   </div>`;
 }
 
+// nota curta dentro do card (ex.: "dados até 26/11", "alcance inclui anúncios")
+const nota = (bloco) => (bloco && bloco.obs ? `<div class="card-note">${esc(bloco.obs)}</div>` : '');
+
 function cardInstagram(ig) {
   if (!ig) return null;
   const novos = ig.novos_seguidores;
   const fmtNovos = (n) => (n > 0 ? '+' : '') + int(n);
+  const semInsights = !ig.alcance || ig.alcance[0] == null;
   return `<div class="card"><div class="card-h"><span class="ch-dot ig"></span>Instagram</div>
-    ${linha('Alcance', ig.alcance, int, 'bom')}
-    ${linha('Visualizações', ig.visualizacoes, int, 'bom')}
-    ${linha('Visitas ao perfil', ig.visitas_perfil, int, 'bom')}
+    ${semInsights ? '' : linha('Alcance', ig.alcance, int, 'bom')}
+    ${semInsights ? '' : linha('Visualizações', ig.visualizacoes, int, 'bom')}
+    ${semInsights ? '' : linha('Visitas ao perfil', ig.visitas_perfil, int, 'bom')}
     ${linha('Novos seguidores', novos, fmtNovos, 'bom')}
-    <div class="card-note">${int(v0(ig.seguidores))} seguidores no total</div>
+    ${semInsights ? linha('Seguidores', ig.seguidores, int, 'bom') : ''}
+    ${nota(ig)}
+    ${semInsights ? '' : `<div class="card-note">${int(v0(ig.seguidores))} seguidores no total</div>`}
   </div>`;
 }
 
@@ -245,7 +251,8 @@ function cardOrganicos(d) {
       ${linha('Visualizações', g.visualizacoes, int, 'bom')}`);
   }
   if (!blocos.length) return null;
-  return `<div class="card"><div class="card-h"><span class="ch-dot org"></span>Outros canais</div>${blocos.join('')}</div>`;
+  const notas = [d.facebook, d.youtube, d.google_meu_negocio].map(nota).join('');
+  return `<div class="card"><div class="card-h"><span class="ch-dot org"></span>Outros canais</div>${blocos.join('')}${notas}</div>`;
 }
 
 function blocoMarca(m, indice) {
@@ -341,7 +348,7 @@ function panorama() {
         ${cel(meta ? int(meta.conv[0]) : '<span class="na">—</span>', meta ? pill(meta.conv, 'bom') : '')}
         ${cel(meta ? brl(meta.cpconv[0]) : '<span class="na">—</span>', meta ? pill(meta.cpconv, 'ruim') : '')}
         ${cel(g ? int(g.conv[0]) : '<span class="na">—</span>', g && g.conv[0] ? pill(g.conv, 'bom') : '')}
-        ${cel(ig ? int(ig.alcance[0]) : '<span class="na">—</span>', ig ? pill(ig.alcance, 'bom') : '')}
+        ${cel(ig && ig.alcance && ig.alcance[0] != null ? int(ig.alcance[0]) : '<span class="na">—</span>', ig && ig.alcance ? pill(ig.alcance, 'bom') : '')}
       </tr>`;
     })
     .join('');
@@ -379,7 +386,7 @@ function panorama() {
     ${topo()}
     <div class="sec-h"><div class="eyebrow dark"><span class="num">01</span>Panorama do grupo</div>
       <h2>Todas as marcas, <span class="hl">lado a lado</span></h2>
-      <p>Semana de ${periodoAtual} comparada com ${periodoAnt}. ${esc(S.contexto || '')} O CPM médio no Meta foi de ${brl(tot.cpmMeta[1])} para ${brl(tot.cpmMeta[0])} (${cpm > 0 ? '+' : '−'}${nf(Math.abs(cpm), 0, 1)}%): cada mil impressões ficou mais cara, e o mesmo orçamento rendeu menos conversas na maioria das marcas.</p>
+      <p>Semana de ${periodoAtual} comparada com ${periodoAnt}. ${esc(S.contexto || '')} O CPM médio no Meta foi de ${brl(tot.cpmMeta[1])} para ${brl(tot.cpmMeta[0])} (${cpm > 0 ? '+' : '−'}${nf(Math.abs(cpm), 0, 1)}%). ${rich(R.panorama || '')}</p>
     </div>
     <table class="pan">
       <thead><tr><th>Marca</th><th>Investimento<br><small>Meta + Google</small></th><th>Conversas<br><small>Meta Ads</small></th><th>Custo por<br><small>conversa</small></th><th>Conversões<br><small>Google Ads</small></th><th>Alcance<br><small>Instagram</small></th></tr></thead>
@@ -391,7 +398,7 @@ function panorama() {
       </div>
       ${barras}
     </div>
-    <div class="fonte">Fonte: ${esc(dados.fonte)}. Coletado em ${dataBR(dados.coletado_em)}/${dados.coletado_em.slice(0, 4)}. Setas verdes indicam melhora e vermelhas, piora (em custos, cair é melhora). Investimento sem cor: variação apenas informativa.</div>
+    <div class="fonte">Fonte: ${esc(dados.fonte)}. Coletado em ${dataBR(dados.coletado_em)}/${dados.coletado_em.slice(0, 4)}${dados.nota_coleta ? ` (${esc(dados.nota_coleta)})` : ''}. Setas verdes indicam melhora e vermelhas, piora (em custos, cair é melhora). Investimento sem cor: variação apenas informativa.</div>
     ${rodape()}
   </div>`;
 }
