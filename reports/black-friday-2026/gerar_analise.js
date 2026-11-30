@@ -66,10 +66,10 @@ function coluna(x, w, y0, hBf, hOut) {
 
 function graficoDiario(diario, campoBf, campoTotal, titulo, fmtEixo, fmtRotulo) {
   const W = 640;
-  const H = 150;
+  const H = 118;
   const padL = 40;
   const padR = 8;
-  const padT = 22;
+  const padT = 20;
   const padB = 26;
   const plotW = W - padL - padR;
   const plotH = H - padT - padB;
@@ -151,11 +151,21 @@ function capa() {
 
 // ---------- página 1 da marca: visão geral ----------
 function paginaVisao(m, idx) {
-  const legenda = `<div class="legend"><span><i style="background:${COR_BF}"></i>Campanha de Black Friday</span><span><i style="background:${COR_OUTRAS}"></i>Outras campanhas</span></div>`;
+  const legenda = `<div class="legend"><span><i style="background:${COR_BF}"></i>${esc(m.rotulo_bf || 'Campanha de Black Friday')}</span><span><i style="background:${COR_OUTRAS}"></i>Outras campanhas</span></div>`;
   const bf = m.campanhas_bf
     .map(
-      (c) => `<tr><td class="tn"><strong>${esc(c.nome)}</strong><span>${esc(c.tipo || '')}</span></td>
-      <td>${dataBR(c.inicio)} a ${dataBR(c.fim)}</td><td>${brl(c.investimento)}</td><td>${int(c.resultados)}</td><td>${c.custo_resultado == null ? '—' : brl(c.custo_resultado)}</td></tr>`
+      (c) => `<tr class="bf-main"><td class="tn"><strong>${esc(c.nome)}</strong><span>${esc(c.tipo || '')}</span></td>
+      <td>${dataBR(c.inicio)} a ${dataBR(c.fim)}</td><td>${brl(c.investimento)}</td><td>${int(c.resultados)}</td><td>${c.custo_resultado == null ? '—' : brl(c.custo_resultado)}</td></tr>
+      ${
+        c.fases && c.fases.length
+          ? `<tr class="fases"><td colspan="5">${c.fases
+              .map(
+                (f) =>
+                  `<span class="fase${f.resultados ? '' : ' zero'}"><b>${esc(f.periodo)}</b> ${brl(f.investimento)} · ${int(f.resultados)} ${f.resultados === 1 ? 'conversa' : 'conversas'}${f.resultados ? ` · ${brl(f.investimento / f.resultados)} cada` : ''}</span>`
+              )
+              .join('')}</td></tr>`
+          : ''
+      }`
     )
     .join('');
   return `<div class="page inner">
@@ -174,10 +184,9 @@ function paginaVisao(m, idx) {
       <div class="cc-note">${esc(m.nota_grafico || '')}</div>
     </div>
     <div class="bf-box">
-      <div class="bfb-h">Campanhas de Black Friday, do início ao fim</div>
+      <div class="bfb-h">${esc(m.rotulo_bf || 'Campanhas de Black Friday')}, do início ao fim</div>
       <table class="tb"><thead><tr><th>Campanha</th><th>No ar</th><th>Investimento</th><th>Resultados</th><th>Custo por resultado</th></tr></thead><tbody>${bf}</tbody></table>
     </div>
-    <div class="achados">${m.achados.map((a, i) => `<div class="ach"><div class="ach-n">ACHADO ${String(i + 1).padStart(2, '0')}</div><h4>${esc(a.titulo)}</h4><p>${rich(a.texto)}</p></div>`).join('')}</div>
     ${rodape()}
   </div>`;
 }
@@ -192,7 +201,7 @@ function paginaDetalhe(m, idx) {
       ];
       const cel = (v, p) => `<td><div class="tv">${v}</div>${p || ''}</td>`;
       return `<tr class="${c.bf ? 'is-bf' : ''}">
-        <td class="tn"><strong>${c.bf ? '<span class="bf-tag">BF</span>' : ''}${esc(c.nome)}</strong><span>${esc(c.tipo || '')}</span></td>
+        <td class="tn"><strong>${c.bf ? `<span class="bf-tag">${esc(m.tag_bf || 'BF')}</span>` : ''}${esc(c.nome)}</strong><span>${esc(c.tipo || '')}</span></td>
         ${cel(c.investimento[0] == null ? '—' : brl(c.investimento[0], 0), pill(c.investimento, 'neutro'))}
         ${cel(c.resultados[0] == null ? '—' : int(c.resultados[0]), pill(c.resultados, 'bom'))}
         ${cel(cpr[0] == null ? '—' : brl(cpr[0]), pill(cpr, 'ruim'))}
@@ -209,32 +218,60 @@ function paginaDetalhe(m, idx) {
     <td><div class="tv">${int(k.conversas[0])}</div>${pill(k.conversas, 'bom')}</td>
     <td><div class="tv">${brl(cprConta[0])}</div>${pill(cprConta, 'ruim')}</td><td></td><td></td><td></td></tr>`;
 
+  const v = (x, f) => (x == null ? '<span class="na">—</span>' : f(x));
   const criativos = (m.criativos || [])
     .map(
       (c) => `<tr><td class="tn"><strong>${esc(c.anuncio)}</strong><span>${esc(c.descricao || '')}</span></td>
-      <td>${brl(c.investimento)}</td><td>${int(c.resultados)}</td><td>${c.custo_resultado == null ? '—' : brl(c.custo_resultado)}</td><td>${c.ctr == null ? '—' : nf(c.ctr, 2, 2) + '%'}</td><td>${c.cpm == null ? '—' : brl(c.cpm)}</td></tr>`
+      <td>${v(c.investimento, brl)}</td><td>${v(c.resultados, int)}</td><td>${v(c.custo_resultado, brl)}</td><td>${v(c.ctr, (x) => nf(x, 2, 2) + '%')}</td><td>${v(c.cpm, brl)}</td>
+      <td class="acc">${brl(c.acum_investimento)}</td><td class="acc">${int(c.acum_resultados)}</td><td class="acc">${c.acum_resultados ? brl(c.acum_investimento / c.acum_resultados) : '—'}</td></tr>`
     )
     .join('');
 
   return `<div class="page inner">
     ${topo()}
     <div class="sec-h compact2"><div class="eyebrow dark"><span class="num">${String(idx).padStart(2, '0')}</span>${esc(m.nome)} · Campanhas e criativos</div></div>
-    <div class="blk-h">Black Friday x demais campanhas <small>${janela} comparado com ${janelaComp} (mesmos dias da semana)</small></div>
+    <div class="blk-h">${esc(m.titulo_comparacao || 'Black Friday x demais campanhas')} <small>${janela} comparado com ${janelaComp} (mesmos dias da semana)</small></div>
     <table class="pan camp">
       <thead><tr><th>Campanha</th><th>Investimento</th><th>Resultados</th><th>Custo por<br><small>resultado</small></th><th>CTR</th><th>CPM</th><th>Frequência</th></tr></thead>
       <tbody>${linhasCamp}${totalConta}</tbody>
     </table>
     ${
       criativos
-        ? `<div class="blk-h">Criativos da campanha de Black Friday <small>${esc(m.criativos_periodo || janela)}</small></div>
-    <table class="tb criat"><thead><tr><th>Anúncio</th><th>Investimento</th><th>Resultados</th><th>Custo por resultado</th><th>CTR</th><th>CPM</th></tr></thead><tbody>${criativos}</tbody></table>`
+        ? `<div class="blk-h">${esc(m.titulo_criativos || 'Criativos da campanha de Black Friday')} <small>${esc(m.criativos_periodo || janela)}</small></div>
+    <table class="tb criat"><thead><tr><th rowspan="2">Anúncio</th><th colspan="5" class="grp">${janela}</th><th colspan="3" class="grp acc">Desde o lançamento</th></tr>
+      <tr><th>Invest.</th><th>Result.</th><th>Custo/res.</th><th>CTR</th><th>CPM</th><th class="acc">Invest.</th><th class="acc">Result.</th><th class="acc">Custo/res.</th></tr></thead><tbody>${criativos}</tbody></table>`
         : ''
     }
+    ${m.contexto ? `<div class="ctx"><strong>Contexto:</strong> ${esc(m.contexto)}</div>` : ''}
+    ${rodape()}
+  </div>`;
+}
+
+// ---------- página 3 da marca: achados ----------
+function paginaAchados(m, idx) {
+  return `<div class="page inner">
+    ${topo()}
+    <div class="sec-h compact2"><div class="eyebrow dark"><span class="num">${String(idx).padStart(2, '0')}</span>${esc(m.nome)} · O que os dados mostram</div></div>
+    <div class="achados">${m.achados
+      .map((a, i) => `<div class="ach"><div class="ach-n">ACHADO ${String(i + 1).padStart(2, '0')}</div><h4>${esc(a.titulo)}</h4><p>${rich(a.texto)}</p></div>`)
+      .join('')}</div>
+    ${rodape()}
+  </div>`;
+}
+
+// ---------- página 4 da marca: recomendações e ressalvas ----------
+function paginaRecs(m, idx) {
+  return `<div class="page inner">
+    ${topo()}
+    <div class="sec-h compact2"><div class="eyebrow dark"><span class="num">${String(idx).padStart(2, '0')}</span>${esc(m.nome)} · Próximos passos</div></div>
     <div class="recs">
       <div class="eyebrow"><span class="num">→</span>Recomendações</div>
-      <div class="rec-grid">${m.recomendacoes.map((r) => `<div class="rec"><h4>${esc(r.titulo)}</h4><p>${rich(r.texto)}</p></div>`).join('')}</div>
+      <div class="rec-list">${m.recomendacoes
+        .map((r, i) => `<div class="rec"><div class="rec-n">${String(i + 1).padStart(2, '0')}</div><div><h4>${esc(r.titulo)}</h4><p>${rich(r.texto)}</p></div></div>`)
+        .join('')}</div>
     </div>
-    <div class="fonte">${m.contexto ? `<strong>Contexto:</strong> ${esc(m.contexto)} ` : ''}<strong>Ressalvas:</strong> ${m.ressalvas.map(esc).join(' ')} Fonte: ${esc(D.fonte)}, coletado em ${dataBR(D.coletado_em)}/${ano}.</div>
+    <div class="ressalvas"><div class="rs-h">Ressalvas sobre os dados</div><ul>${m.ressalvas.map((r) => `<li>${esc(r)}</li>`).join('')}</ul>
+      <div class="rs-f">Fonte: ${esc(D.fonte)}, coletado em ${dataBR(D.coletado_em)}/${ano}.</div></div>
     ${rodape()}
   </div>`;
 }
@@ -242,13 +279,13 @@ function paginaDetalhe(m, idx) {
 const CSS = `
 .cover h1{font-size:30pt}
 .sec-h.compact2{margin:5mm 0 2mm}
-.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-bottom:4mm}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin-bottom:3mm}
 .tile{background:var(--soft);border-radius:10px;padding:3mm 3.5mm}
 .t-val{font-family:'Poppins',sans-serif;font-weight:800;font-size:15pt;color:var(--navy);line-height:1.15}
 .t-val em.hl{color:var(--orange)}
 .t-lbl{font-size:7.5pt;font-weight:600;color:var(--ink);margin-top:1mm}
 .t-ctx{font-size:6.8pt;color:var(--muted);margin-top:.6mm;line-height:1.35}
-.chart-card{border:1px solid var(--line);border-radius:12px;padding:3.5mm 5mm 3mm;margin-bottom:4mm}
+.chart-card{border:1px solid var(--line);border-radius:12px;padding:3mm 5mm 2.5mm;margin-bottom:3mm}
 .cc-h{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:1mm}
 .cc-h h3{font-size:10.5pt;font-weight:700}
 .legend{display:flex;gap:12px;font-size:7pt;color:var(--muted)}
@@ -272,7 +309,8 @@ table.pan{width:100%;border-collapse:collapse;font-size:8pt}
 .pan th:first-child{text-align:left;border-radius:8px 0 0 0}
 .pan th:last-child{border-radius:0 8px 0 0}
 .pan td{padding:1.2mm 2.2mm;border-bottom:1px solid var(--line);text-align:right;vertical-align:middle}
-.pan td .tv{font-weight:700;font-size:8.3pt;color:var(--ink)}
+.pan td .tv{font-weight:700;font-size:8.3pt;color:var(--ink);white-space:nowrap}
+.pan th{white-space:nowrap}
 .pan td.tn{text-align:left}
 .pan td.tn strong{display:block;font-size:7.6pt}
 .pan td.tn span{font-size:6.2pt;color:var(--muted)}
@@ -282,17 +320,35 @@ table.pan{width:100%;border-collapse:collapse;font-size:8pt}
 .blk-h{font-family:'Poppins',sans-serif;font-size:10.5pt;font-weight:700;margin:4mm 0 2mm;color:var(--ink)}
 .blk-h small{font-family:'Inter',sans-serif;font-size:7pt;font-weight:400;color:var(--muted);margin-left:6px}
 .criat{background:var(--soft);border-radius:10px}
-.achados{display:grid;grid-template-columns:repeat(2,1fr);gap:3mm;margin-top:4mm}
-.ach{border:1px solid var(--line);border-radius:10px;padding:3mm 3.5mm}
+.tb th.grp{text-align:center;color:var(--navy);border-bottom:1px solid #d9dfee}
+.tb th.acc,.tb td.acc{background:#eef1f8}
+.tb .na{color:#a3abc8;font-weight:500}
+.tb tr.bf-main td{border-bottom:1px solid #d9dfee}
+.tb tr.fases td{text-align:left;white-space:normal;padding:1mm 2mm 2.2mm;font-weight:400}
+.fase{display:inline-block;font-size:6.7pt;color:var(--ink);background:#fff;border:1px solid #dfe4f1;border-radius:4px;padding:.5mm 1.8mm;margin:0 1.2mm .8mm 0}
+.fase b{font-weight:700;color:var(--navy);margin-right:3px}
+.fase.zero{background:#fff1e8;border-color:#fbd5bd;color:#7a2a0f}
+.fase.zero b{color:#7a2a0f}
+.ctx{font-size:7pt;color:var(--muted);line-height:1.45;margin-top:3mm;padding:2.5mm 3.5mm;border-left:3px solid var(--orange);background:var(--soft);border-radius:0 8px 8px 0}
+.ctx strong{color:var(--ink)}
+.achados{display:grid;grid-template-columns:1fr;gap:3mm;margin-top:3mm}
+.ach{border:1px solid var(--line);border-left:3px solid var(--orange);border-radius:10px;padding:3.5mm 4.5mm}
 .ach-n{font-family:'Sora',sans-serif;font-size:5.8pt;letter-spacing:.2em;color:var(--orange);font-weight:700}
-.ach h4{font-size:9pt;font-weight:700;margin:1mm 0 .8mm}
-.ach p{font-size:7.3pt;color:#26325e;line-height:1.45}
-.recs{margin-top:3.5mm;border-radius:12px;background:linear-gradient(150deg,#0d2f9c,var(--navy-3));color:#fff;padding:3.5mm 4.5mm}
+.ach h4{font-size:10pt;font-weight:700;margin:1mm 0 1mm}
+.ach p{font-size:8.3pt;color:#26325e;line-height:1.55}
+.recs{margin-top:3mm;border-radius:12px;background:linear-gradient(150deg,#0d2f9c,var(--navy-3));color:#fff;padding:5mm 6mm}
 .recs .eyebrow{color:#fff}
 .recs .eyebrow .num{color:var(--orange-2)}
-.rec-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2.5mm;margin-top:2mm}
-.rec h4{font-size:8.6pt;font-weight:700;margin-bottom:.6mm}
-.rec p{font-size:7.1pt;color:#d6defc;line-height:1.42}
+.rec-list{display:flex;flex-direction:column;gap:3.5mm;margin-top:3mm}
+.rec{display:grid;grid-template-columns:9mm 1fr;gap:2mm;padding-top:3mm;border-top:1px solid rgba(255,255,255,.14)}
+.rec-n{font-family:'Poppins',sans-serif;font-weight:800;font-size:14pt;color:var(--orange-2);line-height:1}
+.ressalvas{margin-top:4mm;border:1px solid var(--line);border-radius:12px;padding:3.5mm 4.5mm}
+.rs-h{font-family:'Sora',sans-serif;font-size:6.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);font-weight:700;margin-bottom:1.5mm}
+.ressalvas ul{padding-left:4mm}
+.ressalvas li{font-size:7.3pt;color:var(--muted);line-height:1.5;margin-bottom:.8mm}
+.rs-f{font-size:6.8pt;color:var(--muted);margin-top:1.5mm}
+.rec h4{font-size:10pt;font-weight:700;margin-bottom:1mm}
+.rec p{font-size:8.2pt;color:#d6defc;line-height:1.55}
 .rec p em.hl{color:var(--orange-2)}
 `;
 
@@ -301,7 +357,7 @@ const html = `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8">
 ${FONTES}
 <style>${CSS_BASE}${CSS}</style></head><body>
 ${capa()}
-${D.marcas.map((m, i) => paginaVisao(m, i + 1) + paginaDetalhe(m, i + 1)).join('')}
+${D.marcas.map((m, i) => paginaVisao(m, i + 1) + paginaDetalhe(m, i + 1) + paginaAchados(m, i + 1) + paginaRecs(m, i + 1)).join('')}
 </body></html>`;
 
 (async () => {

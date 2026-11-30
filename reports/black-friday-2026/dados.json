@@ -1,0 +1,1037 @@
+{
+  "titulo": "Análise Black Friday · Fiorini e EGO",
+  "periodo": {
+    "inicio": "2026-11-25",
+    "fim": "2026-11-29"
+  },
+  "comparacao": {
+    "inicio": "2026-11-18",
+    "fim": "2026-11-22"
+  },
+  "data_black_friday": "2026-11-27",
+  "coletado_em": "2026-11-30",
+  "fonte": "Reportei (Meta Ads, Instagram Business, Google Ads)",
+  "capa": {
+    "eyebrow": "Análise especial · Black Friday",
+    "manchete": [
+      "Black Friday: as ofertas *converteram*,",
+      "mas a semana do evento não teve reforço."
+    ],
+    "subtitulo": "Análise separada das duas marcas com ação promocional em novembro: a **Black Friday da Fiorini** e o **Sorria para 2027 da EGO**, dia especial de avaliações em 25/11. Período de 25 a 29/11, comparado com os mesmos dias da semana anterior (18 a 22/11).",
+    "destaque": {
+      "numero": "R$ 21,21",
+      "rotulo": "por conversa",
+      "eyebrow": "Destaque",
+      "titulo": "Na Fiorini, a campanha de Black Friday teve o *menor custo por conversa* da conta.",
+      "texto": "Ela trouxe 9 das 17 conversas de 25 a 29/11 com 22,8% da verba. Na EGO, o Sorria para 2027 gerou 31 conversas antes do dia 25 (R$ 17,79 cada), mas nenhuma a partir da data do evento."
+    },
+    "kpis": [
+      {
+        "valor": "R$ 339",
+        "rotulo": "investidos nas campanhas promocionais de 25 a 29/11 (Fiorini R$ 190,86; EGO R$ 148,26)"
+      },
+      {
+        "valor": "9 *conversas*",
+        "rotulo": "dessas campanhas em 25 a 29/11: todas da Fiorini, nenhuma da EGO"
+      },
+      {
+        "valor": "79 *conversas*",
+        "rotulo": "desde o lançamento das campanhas (Fiorini 48 desde 03/11; EGO 31 desde 13/11)"
+      },
+      {
+        "valor": "R$ 1.916",
+        "rotulo": "investidos nelas desde o lançamento, R$ 24,26 por conversa"
+      }
+    ]
+  },
+  "marcas": [
+    {
+      "slug": "fiorini",
+      "nome": "Fiorini Odonto",
+      "segmento": "Odontologia",
+      "rotulo_bf": "Campanha de Black Friday",
+      "titulo": "BF foi a campanha mais eficiente, mas *sem verba* para crescer",
+      "resumo": "A campanha GO_BLACKFRIDAY_NOVEMBRO funcionou bem por conversa. De 25 a 29/11, cada conversa custou R$ 21,21, e a campanha trouxe 9 das 17 conversas da conta usando só 22,8% da verba. Mas a Black Friday não gerou volume extra. A verba diária da campanha caiu cerca de 30% em relação a 18 a 24/11, e o dia 27/11 rendeu 2 conversas, como os outros dias. A conta teve 64% menos conversas que nos mesmos dias da semana anterior (18 a 22/11). Das 30 conversas a menos, 16 vieram das campanhas permanentes e 12 do fim da campanha de recrutamento GO_CONTRATE-SE.",
+      "kpis": [
+        {
+          "valor": "R$ 21,21",
+          "rotulo": "Custo por conversa da campanha BF (25 a 29/11)",
+          "contexto": "Era R$ 22,13 em 18 a 22/11 (-4%). As demais campanhas somadas ficaram em cerca de R$ 81 por conversa."
+        },
+        {
+          "valor": "53%",
+          "rotulo": "Conversas da conta vindas da BF",
+          "contexto": "9 de 17 conversas com 22,8% do gasto. Em 18 a 22/11, a mesma fatia de verba trouxe 23% das conversas (11 de 47)."
+        },
+        {
+          "valor": "-64%",
+          "rotulo": "Conversas da conta, 25 a 29/11 contra 18 a 22/11",
+          "contexto": "17 contra 47. Sem a campanha de recrutamento GO_CONTRATE-SE, a queda é de 35 para 17 (-51%). O custo por conversa da conta subiu de R$ 22,68 para R$ 49,29."
+        },
+        {
+          "valor": "48",
+          "rotulo": "Conversas da campanha BF de 03/11 a 29/11",
+          "contexto": "R$ 1.216,40 investidos, ou R$ 25,34 por conversa. Na semana do evento, o custo caiu para R$ 21,21."
+        }
+      ],
+      "diario": [
+        {
+          "data": "2026-11-18",
+          "gasto_conta": 240.99,
+          "conversas_conta": 18,
+          "gasto_bf": 53.81,
+          "resultados_bf": 2
+        },
+        {
+          "data": "2026-11-19",
+          "gasto_conta": 234.33,
+          "conversas_conta": 7,
+          "gasto_bf": 50.57,
+          "resultados_bf": 3
+        },
+        {
+          "data": "2026-11-20",
+          "gasto_conta": 163.71,
+          "conversas_conta": 3,
+          "gasto_bf": 29.57,
+          "resultados_bf": 0
+        },
+        {
+          "data": "2026-11-21",
+          "gasto_conta": 174.56,
+          "conversas_conta": 8,
+          "gasto_bf": 52.46,
+          "resultados_bf": 3
+        },
+        {
+          "data": "2026-11-22",
+          "gasto_conta": 252.45,
+          "conversas_conta": 11,
+          "gasto_bf": 57.07,
+          "resultados_bf": 3
+        },
+        {
+          "data": "2026-11-23",
+          "gasto_conta": 327.86,
+          "conversas_conta": 9,
+          "gasto_bf": 74.02,
+          "resultados_bf": 3
+        },
+        {
+          "data": "2026-11-24",
+          "gasto_conta": 304.88,
+          "conversas_conta": 10,
+          "gasto_bf": 66.08,
+          "resultados_bf": 1
+        },
+        {
+          "data": "2026-11-25",
+          "gasto_conta": 204.58,
+          "conversas_conta": 5,
+          "gasto_bf": 42.14,
+          "resultados_bf": 2
+        },
+        {
+          "data": "2026-11-26",
+          "gasto_conta": 176.68,
+          "conversas_conta": 3,
+          "gasto_bf": 34.77,
+          "resultados_bf": 2
+        },
+        {
+          "data": "2026-11-27",
+          "gasto_conta": 167.11,
+          "conversas_conta": 4,
+          "gasto_bf": 36.6,
+          "resultados_bf": 2
+        },
+        {
+          "data": "2026-11-28",
+          "gasto_conta": 131.39,
+          "conversas_conta": 3,
+          "gasto_bf": 38.74,
+          "resultados_bf": 1
+        },
+        {
+          "data": "2026-11-29",
+          "gasto_conta": 158.09,
+          "conversas_conta": 2,
+          "gasto_bf": 38.61,
+          "resultados_bf": 2
+        }
+      ],
+      "nota_grafico": "Conversas = conversas por mensagem iniciadas a partir dos anúncios (atribuição de 7 dias). Os números de 28 e 29/11 ainda podem subir.",
+      "campanhas_bf": [
+        {
+          "nome": "GO_BLACKFRIDAY_NOVEMBRO",
+          "tipo": "Conversas por mensagem · ainda ativa em 29/11",
+          "inicio": "2026-11-03",
+          "fim": "2026-11-29",
+          "investimento": 1216.4,
+          "resultados": 48,
+          "custo_resultado": 25.34,
+          "fases": [
+            {
+              "periodo": "03 a 07/11",
+              "investimento": 130.62,
+              "resultados": 5
+            },
+            {
+              "periodo": "08 a 14/11",
+              "investimento": 348.85,
+              "resultados": 14
+            },
+            {
+              "periodo": "15 a 24/11",
+              "investimento": 546.07,
+              "resultados": 20
+            },
+            {
+              "periodo": "25 a 29/11",
+              "investimento": 190.86,
+              "resultados": 9
+            }
+          ]
+        }
+      ],
+      "campanhas": [
+        {
+          "nome": "GO_BLACKFRIDAY_NOVEMBRO",
+          "bf": true,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            190.86,
+            243.48
+          ],
+          "resultados": [
+            9,
+            11
+          ],
+          "ctr": [
+            1.24,
+            1.18
+          ],
+          "cpm": [
+            14.54,
+            14.71
+          ],
+          "frequencia": [
+            2.42,
+            2.03
+          ]
+        },
+        {
+          "nome": "GO_PROTOCOLO_MENSAGEM_V2_JUNHO",
+          "bf": false,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            352.63,
+            403.58
+          ],
+          "resultados": [
+            4,
+            6
+          ],
+          "ctr": [
+            1.39,
+            1.66
+          ],
+          "cpm": [
+            20.61,
+            19.21
+          ],
+          "frequencia": [
+            2.07,
+            1.87
+          ]
+        },
+        {
+          "nome": "GO_INVISALIGN_MENSAGEM_V2_JULHO",
+          "bf": false,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            80.3,
+            95.43
+          ],
+          "resultados": [
+            2,
+            7
+          ],
+          "ctr": [
+            1.18,
+            1.38
+          ],
+          "cpm": [
+            15.47,
+            16.89
+          ],
+          "frequencia": [
+            1.46,
+            1.3
+          ]
+        },
+        {
+          "nome": "GO_DEPOIMENTO_MENSAGEM_V3_AGOSTO",
+          "bf": false,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            79.68,
+            99.16
+          ],
+          "resultados": [
+            1,
+            4
+          ],
+          "ctr": [
+            1.4,
+            1.87
+          ],
+          "cpm": [
+            12.56,
+            11.84
+          ],
+          "frequencia": [
+            1.87,
+            1.78
+          ]
+        },
+        {
+          "nome": "GO_IMPLANTES_MENSAGEM_V2_JULHO",
+          "bf": false,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            75.51,
+            89.78
+          ],
+          "resultados": [
+            1,
+            4
+          ],
+          "ctr": [
+            0.93,
+            1.17
+          ],
+          "cpm": [
+            14.89,
+            16.12
+          ],
+          "frequencia": [
+            1.57,
+            1.5
+          ]
+        },
+        {
+          "nome": "GO_LENTES_MENSAGEM_V2_JULHO",
+          "bf": false,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            56.72,
+            65.29
+          ],
+          "resultados": [
+            0,
+            3
+          ],
+          "ctr": [
+            0.85,
+            1
+          ],
+          "cpm": [
+            15.05,
+            12.79
+          ],
+          "frequencia": [
+            1.54,
+            1.46
+          ]
+        },
+        {
+          "nome": "GO_CONTRATE-SE",
+          "bf": false,
+          "tipo": "Recrutamento (vaga de auxiliar), não é de pacientes",
+          "investimento": [
+            2.15,
+            69.32
+          ],
+          "resultados": [
+            0,
+            12
+          ],
+          "ctr": [
+            1.88,
+            3.63
+          ],
+          "cpm": [
+            13.44,
+            13.39
+          ],
+          "frequencia": [
+            1.21,
+            2.21
+          ]
+        }
+      ],
+      "conta": {
+        "investimento": [
+          837.85,
+          1066.04
+        ],
+        "conversas": [
+          17,
+          47
+        ]
+      },
+      "criativos_periodo": "25 a 29/11 e acumulado desde 03/11",
+      "criativos": [
+        {
+          "anuncio": "GO_Black_Novembro",
+          "descricao": "Peça explícita de Black Friday, no ar desde ~23/11",
+          "investimento": 88.03,
+          "resultados": 3,
+          "custo_resultado": 29.34,
+          "ctr": 1.53,
+          "cpm": 14.99,
+          "acum_investimento": 99.78,
+          "acum_resultados": 3
+        },
+        {
+          "anuncio": "GO_Autoridade_Novembro",
+          "descricao": "Peça de autoridade; principal anúncio em 18 a 22/11",
+          "investimento": 46.27,
+          "resultados": 1,
+          "custo_resultado": 46.27,
+          "ctr": 0.68,
+          "cpm": 10.51,
+          "acum_investimento": 562.42,
+          "acum_resultados": 19
+        },
+        {
+          "anuncio": "GO_Misterio1_Novembro",
+          "descricao": "Teaser “mistério”",
+          "investimento": 23.41,
+          "resultados": 4,
+          "custo_resultado": 5.85,
+          "ctr": 1.85,
+          "cpm": 18.8,
+          "acum_investimento": 218.77,
+          "acum_resultados": 11
+        },
+        {
+          "anuncio": "GO_Misterio2_Novembro",
+          "descricao": "Teaser “mistério”, variação 2",
+          "investimento": 11.95,
+          "resultados": 1,
+          "custo_resultado": 11.95,
+          "ctr": 1.55,
+          "cpm": 18.47,
+          "acum_investimento": 46.44,
+          "acum_resultados": 2
+        },
+        {
+          "anuncio": "GO_Misterio_Novembro",
+          "descricao": "Teaser “mistério”, variação 1",
+          "investimento": 7.46,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 1.03,
+          "cpm": 19.18,
+          "acum_investimento": 90.86,
+          "acum_resultados": 3
+        },
+        {
+          "anuncio": "GO_Aluguel_Novembro",
+          "descricao": "Novo desde ~23/11; sem conversas até agora",
+          "investimento": 7.21,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 1.14,
+          "cpm": 20.48,
+          "acum_investimento": 15.14,
+          "acum_resultados": 0
+        },
+        {
+          "anuncio": "GO_NaMesa_Novembro",
+          "descricao": "Perdeu entrega na semana do evento",
+          "investimento": 6.53,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 0.9,
+          "cpm": 29.55,
+          "acum_investimento": 108.95,
+          "acum_resultados": 6
+        },
+        {
+          "anuncio": "GO_AntesxDepois2_Novembro",
+          "descricao": "Antes e depois; desligado antes de 18/11",
+          "investimento": null,
+          "resultados": null,
+          "custo_resultado": null,
+          "ctr": null,
+          "cpm": null,
+          "acum_investimento": 43.65,
+          "acum_resultados": 3
+        },
+        {
+          "anuncio": "GO_AntesxDepois1_Novembro",
+          "descricao": "Antes e depois; desligado antes de 18/11",
+          "investimento": null,
+          "resultados": null,
+          "custo_resultado": null,
+          "ctr": null,
+          "cpm": null,
+          "acum_investimento": 30.37,
+          "acum_resultados": 1
+        }
+      ],
+      "contexto": "Orgânico: sem Instagram conectado no Reportei e com a integração da página do Facebook expirada desde julho. Google Ads: sem veiculação desde 03/11 (último gasto em 02/11).",
+      "achados": [
+        {
+          "titulo": "A campanha de BF teve o menor custo por conversa da conta",
+          "texto": "De 25 a 29/11, a GO_BLACKFRIDAY_NOVEMBRO custou R$ 21,21 por conversa, com CTR de 1,24% (era 1,18%) e CPM de R$ 14,54, estável em relação aos R$ 14,71 de antes. A maior campanha permanente, GO_PROTOCOLO_MENSAGEM_V2_JUNHO, gastou R$ 352,63 (cerca de 42% da conta) para 4 conversas, a R$ 88,16 cada, com CPM de R$ 20,61. O CTR dela foi maior (1,39%), mas rendeu só 4 conversas. Implantes (CTR 0,93%) e Lentes (CTR 0,85%) tiveram CTR abaixo da BF."
+        },
+        {
+          "titulo": "Não houve aumento de verba na Black Friday",
+          "texto": "De 08 a 28/11, a campanha gastou cerca de R$ 349 por semana (R$ 348,85, R$ 348,90 e R$ 349,42), sem reforço para o evento. Nos dias do evento, o gasto diário caiu de cerca de R$ 54,8 (18 a 24/11) para R$ 38,2 (25 a 29/11), cerca de 30% a menos. Contra os mesmos dias da semana anterior (18 a 22/11), o gasto caiu 21,6% e as conversas foram de 11 para 9, mesmo com custo por conversa 4% menor. O alcance caiu 34% (de 8.157 para 5.422) e a frequência subiu de 2,03 para 2,42. Desde 03/11, a frequência acumulada chega a 4,69, o que sugere público saturado."
+        },
+        {
+          "titulo": "Dia a dia: o 27/11 foi um dia comum",
+          "texto": "Conversas da BF por dia: 25/11, 2 conversas (R$ 42,14) | 26/11, 2 (R$ 34,77) | 27/11, 2 (R$ 36,60, ou R$ 18,30 cada) | 28/11, 1 (R$ 38,74) | 29/11, 2 (R$ 38,61). Na sexta da Black Friday, a conta gastou R$ 167,11 e teve 4 conversas. Na sexta anterior (20/11), foram R$ 163,71 e 3 conversas, nenhuma da BF. Não houve pico no dia do evento."
+        },
+        {
+          "titulo": "Criativos: o teaser venceu e o anúncio Black ficou acima da média",
+          "texto": "Na semana do evento, o GO_Misterio1_Novembro foi a melhor peça: 4 conversas a R$ 5,85, com só R$ 23,41 e CTR de 1,85%. A amostra é pequena, e no acumulado desde 03/11 ele fica em R$ 19,89 por conversa. O novo GO_Black_Novembro levou 46% da verba (R$ 88,03) e fez 3 conversas a R$ 29,34, cerca de 38% acima da média da campanha (R$ 21,21). O GO_Autoridade_Novembro, que sustentou 18 a 22/11 com 9 conversas a R$ 17,76, caiu para 1 conversa a R$ 46,27 (CTR de 0,68%). O GO_AntesxDepois2_Novembro, com o melhor custo acumulado da campanha (R$ 14,55, em 3 conversas), não veiculou em 18 a 22/11 nem em 25 a 29/11. GO_Aluguel_Novembro, GO_NaMesa_Novembro e GO_Misterio_Novembro não trouxeram conversas na semana, mas os dois últimos tiveram pouca entrega (R$ 6,53 e R$ 7,46)."
+        },
+        {
+          "titulo": "A queda da conta veio das campanhas permanentes e do fim do recrutamento",
+          "texto": "Fora da BF, as campanhas somaram 8 conversas a cerca de R$ 81 cada, contra 36 a R$ 22,85 em 18 a 22/11. As cinco campanhas permanentes caíram de 24 para 8 conversas, com gasto de R$ 753,24 para R$ 644,84, e o custo por conversa delas subiu de cerca de R$ 31 para cerca de R$ 81. Invisalign caiu de 7 para 2 conversas, Implantes de 4 para 1, Depoimento de 4 para 1, Lentes de 3 para 0 e Protocolo de 6 para 4. A GO_CONTRATE-SE, de recrutamento, praticamente parou (R$ 2,15 em 25/11 e nenhuma conversa). Em 18 a 22/11, ela tinha trazido 12 conversas. O Google Ads não teve gasto de 18 a 29/11, e o último gasto foi em 02/11."
+        }
+      ],
+      "recomendacoes": [
+        {
+          "titulo": "Cyber Monday (30/11): prolongar a BF com a verba nas peças que converteram",
+          "texto": "A campanha teve gasto até 29/11. Sugerimos divulgar como última chance e voltar a verba pelo menos ao nível de 18 a 24/11 (cerca de R$ 54,8 por dia). Na distribuição, sugerimos priorizar o GO_Misterio1_Novembro (R$ 5,85 por conversa na semana e R$ 19,89 no acumulado). O GO_Black_Novembro, que carrega a mensagem de Black Friday, pode ser mantido, acompanhando o custo (R$ 29,34 por conversa, acima da média). Também vale reativar o GO_AntesxDepois2_Novembro (R$ 14,55 acumulado, em 3 conversas). O GO_Aluguel_Novembro, sem conversas desde que entrou (R$ 15,14), pode ser pausado. O GO_NaMesa_Novembro não deve ser descartado só por esta semana: teve pouca entrega (R$ 6,53) e tem custo acumulado de R$ 18,16."
+        },
+        {
+          "titulo": "Rever a distribuição de verba das campanhas permanentes",
+          "texto": "A Protocolo ficou com cerca de 42% da verba a R$ 88,16 por conversa (era R$ 67,26). Antes de manter esse peso em dezembro, sugerimos testar parte dessa verba em formato de oferta, que foi R$ 21,21 por conversa na semana. Também vale renovar os criativos de Implantes, Lentes e Depoimento, que ficaram com 0 ou 1 conversa."
+        },
+        {
+          "titulo": "Dezembro: público novo e criativos novos",
+          "texto": "A frequência acumulada de 4,69 e a queda de 34% no alcance, maior que a queda de cerca de 21% nas impressões, sugerem que o público da BF está saturado. Para uma ação de fim de ano, recomendamos ampliar ou renovar o público e testar novos ângulos de criativo. No acumulado desde 03/11, as peças com melhor custo por conversa foram GO_AntesxDepois2_Novembro (R$ 14,55), GO_NaMesa_Novembro (R$ 18,16) e GO_Misterio1_Novembro (R$ 19,89). Também cabe confirmar com a clínica se a pausa do Google Ads, sem gasto desde 03/11, foi intencional."
+        },
+        {
+          "titulo": "Medir o que vira paciente",
+          "texto": "Hoje só medimos conversas iniciadas. Recomendamos cruzar as 48 conversas da campanha BF com os agendamentos e fechamentos da clínica. Também é preciso reconectar a integração da página do Facebook (token expirado) e conectar o Instagram no Reportei, para avaliar o orgânico nas próximas campanhas."
+        }
+      ],
+      "ressalvas": [
+        "As conversas usam atribuição de 7 dias e continuam sendo atualizadas. Os números de 29/11 e, em menor grau, de 28/11 ainda podem subir, então as 17 conversas da conta e as 9 da BF em 25 a 29/11 são um piso.",
+        "Depois da extração, os gastos de 29/11 tiveram ajuste de centavos: em 25 a 29/11, o gasto da conta passou de R$ 837,85 para R$ 837,87 (Invisalign e Depoimento com +R$ 0,01 cada). As conversas, o custo por conversa da conta (R$ 49,29) e os percentuais não mudam.",
+        "A comparação é da mesma campanha de BF na semana do evento contra a semana anterior, não de um período com campanha contra outro sem. A campanha já rodava desde 03/11.",
+        "A base de 18 a 22/11 inclui 12 conversas da GO_CONTRATE-SE, que é de recrutamento e não de pacientes. Sem ela, a queda da conta é de 51%, e não de 64%.",
+        "Por anúncio, os números da semana são pequenos (de 0 a 4 conversas). As diferenças de custo entre peças são indicativas, não conclusivas.",
+        "Uma conversa iniciada não é agendamento nem venda. Não há dados de fechamento.",
+        "A campanha foi classificada como BF pelo nome. As imagens e vídeos dos anúncios não foram auditados, e a descrição das peças vem do nome do anúncio e do texto.",
+        "Orgânico não conectado: não há integração de Instagram, e a integração da página do Facebook no Reportei está inativa (token expirado). O Google Ads não teve veiculação no período."
+      ]
+    },
+    {
+      "slug": "ego",
+      "nome": "EGO Odontologia",
+      "segmento": "Odontologia",
+      "rotulo_bf": "Campanhas do Sorria para 2027 (25/11)",
+      "titulo": "Sorria para 2027 trouxe 31 conversas, mas *nenhuma* a partir do dia 25",
+      "resumo": "A EGO não teve campanha paga de Black Friday. A ação promocional foi o \"Sorria para 2027\", um dia de avaliações em 25/11, e o único conteúdo de Black Friday encontrado foi um Reels orgânico em 27/11. As duas campanhas do evento geraram 31 conversas no WhatsApp entre 13 e 24/11 (R$ 17,79 cada), mas nenhuma de 25 a 29/11, mesmo com R$ 148,26 investidos. Por isso a conta Meta teve 34,1% menos conversas que na semana anterior com quase o mesmo investimento. Sem as campanhas do evento, a conta ficou estável (27 conversas contra 26).",
+      "kpis": [
+        {
+          "valor": "31",
+          "rotulo": "conversas do Sorria para 2027",
+          "contexto": "Todas entre 13 e 24/11, a R$ 17,79 por conversa (Sorriso2027 + promo 25/11)"
+        },
+        {
+          "valor": "R$ 148,26",
+          "rotulo": "investidos no evento de 25 a 29/11",
+          "contexto": "0 conversas no período; só no dia 25/11 foram R$ 79,74 sem nenhuma conversa"
+        },
+        {
+          "valor": "-34,1%",
+          "rotulo": "conversas na conta Meta vs semana anterior",
+          "contexto": "27 contra 41 (25-29/11 vs 18-22/11), com investimento 3,2% menor; custo por conversa subiu de R$ 16,27 para R$ 23,92"
+        },
+        {
+          "valor": "4",
+          "rotulo": "conversas na sexta de Black Friday",
+          "contexto": "R$ 126,27 investidos em 27/11, nenhuma das conversas veio das campanhas do evento; na sexta anterior (20/11) foram 13, com R$ 243,91"
+        }
+      ],
+      "diario": [
+        {
+          "data": "2026-11-18",
+          "gasto_conta": 49.03,
+          "conversas_conta": 2,
+          "gasto_bf": 24.23,
+          "resultados_bf": 0
+        },
+        {
+          "data": "2026-11-19",
+          "gasto_conta": 0,
+          "conversas_conta": 0,
+          "gasto_bf": 0,
+          "resultados_bf": 0
+        },
+        {
+          "data": "2026-11-20",
+          "gasto_conta": 243.91,
+          "conversas_conta": 13,
+          "gasto_bf": 86.78,
+          "resultados_bf": 4
+        },
+        {
+          "data": "2026-11-21",
+          "gasto_conta": 240.78,
+          "conversas_conta": 18,
+          "gasto_bf": 88.36,
+          "resultados_bf": 8
+        },
+        {
+          "data": "2026-11-22",
+          "gasto_conta": 133.39,
+          "conversas_conta": 8,
+          "gasto_bf": 37.88,
+          "resultados_bf": 3
+        },
+        {
+          "data": "2026-11-23",
+          "gasto_conta": 216.61,
+          "conversas_conta": 7,
+          "gasto_bf": 94.41,
+          "resultados_bf": 0
+        },
+        {
+          "data": "2026-11-24",
+          "gasto_conta": 73.96,
+          "conversas_conta": 3,
+          "gasto_bf": 39.33,
+          "resultados_bf": 2
+        },
+        {
+          "data": "2026-11-25",
+          "gasto_conta": 197.19,
+          "conversas_conta": 7,
+          "gasto_bf": 79.74,
+          "resultados_bf": 0
+        },
+        {
+          "data": "2026-11-26",
+          "gasto_conta": 130.61,
+          "conversas_conta": 5,
+          "gasto_bf": 20.84,
+          "resultados_bf": 0
+        },
+        {
+          "data": "2026-11-27",
+          "gasto_conta": 126.27,
+          "conversas_conta": 4,
+          "gasto_bf": 22.29,
+          "resultados_bf": 0
+        },
+        {
+          "data": "2026-11-28",
+          "gasto_conta": 97.22,
+          "conversas_conta": 4,
+          "gasto_bf": 16.61,
+          "resultados_bf": 0
+        },
+        {
+          "data": "2026-11-29",
+          "gasto_conta": 94.6,
+          "conversas_conta": 7,
+          "gasto_bf": 8.78,
+          "resultados_bf": 0
+        }
+      ],
+      "nota_grafico": "Em laranja, as duas campanhas do evento de 25/11. Em 19/11 a conta não teve veiculação. Conversas com atribuição de 7 dias: 28 e 29/11 ainda podem subir.",
+      "campanhas_bf": [
+        {
+          "nome": "GO_CAMPANHA_SORRISSO2027_ClicktoWpp",
+          "tipo": "Clique para WhatsApp · ainda ativa em 29/11",
+          "inicio": "2026-11-13",
+          "fim": "2026-11-29",
+          "investimento": 394.17,
+          "resultados": 26,
+          "custo_resultado": 15.16,
+          "fases": [
+            {
+              "periodo": "13 a 17/11",
+              "investimento": 128.02,
+              "resultados": 14
+            },
+            {
+              "periodo": "18 a 22/11",
+              "investimento": 100.88,
+              "resultados": 11
+            },
+            {
+              "periodo": "23 e 24/11",
+              "investimento": 62.51,
+              "resultados": 1
+            },
+            {
+              "periodo": "25 a 29/11",
+              "investimento": 102.76,
+              "resultados": 0
+            }
+          ]
+        },
+        {
+          "nome": "GO_25/11_WPP_PROMO",
+          "tipo": "Clique para WhatsApp · sem entrega a partir de 26/11",
+          "inicio": "2026-11-17",
+          "fim": "2026-11-25",
+          "investimento": 305.6,
+          "resultados": 5,
+          "custo_resultado": 61.12,
+          "fases": [
+            {
+              "periodo": "17/11",
+              "investimento": 52.5,
+              "resultados": 0
+            },
+            {
+              "periodo": "18 a 22/11",
+              "investimento": 136.37,
+              "resultados": 4
+            },
+            {
+              "periodo": "23 e 24/11",
+              "investimento": 71.23,
+              "resultados": 1
+            },
+            {
+              "periodo": "25/11",
+              "investimento": 45.5,
+              "resultados": 0
+            }
+          ]
+        }
+      ],
+      "campanhas": [
+        {
+          "nome": "GO_CAMPANHA_SORRISSO2027_ClicktoWpp",
+          "bf": true,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            102.76,
+            100.88
+          ],
+          "resultados": [
+            0,
+            11
+          ],
+          "ctr": [
+            0.82,
+            3.69
+          ],
+          "cpm": [
+            42.34,
+            54
+          ],
+          "frequencia": [
+            1.55,
+            1.28
+          ]
+        },
+        {
+          "nome": "GO_25/11_WPP_PROMO",
+          "bf": true,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            45.5,
+            136.37
+          ],
+          "resultados": [
+            0,
+            4
+          ],
+          "ctr": [
+            0.97,
+            2.57
+          ],
+          "cpm": [
+            44.3,
+            35.03
+          ],
+          "frequencia": [
+            1.17,
+            1.61
+          ]
+        },
+        {
+          "nome": "GO_OLDADS_TESTEA",
+          "bf": false,
+          "tipo": "Tráfego: resultado = cliques no link (também abre conversas)",
+          "investimento": [
+            296.3,
+            244.33
+          ],
+          "resultados": [
+            733,
+            642
+          ],
+          "ctr": [
+            7.34,
+            6.66
+          ],
+          "cpm": [
+            29.05,
+            24.66
+          ],
+          "frequencia": [
+            1.62,
+            1.51
+          ]
+        },
+        {
+          "nome": "GO_DEPOIMENTO",
+          "bf": false,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            73.39,
+            61.3
+          ],
+          "resultados": [
+            2,
+            4
+          ],
+          "ctr": [
+            1.01,
+            0.94
+          ],
+          "cpm": [
+            56.98,
+            41.22
+          ],
+          "frequencia": [
+            1.53,
+            1.54
+          ]
+        },
+        {
+          "nome": "GO_IMPLANTES",
+          "bf": false,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            64.66,
+            61.16
+          ],
+          "resultados": [
+            12,
+            7
+          ],
+          "ctr": [
+            1.27,
+            2.13
+          ],
+          "cpm": [
+            37.29,
+            43.47
+          ],
+          "frequencia": [
+            1.39,
+            1.41
+          ]
+        },
+        {
+          "nome": "GO_PROTOCOLO",
+          "bf": false,
+          "tipo": "Conversas por mensagem",
+          "investimento": [
+            63.28,
+            63.07
+          ],
+          "resultados": [
+            2,
+            1
+          ],
+          "ctr": [
+            0.96,
+            2.5
+          ],
+          "cpm": [
+            26.34,
+            24.68
+          ],
+          "frequencia": [
+            1.26,
+            1.25
+          ]
+        }
+      ],
+      "conta": {
+        "investimento": [
+          645.89,
+          667.11
+        ],
+        "conversas": [
+          27,
+          41
+        ]
+      },
+      "criativos_periodo": "25 a 29/11 e acumulado desde o lançamento",
+      "criativos": [
+        {
+          "anuncio": "GO_Video1_Novembro (conj. B)",
+          "descricao": "Sorria para 2027 · texto com a data 25/11",
+          "investimento": 65.63,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 0.62,
+          "cpm": 44.89,
+          "acum_investimento": 237.37,
+          "acum_resultados": 13
+        },
+        {
+          "anuncio": "GO_Video3_Novembro (conj. B)",
+          "descricao": "Sorria para 2027",
+          "investimento": 18.78,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 1.28,
+          "cpm": 34.27,
+          "acum_investimento": 51.42,
+          "acum_resultados": 4
+        },
+        {
+          "anuncio": "GO_Video1_Novembro (conj. A)",
+          "descricao": "Sorria para 2027 · duplicado",
+          "investimento": 7.83,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 0.0,
+          "cpm": 52.2,
+          "acum_investimento": 14.65,
+          "acum_resultados": 1
+        },
+        {
+          "anuncio": "GO_Video3_Novembro (conj. A)",
+          "descricao": "Sorria para 2027 · duplicado",
+          "investimento": 6.34,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 2.27,
+          "cpm": 48.03,
+          "acum_investimento": 9.68,
+          "acum_resultados": 0
+        },
+        {
+          "anuncio": "GO_Video2_Novembro (conj. B)",
+          "descricao": "Sorria para 2027 · melhor custo acumulado",
+          "investimento": 2.86,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 0.0,
+          "cpm": 36.2,
+          "acum_investimento": 78.39,
+          "acum_resultados": 8
+        },
+        {
+          "anuncio": "GO_Video2_Novembro (conj. A)",
+          "descricao": "Sorria para 2027 · duplicado",
+          "investimento": 1.32,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 1.79,
+          "cpm": 23.57,
+          "acum_investimento": 2.66,
+          "acum_resultados": 0
+        },
+        {
+          "anuncio": "GO_Protocolo_Outubro",
+          "descricao": "Promo 25/11 · imagem de outubro, texto genérico",
+          "investimento": 43.86,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 1.04,
+          "cpm": 45.59,
+          "acum_investimento": 239.43,
+          "acum_resultados": 5
+        },
+        {
+          "anuncio": "GO_PCriativo02_Equipe",
+          "descricao": "Promo 25/11 · “Comece 2027 sorrindo”",
+          "investimento": 1.64,
+          "resultados": 0,
+          "custo_resultado": null,
+          "ctr": 0.0,
+          "cpm": 25.23,
+          "acum_investimento": 18.76,
+          "acum_resultados": 0
+        },
+        {
+          "anuncio": "GO_PCriativo03",
+          "descricao": "Promo 25/11 · “Comece 2027 sorrindo”; sem entrega em 25 a 29/11",
+          "investimento": null,
+          "resultados": null,
+          "custo_resultado": null,
+          "ctr": null,
+          "cpm": null,
+          "acum_investimento": 47.41,
+          "acum_resultados": 0
+        }
+      ],
+      "contexto": "Instagram (inclui alcance pago, cerca de 77% vindo de anúncios): alcance 5.900 contra 6.855 (−13,9%); o único conteúdo de Black Friday encontrado foi o Reels orgânico “Black Final de Ano EGO” de 27/11 (alcance 83). Google Ads: sem entrega de 25 a 29/11.",
+      "achados": [
+        {
+          "titulo": "O evento gerou conversas antes do dia 25, não no dia",
+          "texto": "As duas campanhas do Sorria para 2027 (GO_CAMPANHA_SORRISSO2027 e GO_25/11_WPP_PROMO) somaram R$ 699,77 e 31 conversas no WhatsApp desde 13/11. As 31 vieram entre 13 e 24/11 (R$ 551,51; R$ 17,79 por conversa). De 25 a 29/11 foram R$ 148,26, ou 23,0% da verba da conta no período, e nenhuma conversa. A queda começou antes do evento: de 23 a 29/11 a Sorriso2027 gastou R$ 165,27 e trouxe 1 conversa. Depois da data, de 26 a 29/11, ela seguiu no ar com textos que ainda anunciam \"25 de novembro, vagas limitadas\", gastando R$ 68,52 sem nenhuma conversa."
+        },
+        {
+          "titulo": "A Sorriso2027 foi boa no pré-evento; a promo 25/11 saiu cara",
+          "texto": "Até 24/11, a Sorriso2027 custou R$ 11,21 por conversa (26 conversas). Contando os dias sem conversa, fechou em R$ 15,16 desde o lançamento, acima da GO_IMPLANTES no mês (R$ 12,56). Em 18-22/11 fez 11 conversas a R$ 9,17, com CTR de 3,69%. Em 25-29/11 fez 0 conversas, com CTR de 0,82% e investimento quase igual (R$ 102,76 vs R$ 100,88). A GO_25/11_WPP_PROMO fechou com R$ 305,60 e 5 conversas (R$ 61,12 cada, 4 vezes o custo da Sorriso2027 desde o lançamento). Todas as 5 vieram antes de 25/11. No dia 25/11 ela gastou R$ 45,50 sem conversas e depois parou de veicular."
+        },
+        {
+          "titulo": "Na semana do dia 25, as campanhas fixas sustentaram a conta",
+          "texto": "Em 25-29/11, a Sorriso2027 teve CTR de 0,82%, CPM de R$ 42,34 e frequência de 1,55. A promo teve CTR de 0,97%, CPM de R$ 44,30 e frequência de 1,17. As duas ficaram com 0 conversas. A GO_IMPLANTES fez 12 conversas a R$ 5,39 (CTR de 1,27%, CPM de R$ 37,29), melhor que na semana anterior (7 a R$ 8,74). A GO_DEPOIMENTO piorou (2 a R$ 36,70, CPM de R$ 56,98) e a GO_PROTOCOLO fez 2 a R$ 31,64. Fora as campanhas do evento, a conta teve 27 conversas contra 26 na semana anterior. A frequência ficou baixa em todas as campanhas (1,17 a 1,62), então cansaço de público não parece explicar a queda."
+        },
+        {
+          "titulo": "A Black Friday (27/11) passou sem mídia própria",
+          "texto": "Não houve anúncio de Black Friday. O único conteúdo encontrado foi o Reels orgânico \"Black Final de Ano EGO\" de 27/11: alcance de 83, 149 views e 11 curtidas, sem anúncio correspondente no Meta Ads. O investimento caiu ao longo da semana: R$ 197,19 em 25/11 (7 conversas), R$ 130,61 em 26/11 (5), R$ 126,27 em 27/11 (4), R$ 97,22 em 28/11 (4) e R$ 94,60 em 29/11 (7). Na sexta anterior (20/11) foram R$ 243,91 e 13 conversas. O Google Ads não teve entrega de 25 a 29/11."
+        },
+        {
+          "titulo": "Criativos: o Vídeo 2 e o texto \"Vem aí\" foram os melhores, mas receberam pouca verba",
+          "texto": "Desde o lançamento, o GO_Video2_Novembro (conjunto B) teve o menor custo da Sorriso2027: R$ 9,80 por conversa (8 conversas) e CTR de 3,72%. Mesmo assim, o Meta concentrou 60% da verba no GO_Video1 do conjunto B (R$ 237,37, a R$ 18,26 por conversa), e de 25 a 29/11 o Vídeo 2 do conjunto B recebeu só R$ 2,86. O texto \"Vem aí o Sorria para 2027!\" foi o mais eficiente (11 conversas a R$ 9,56). Na promo, as 5 conversas vieram da imagem de protocolo reaproveitada de outubro (R$ 47,89 cada), que tem texto genérico. Os criativos novos \"Comece 2027 sorrindo\" gastaram R$ 66,17 sem nenhuma conversa. No orgânico, o Reels \"Estamos na semana do Sorria para 2027\" (23/11) teve o maior alcance do período (170)."
+        }
+      ],
+      "recomendacoes": [
+        {
+          "titulo": "Pausar hoje a Sorriso2027 ou trocar o texto",
+          "texto": "A campanha seguia ativa em 29/11 anunciando uma data que já passou. De 26 a 29/11 gastou R$ 68,52 sem conversas. Ela caiu de 11 conversas para 0 com investimento quase igual, e o CTR foi de 3,69% para 0,82%, o que sugere que o anúncio perdeu apelo. Antes de reaproveitar a estrutura, vale também testar o link e o número do WhatsApp."
+        },
+        {
+          "titulo": "Cyber Monday e Black Final de Ano: colocar mídia na oferta anunciada",
+          "texto": "O Reels de 27/11 prometeu \"condições especiais por tempo limitado\", mas ficou só no orgânico (alcance de 83). Se a oferta vale em dezembro, subir hoje (30/11) uma campanha de clique para o WhatsApp só para ela, com data de término já programada. A base deve ser o Vídeo 2 e a linha de texto \"Vem aí...\", que tiveram o menor custo por conversa (R$ 9,80 e R$ 9,56)."
+        },
+        {
+          "titulo": "Controlar a verba entre criativos e cortar o que não converte",
+          "texto": "Colocar os vídeos em conjuntos separados ou pausar o Vídeo 1 enquanto ele custar mais por conversa que o Vídeo 2, para o Meta não repetir os 60% da verba no anúncio com maior custo por conversa. Também é bom tirar os duplicados (os 6 anúncios eram 3 vídeos repetidos em 2 conjuntos) e não reutilizar os criativos \"Comece 2027 sorrindo\" (R$ 66,17 e 0 conversas)."
+        },
+        {
+          "titulo": "Dezembro: reforçar a GO_IMPLANTES e planejar o pós-evento",
+          "texto": "A GO_IMPLANTES é a campanha mais eficiente (12 conversas a R$ 5,39 na semana do dia 25; R$ 12,56 no mês) e pode receber a verba liberada pelas campanhas do evento. Vale rever a GO_OLDADS_TESTEA: é uma campanha de tráfego e passou a 46% do investimento (R$ 296,30, alta de 21,3% sobre os R$ 244,33 da semana anterior, quando era 37%). Nos próximos eventos com data marcada, programar o fim dos anúncios e deixar pronta a peça seguinte para o dia e o pós-dia. Também é preciso decidir se o Google Ads volta em dezembro: gastou R$ 77,15 de 1 a 29/11, com 0 conversões."
+        }
+      ],
+      "ressalvas": [
+        "As conversas da Meta usam janela de atribuição de 7 dias. Como hoje é 30/11, os números de 28 e 29/11 (e, em menor grau, de 27/11) ainda podem subir. Como a semana de 18-22/11 já está fechada, a queda de 34,1% pode diminuir um pouco. É improvável que isso mude a conclusão sobre as campanhas do evento.",
+        "A semana de comparação (18-22/11) teve 19/11 sem veiculação e só R$ 49,03 em 18/11, o que sugere a conta pausada por cerca de um dia e meio. Mesmo assim, ela gerou 41 conversas. Essa lacuna provavelmente também explica o alcance baixo do Instagram em 18 e 19/11, já que cerca de 77% desse alcance vem de anúncios.",
+        "A EGO não teve campanha paga com o nome Black Friday. Tratamos a GO_CAMPANHA_SORRISSO2027 e a GO_25/11_WPP_PROMO como campanhas do evento de 25/11: os textos da Sorriso2027 anunciam o \"Sorria para 2027\" em 25 de novembro, e o nome da promo traz PROMO e a data 25/11, embora os textos dela sejam genéricos.",
+        "As conversas da conta (27 e 41) são mais que a soma das campanhas de mensagem (16 e 27). A diferença provavelmente vem da GO_OLDADS_TESTEA, uma campanha de tráfego que também abre conversas mas reporta clique no link como resultado.",
+        "O relatório por anúncio não informa a campanha de cada anúncio. Cada anúncio foi ligado à sua campanha pela soma exata de gasto e impressões.",
+        "Os dados medem conversas iniciadas no WhatsApp. Não mostram avaliações agendadas, comparecimento no dia 25/11 nem vendas, então o resultado comercial do evento precisa ser conferido com a clínica.",
+        "Os números dos posts orgânicos são acumulados desde a publicação até 30/11. O Google Ads não teve entrega de 25 a 29/11, e os dados não mostram se foi pausa, falta de verba ou limitação de lance."
+      ],
+      "tag_bf": "25/11",
+      "titulo_comparacao": "Campanhas do evento x demais campanhas",
+      "titulo_criativos": "Criativos das campanhas do Sorria para 2027"
+    }
+  ]
+}
