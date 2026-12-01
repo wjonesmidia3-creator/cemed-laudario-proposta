@@ -1,0 +1,1027 @@
+{
+  "client": "Fiorini Odonto & Estética",
+  "project_id": 1289256,
+  "slug": "fiorini",
+  "integrations": [
+    {
+      "id": 3810152,
+      "slug": "google_adwords",
+      "name": "Fiorini Odonto",
+      "status": "active",
+      "data_ok": true,
+      "note": "Dados OK. Única campanha (GO_PMAX_GERAL, Performance Max) só gastou em 01-02/11 (R$ 84,91); sem veiculação de 03 a 30/11. Em outubro gastou R$ 1.091,17."
+    },
+    {
+      "id": 3661951,
+      "slug": "facebook_ads",
+      "name": "[ID-088] Fiorini Odontologia - Pix",
+      "status": "active",
+      "data_ok": true,
+      "note": "Dados OK (nov e out). Todas as campanhas otimizadas para conversas por mensagem."
+    },
+    {
+      "id": 3672503,
+      "slug": "facebook",
+      "name": "Fiorini Odonto & Estética",
+      "status": "inactive",
+      "data_ok": false,
+      "note": "Integração inativa/expirada: get_metrics_data retornou 'integration_expired' (precisa reintegrar). Sem dados da página."
+    }
+  ],
+  "meta_ads": {
+    "accounts": [
+      {
+        "id": 3661951,
+        "name": "[ID-088] Fiorini Odontologia - Pix"
+      }
+    ],
+    "nov": {
+      "spend": 6851.6,
+      "reach": 73643,
+      "impressions": 441774,
+      "clicks": 6307,
+      "link_clicks": 1870,
+      "ctr": 1.43,
+      "cpc": 1.09,
+      "cpm": 15.51,
+      "frequency": 6.0,
+      "conversations": 272,
+      "cost_per_conversation": 25.19,
+      "leads": 3,
+      "cost_per_lead": 2283.87,
+      "results": 272,
+      "link_ctr": 0.42,
+      "cost_per_link_click": 3.66
+    },
+    "oct": {
+      "spend": 5783.27,
+      "reach": 72457,
+      "impressions": 454117,
+      "clicks": 5940,
+      "link_clicks": 2313,
+      "ctr": 1.31,
+      "cpc": 0.97,
+      "cpm": 12.74,
+      "frequency": 6.27,
+      "conversations": 256,
+      "cost_per_conversation": 22.59,
+      "leads": 5,
+      "cost_per_lead": 1156.65,
+      "results": 256,
+      "link_ctr": 0.51,
+      "cost_per_link_click": 2.5
+    },
+    "daily_nov": {
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "spend": [
+        147.67,
+        236.41,
+        272.85,
+        258.71,
+        236.33,
+        189.95,
+        151.97,
+        140.57,
+        301.68,
+        350.17,
+        226.63,
+        268.9,
+        245.07,
+        175.27,
+        189.25,
+        284.42,
+        320.72,
+        240.99,
+        234.33,
+        163.71,
+        174.56,
+        252.45,
+        327.86,
+        304.88,
+        204.58,
+        176.68,
+        167.11,
+        131.39,
+        158.71,
+        317.78
+      ],
+      "conversations": null,
+      "clicks": [
+        172,
+        240,
+        294,
+        229,
+        252,
+        187,
+        188,
+        149,
+        287,
+        330,
+        199,
+        198,
+        220,
+        156,
+        175,
+        268,
+        320,
+        248,
+        242,
+        165,
+        153,
+        275,
+        236,
+        244,
+        155,
+        138,
+        108,
+        96,
+        135,
+        248
+      ],
+      "ctr": [
+        1.32206,
+        1.606103,
+        1.445783,
+        1.375128,
+        1.497059,
+        1.365961,
+        1.414597,
+        1.471605,
+        1.690025,
+        1.366007,
+        1.449381,
+        1.258261,
+        1.275214,
+        1.159593,
+        1.272727,
+        1.576471,
+        1.537353,
+        1.56625,
+        1.635356,
+        1.518638,
+        1.658357,
+        1.645032,
+        1.416057,
+        1.287327,
+        1.196819,
+        1.387632,
+        1.055925,
+        1.133814,
+        1.463097,
+        1.53646
+      ],
+      "note": "Não há métrica chart diária de conversas no Reportei; conversas por janela estão em black_friday.window."
+    },
+    "campaigns_nov": [
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_IMPLANTES_MENSAGEM_V2_JULHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 35,
+        "cost_per_result": 17.16,
+        "spend": 600.66,
+        "reach": 15491,
+        "impressions": 39688,
+        "ctr": 1.17,
+        "cpc": 1.29,
+        "cpm": 15.13,
+        "frequency": 2.56
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_INVISALIGN_MENSAGEM_V2_JULHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 20,
+        "cost_per_result": 30.26,
+        "spend": 605.22,
+        "reach": 18398,
+        "impressions": 39512,
+        "ctr": 1.17,
+        "cpc": 1.31,
+        "cpm": 15.32,
+        "frequency": 2.15
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_LENTES_MENSAGEM_V2_JULHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 16,
+        "cost_per_result": 28.37,
+        "spend": 453.89,
+        "reach": 15122,
+        "impressions": 37321,
+        "ctr": 0.89,
+        "cpc": 1.37,
+        "cpm": 12.16,
+        "frequency": 2.47
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_PROTOCOLO_MENSAGEM_V2_JUNHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 92,
+        "cost_per_result": 34.27,
+        "spend": 3152.78,
+        "reach": 47229,
+        "impressions": 177165,
+        "ctr": 1.54,
+        "cpc": 1.15,
+        "cpm": 17.8,
+        "frequency": 3.75
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_DEPOIMENTO_MENSAGEM_V3_AGOSTO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 34,
+        "cost_per_result": 17.79,
+        "spend": 604.91,
+        "reach": 14658,
+        "impressions": 48300,
+        "ctr": 1.93,
+        "cpc": 0.65,
+        "cpm": 12.52,
+        "frequency": 3.3
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_BLACKFRIDAY_NOVEMBRO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 52,
+        "cost_per_result": 24.78,
+        "spend": 1288.45,
+        "reach": 18825,
+        "impressions": 88913,
+        "ctr": 1.14,
+        "cpc": 1.27,
+        "cpm": 14.49,
+        "frequency": 4.72
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_CONTRATE-SE",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 23,
+        "cost_per_result": 6.33,
+        "spend": 145.69,
+        "reach": 3644,
+        "impressions": 10875,
+        "ctr": 3.44,
+        "cpc": 0.39,
+        "cpm": 13.4,
+        "frequency": 2.98
+      }
+    ],
+    "campaigns_oct": [
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_IMPLANTES_MENSAGEM_V2_JULHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 33,
+        "cost_per_result": 18.49,
+        "spend": 610.27,
+        "reach": 16160,
+        "impressions": 49041,
+        "ctr": 1.11,
+        "cpc": 1.12,
+        "cpm": 12.44,
+        "frequency": 3.03
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_INVISALIGN_MENSAGEM_V2_JULHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 21,
+        "cost_per_result": 29.21,
+        "spend": 613.5,
+        "reach": 18317,
+        "impressions": 59257,
+        "ctr": 1.06,
+        "cpc": 0.98,
+        "cpm": 10.35,
+        "frequency": 3.24
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_LENTES_MENSAGEM_V2_JULHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 16,
+        "cost_per_result": 28.77,
+        "spend": 460.25,
+        "reach": 14334,
+        "impressions": 40691,
+        "ctr": 0.92,
+        "cpc": 1.23,
+        "cpm": 11.31,
+        "frequency": 2.84
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_PROTOCOLO_MENSAGEM_V2_JUNHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 150,
+        "cost_per_result": 23.25,
+        "spend": 3487.86,
+        "reach": 54706,
+        "impressions": 257974,
+        "ctr": 1.35,
+        "cpc": 1.0,
+        "cpm": 13.52,
+        "frequency": 4.72
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_DEPOIMENTO_MENSAGEM_V3_AGOSTO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 36,
+        "cost_per_result": 16.98,
+        "spend": 611.39,
+        "reach": 16066,
+        "impressions": 47154,
+        "ctr": 1.95,
+        "cpc": 0.66,
+        "cpm": 12.97,
+        "frequency": 2.94
+      }
+    ],
+    "campaigns_bf_window": [
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_IMPLANTES_MENSAGEM_V2_JULHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 10,
+        "cost_per_result": 21.22,
+        "spend": 212.17,
+        "reach": 7247,
+        "impressions": 13670,
+        "ctr": 1.13,
+        "cpc": 1.37,
+        "cpm": 15.52,
+        "frequency": 1.89
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_INVISALIGN_MENSAGEM_V2_JULHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 5,
+        "cost_per_result": 43.12,
+        "spend": 215.59,
+        "reach": 7951,
+        "impressions": 12876,
+        "ctr": 1.2,
+        "cpc": 1.4,
+        "cpm": 16.74,
+        "frequency": 1.62
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_LENTES_MENSAGEM_V2_JULHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 2,
+        "cost_per_result": 81.03,
+        "spend": 162.07,
+        "reach": 6729,
+        "impressions": 11774,
+        "ctr": 0.95,
+        "cpc": 1.45,
+        "cpm": 13.77,
+        "frequency": 1.75
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_PROTOCOLO_MENSAGEM_V2_JUNHO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 14,
+        "cost_per_result": 67.04,
+        "spend": 938.53,
+        "reach": 16225,
+        "impressions": 43113,
+        "ctr": 1.46,
+        "cpc": 1.49,
+        "cpm": 21.77,
+        "frequency": 2.66
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_DEPOIMENTO_MENSAGEM_V3_AGOSTO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 4,
+        "cost_per_result": 55.13,
+        "spend": 220.51,
+        "reach": 7424,
+        "impressions": 16566,
+        "ctr": 1.62,
+        "cpc": 0.82,
+        "cpm": 13.31,
+        "frequency": 2.23
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_BLACKFRIDAY_NOVEMBRO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 23,
+        "cost_per_result": 23.57,
+        "spend": 542.11,
+        "reach": 11111,
+        "impressions": 34895,
+        "ctr": 1.21,
+        "cpc": 1.28,
+        "cpm": 15.54,
+        "frequency": 3.14
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "name": "GO_CONTRATE-SE",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 11,
+        "cost_per_result": 8.07,
+        "spend": 88.73,
+        "reach": 2716,
+        "impressions": 6493,
+        "ctr": 3.22,
+        "cpc": 0.42,
+        "cpm": 13.67,
+        "frequency": 2.39
+      }
+    ],
+    "top_ads_nov": [
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "Go_Dentaduraéaunicasolução_Setembro",
+        "ad_id": "120247787345890678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 17,
+        "cost_per_result": 53.47,
+        "spend": 909.06,
+        "reach": 15516,
+        "impressions": 38886,
+        "ctr": 1.82,
+        "cpc": 1.29,
+        "cpm": 23.38,
+        "frequency": 2.51
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_ColocarImplantessemCortar_Setembro",
+        "ad_id": "120248128818010678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 22,
+        "cost_per_result": 33.43,
+        "spend": 735.46,
+        "reach": 12268,
+        "impressions": 54661,
+        "ctr": 1.3,
+        "cpc": 1.04,
+        "cpm": 13.45,
+        "frequency": 4.46
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_72horas_Outubro",
+        "ad_id": "120248580968060678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 15,
+        "cost_per_result": 48.99,
+        "spend": 734.79,
+        "reach": 12916,
+        "impressions": 28059,
+        "ctr": 1.73,
+        "cpc": 1.52,
+        "cpm": 26.19,
+        "frequency": 2.17
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_ImplanteCargaImediata_Julho",
+        "ad_id": "120247463975200678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 32,
+        "cost_per_result": 18.57,
+        "spend": 594.11,
+        "reach": 15341,
+        "impressions": 39221,
+        "ctr": 1.15,
+        "cpc": 1.31,
+        "cpm": 15.15,
+        "frequency": 2.56
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_Autoridade_Novembro",
+        "ad_id": "120248750434050678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 19,
+        "cost_per_result": 30.47,
+        "spend": 578.92,
+        "reach": 14326,
+        "impressions": 46721,
+        "ctr": 0.91,
+        "cpc": 1.36,
+        "cpm": 12.39,
+        "frequency": 3.26
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_ColocacaoPacienteGabriela_Julho",
+        "ad_id": "120247464043270678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 20,
+        "cost_per_result": 27.58,
+        "spend": 551.65,
+        "reach": 16924,
+        "impressions": 34954,
+        "ctr": 1.22,
+        "cpc": 1.29,
+        "cpm": 15.78,
+        "frequency": 2.07
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_DepoimentoCarolos_Agosto",
+        "ad_id": "120247701130700678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 21,
+        "cost_per_result": 16.2,
+        "spend": 340.22,
+        "reach": 10676,
+        "impressions": 30777,
+        "ctr": 1.87,
+        "cpc": 0.59,
+        "cpm": 11.05,
+        "frequency": 2.88
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_31072026R2_Julho",
+        "ad_id": "120247464085440678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 14,
+        "cost_per_result": 24.06,
+        "spend": 336.86,
+        "reach": 12868,
+        "impressions": 28949,
+        "ctr": 0.87,
+        "cpc": 1.34,
+        "cpm": 11.64,
+        "frequency": 2.25
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "Go_Estático_Homem3_Agosto",
+        "ad_id": "120247701498480678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 23,
+        "cost_per_result": 14.01,
+        "spend": 322.31,
+        "reach": 13739,
+        "impressions": 26969,
+        "ctr": 1.59,
+        "cpc": 0.75,
+        "cpm": 11.95,
+        "frequency": 1.96
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_VáriosDepoimentos_Setembro",
+        "ad_id": "120248110272310678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 12,
+        "cost_per_result": 19.61,
+        "spend": 235.29,
+        "reach": 8698,
+        "impressions": 16176,
+        "ctr": 2.03,
+        "cpc": 0.72,
+        "cpm": 14.55,
+        "frequency": 1.86
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_Misterio1_Novembro",
+        "ad_id": "120248750012040678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 11,
+        "cost_per_result": 21.01,
+        "spend": 231.14,
+        "reach": 4654,
+        "impressions": 11203,
+        "ctr": 1.86,
+        "cpc": 1.11,
+        "cpm": 20.63,
+        "frequency": 2.41
+      },
+      {
+        "account": "[ID-088] Fiorini Odontologia - Pix",
+        "ad": "GO_Black_Novembro",
+        "ad_id": "120249061005970678",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 7,
+        "cost_per_result": 18.4,
+        "spend": 128.78,
+        "reach": 3430,
+        "impressions": 8417,
+        "ctr": 1.5,
+        "cpc": 1.02,
+        "cpm": 15.3,
+        "frequency": 2.45
+      }
+    ],
+    "extras": {
+      "deltas_pct_nov_vs_oct": {
+        "spend": 18.47,
+        "reach": 1.64,
+        "impressions": -2.72,
+        "clicks": 6.18,
+        "link_clicks": -19.15,
+        "ctr": 9.15,
+        "cpc": 11.58,
+        "cpm": 21.78,
+        "frequency": -4.28,
+        "conversations": 6.25,
+        "cost_per_conversation": 11.5,
+        "leads": -40.0
+      },
+      "nov_by_platform": {
+        "reach_facebook": 50149,
+        "reach_instagram": 27067,
+        "impressions_facebook": 307597,
+        "impressions_instagram_approx": 134177,
+        "note": "impressions_instagram_approx = total - facebook (messenger/audience network sem dados)"
+      },
+      "leads_note": "Leads (actions:lead) são residuais; as campanhas não são de cadastro, por isso o custo por lead (spend/leads) é muito alto e não deve ser usado como KPI.",
+      "adsets_nov_bf_campaign": [
+        {
+          "adset": "GO_INSTITUCIONAL_V1",
+          "results": 26,
+          "cost_per_result": 27.22,
+          "spend": 707.7,
+          "reach": 14795,
+          "impressions": 55138,
+          "ctr": 1.0,
+          "cpc": 1.28,
+          "cpm": 12.84,
+          "frequency": 3.73
+        },
+        {
+          "adset": "GO_LENTES_V1",
+          "results": 13,
+          "cost_per_result": 21.9,
+          "spend": 284.68,
+          "reach": 5302,
+          "impressions": 13757,
+          "ctr": 1.8,
+          "cpc": 1.15,
+          "cpm": 20.69,
+          "frequency": 2.59
+        },
+        {
+          "adset": "GO_PROTOCOLO_V1",
+          "results": 9,
+          "cost_per_result": 24.67,
+          "spend": 222.03,
+          "reach": 4408,
+          "impressions": 12341,
+          "ctr": 1.3,
+          "cpc": 1.38,
+          "cpm": 17.99,
+          "frequency": 2.8
+        },
+        {
+          "adset": "GO_ANTESEDEPOIS_V1",
+          "results": 4,
+          "cost_per_result": 18.51,
+          "spend": 74.04,
+          "reach": 5511,
+          "impressions": 7677,
+          "ctr": 0.7,
+          "cpc": 1.37,
+          "cpm": 9.64,
+          "frequency": 1.39
+        }
+      ],
+      "adsets_note": "Os 4 conjuntos acima somam exatamente R$ 1.288,45 / 52 conversas = campanha GO_BLACKFRIDAY_NOVEMBRO (atribuição por soma).",
+      "ads_with_novembro_in_name": [
+        {
+          "ad": "GO_Autoridade_Novembro",
+          "results": 19,
+          "spend": 578.92,
+          "reach": 14326,
+          "impressions": 46721
+        },
+        {
+          "ad": "GO_Misterio1_Novembro",
+          "results": 11,
+          "spend": 231.14,
+          "reach": 4654,
+          "impressions": 11203
+        },
+        {
+          "ad": "GO_Black_Novembro",
+          "results": 7,
+          "spend": 128.78,
+          "reach": 3430,
+          "impressions": 8417
+        },
+        {
+          "ad": "GO_NaMesa_Novembro",
+          "results": 6,
+          "spend": 109.46,
+          "reach": 2317,
+          "impressions": 5101
+        },
+        {
+          "ad": "GO_Misterio_Novembro",
+          "results": 3,
+          "spend": 91.78,
+          "reach": 2607,
+          "impressions": 6183
+        },
+        {
+          "ad": "GO_Misterio2_Novembro",
+          "results": 2,
+          "spend": 53.54,
+          "reach": 1430,
+          "impressions": 2554
+        },
+        {
+          "ad": "GO_AntesxDepois2_Novembro",
+          "results": 3,
+          "spend": 43.65,
+          "reach": 3732,
+          "impressions": 4945
+        },
+        {
+          "ad": "GO_AntesxDepois1_Novembro",
+          "results": 1,
+          "spend": 30.37,
+          "reach": 2083,
+          "impressions": 2729
+        },
+        {
+          "ad": "GO_Aluguel_Novembro",
+          "results": 0,
+          "spend": 20.79,
+          "reach": 723,
+          "impressions": 1057
+        },
+        {
+          "ad": "Depoimento-Rinaldo_Novembro",
+          "results": 0,
+          "spend": 0.76,
+          "reach": 53,
+          "impressions": 60
+        },
+        {
+          "ad": "GO_3medos_Novembro",
+          "results": 0,
+          "spend": 0.7,
+          "reach": 30,
+          "impressions": 35
+        },
+        {
+          "ad": "GO_Autoridade_Novembro",
+          "results": 0,
+          "spend": 0.02,
+          "reach": 3,
+          "impressions": 3
+        }
+      ],
+      "new_campaigns_nov": [
+        "GO_BLACKFRIDAY_NOVEMBRO",
+        "GO_CONTRATE-SE"
+      ],
+      "campaign_GO_CONTRATE-SE_note": "Campanha nova de nov (não aparece em 01-09/11), menor custo por conversa do mês (R$ 6,33)."
+    }
+  },
+  "google_ads": {
+    "accounts": [
+      {
+        "id": 3810152,
+        "name": "Fiorini Odonto",
+        "customer_id": "2500592362"
+      }
+    ],
+    "nov": {
+      "spend": 84.91,
+      "clicks": 178,
+      "impressions": 2416,
+      "ctr": 7.37,
+      "cpc": 0.48,
+      "conversions": 0,
+      "cost_per_conversion": null,
+      "conversion_value": 0,
+      "all_conversions": 0
+    },
+    "oct": {
+      "spend": 1091.17,
+      "clicks": 1548,
+      "impressions": 21078,
+      "ctr": 7.34,
+      "cpc": 0.7,
+      "conversions": 0,
+      "cost_per_conversion": null,
+      "conversion_value": 0,
+      "all_conversions": 83
+    },
+    "campaigns_nov": [
+      {
+        "name": "GO_PMAX_GERAL",
+        "type": "Performance_max",
+        "spend": 84.91,
+        "clicks": 178,
+        "impressions": 2416,
+        "ctr": 7.37,
+        "cpc": 0.48,
+        "conversions": 0,
+        "cost_per_conversion": null
+      }
+    ],
+    "campaigns_oct": [
+      {
+        "name": "GO_PMAX_GERAL",
+        "type": "Performance_max",
+        "spend": 1091.17,
+        "clicks": 1548,
+        "impressions": 21078,
+        "ctr": 7.34,
+        "cpc": 0.7,
+        "conversions": 0,
+        "cost_per_conversion": null
+      }
+    ],
+    "keywords_nov": [],
+    "daily_nov": {
+      "dates": [
+        "2026-11-01",
+        "2026-11-02"
+      ],
+      "spend": [
+        82.45,
+        2.46
+      ],
+      "clicks": [
+        175,
+        3
+      ],
+      "cpc": [
+        0.47,
+        0.82
+      ],
+      "ctr": [
+        7.38,
+        6.82
+      ],
+      "note": "O gráfico diário só retornou 01 e 02/11; nos demais dias de novembro não houve veiculação (sem dados)."
+    },
+    "extras": {
+      "deltas_pct_nov_vs_oct": {
+        "spend": -92.22,
+        "cpc": -32.33,
+        "ctr": 0.32
+      },
+      "note": "Conta com uma única campanha PMax que parou após 02/11. Zero conversões primárias em out e nov; em out houve 83 'todas as conversões' (ações secundárias). Sem palavras-chave (PMax não expõe keyword_view)."
+    }
+  },
+  "black_friday": {
+    "did_black_friday": true,
+    "evidence": [
+      {
+        "text": "Meta Ads: campanha 'GO_BLACKFRIDAY_NOVEMBRO' (nova em novembro, não existia em outubro) rodou o mês todo: R$ 1.288,45 investidos, 52 conversas iniciadas (custo R$ 24,78), alcance 18.825, 88.913 impressões. Já veiculava em 01-09/11 (R$ 221,51; 9 conversas).",
+        "strength": "forte"
+      },
+      {
+        "text": "Na janela BF (20-30/11) a campanha GO_BLACKFRIDAY_NOVEMBRO investiu R$ 542,11 e gerou 23 conversas (R$ 23,57 por conversa) — 2º menor custo/conversa entre as campanhas na janela.",
+        "strength": "forte"
+      },
+      {
+        "text": "Meta Ads: anúncio 'GO_Black_Novembro' com R$ 128,78 investidos, 7 conversas (R$ 18,40/conversa), alcance 3.430.",
+        "strength": "forte"
+      },
+      {
+        "text": "Anúncios novos de novembro 'GO_Misterio_Novembro', 'GO_Misterio1_Novembro', 'GO_Misterio2_Novembro' (16 conversas, R$ 376,46 somados) sugerem criativos de mistério/teaser típicos de esquenta BF — nome não cita black explicitamente.",
+        "strength": "provavel"
+      }
+    ],
+    "campaigns": [
+      {
+        "platform": "Meta Ads",
+        "name": "GO_BLACKFRIDAY_NOVEMBRO",
+        "period": "2026-11-01 a 2026-11-30",
+        "spend": 1288.45,
+        "results": 52,
+        "result_type": "Messaging Conversation Started 7d",
+        "cost_per_result": 24.78,
+        "reach": 18825,
+        "impressions": 88913,
+        "ctr": 1.14,
+        "cpc": 1.27,
+        "cpm": 14.49,
+        "frequency": 4.72
+      },
+      {
+        "platform": "Meta Ads",
+        "name": "GO_BLACKFRIDAY_NOVEMBRO",
+        "period": "2026-11-20 a 2026-11-30 (janela BF)",
+        "spend": 542.11,
+        "results": 23,
+        "result_type": "Messaging Conversation Started 7d",
+        "cost_per_result": 23.57,
+        "reach": 11111,
+        "impressions": 34895,
+        "ctr": 1.21,
+        "cpc": 1.28,
+        "cpm": 15.54,
+        "frequency": 3.14
+      },
+      {
+        "platform": "Meta Ads",
+        "name": "GO_BLACKFRIDAY_NOVEMBRO",
+        "period": "2026-11-01 a 2026-11-09",
+        "spend": 221.51,
+        "results": 9,
+        "result_type": "Messaging Conversation Started 7d",
+        "cost_per_result": 24.61,
+        "reach": 5813,
+        "impressions": 17237,
+        "ctr": 1.15,
+        "cpc": 1.11,
+        "cpm": 12.85,
+        "frequency": 2.97
+      },
+      {
+        "platform": "Meta Ads (anúncio)",
+        "name": "GO_Black_Novembro",
+        "period": "2026-11-01 a 2026-11-30",
+        "spend": 128.78,
+        "results": 7,
+        "result_type": "Messaging Conversation Started 7d",
+        "cost_per_result": 18.4,
+        "reach": 3430,
+        "impressions": 8417,
+        "ctr": 1.5,
+        "cpc": 1.02,
+        "cpm": 15.3,
+        "frequency": 2.45
+      }
+    ],
+    "posts": [],
+    "window": {
+      "bf_days": "20-30/11",
+      "rest_days": "01-19/11",
+      "meta_spend_per_day_bf": 216.34,
+      "meta_spend_per_day_rest": 235.36,
+      "meta_results_per_day_bf": 6.27,
+      "meta_results_per_day_rest": 10.68,
+      "ig_reach_per_day_bf": null,
+      "ig_reach_per_day_rest": null,
+      "meta_spend_bf_total": 2379.71,
+      "meta_spend_rest_total": 4471.89,
+      "meta_results_bf_total": 69,
+      "meta_results_rest_total": 203,
+      "meta_cost_per_result_bf": 34.49,
+      "meta_cost_per_result_rest": 22.03,
+      "bf_campaign_share_of_spend_in_window_pct": 22.78,
+      "bf_campaign_share_of_results_in_window_pct": 33.33,
+      "note": "Na janela BF a conta caiu de ~10,7 para ~6,3 conversas/dia e o custo por conversa subiu de R$ 22,03 para R$ 34,49; a campanha BF manteve custo estável (~R$ 23,6), a queda veio das campanhas perenes (PROTOCOLO: 14 conversas a R$ 67,04 na janela). Sem Instagram conectado, não há alcance IG."
+    }
+  },
+  "warnings": [
+    "Facebook (página) 3672503 inativa: retornou 'integration_expired' — sem dados de página (alcance, seguidores, mensagens). Reintegrar no Reportei.",
+    "Cliente não tem Instagram conectado no Reportei — sem métricas orgânicas de IG nem posts.",
+    "Meta Ads: não existe métrica diária de conversas (chart); daily_nov.conversations = null. Janela BF calculada com consultas de período (20-30/11 vs 01-19/11).",
+    "Google Ads: campanha PMax só veiculou em 01-02/11 (R$ 84,91) — praticamente pausada em novembro (-92% vs out). Zero conversões primárias configuradas/registradas; PMax não fornece palavras-chave.",
+    "Meta Ads leads (3 em nov) são residuais; custo por lead (R$ 2.283,87) é spend/leads e não reflete objetivo das campanhas.",
+    "Uma consulta de campanhas de 10-14/11 deu timeout (não necessária: janelas 01-09, 20-30 e mês completo foram obtidas)."
+  ]
+}

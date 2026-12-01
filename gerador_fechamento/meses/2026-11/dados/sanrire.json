@@ -1,0 +1,1451 @@
+{
+  "client": "Instituto Sanrire",
+  "project_id": 1292582,
+  "slug": "sanrire",
+  "period": {
+    "nov": [
+      "2026-11-01",
+      "2026-11-30"
+    ],
+    "oct": [
+      "2026-10-01",
+      "2026-10-31"
+    ]
+  },
+  "collected_at": "2026-12-01",
+  "integrations": [
+    {
+      "id": 3845077,
+      "slug": "facebook",
+      "name": "Instituto Sanrire",
+      "status": "active",
+      "data_ok": true,
+      "note": "Página sem atividade: alcance 0 em nov, 4 seguidores, 0 posts."
+    },
+    {
+      "id": 3845078,
+      "slug": "facebook",
+      "name": "Sanrire",
+      "status": "active",
+      "data_ok": true,
+      "note": "Dados ok; 0 posts orgânicos, alcance quase todo pago."
+    },
+    {
+      "id": 3845079,
+      "slug": "instagram_business",
+      "name": "instituto.sanrire",
+      "status": "inactive",
+      "data_ok": false,
+      "note": "Insights negados pelo Instagram; só lista de posts com curtidas/comentários públicos e seguidores (7343, possivelmente defasado)."
+    },
+    {
+      "id": 3845074,
+      "slug": "facebook_ads",
+      "name": "CONTA DE ANÚNCIO 02 - SANRIRE - 20/10/23",
+      "status": "active",
+      "data_ok": false,
+      "note": "no_data_in_period em nov e out (sem veiculação)."
+    },
+    {
+      "id": 3845075,
+      "slug": "facebook_ads",
+      "name": "CA 03 - SANRIRE",
+      "status": "active",
+      "data_ok": true,
+      "note": ""
+    },
+    {
+      "id": 3844790,
+      "slug": "chatgpt_ads",
+      "name": "Instituto Sanrire Odontologia e Health Center",
+      "status": "active",
+      "data_ok": true,
+      "note": "Conectada em 02/11; gasto em nov só 01-05/11."
+    },
+    {
+      "id": 3728922,
+      "slug": "youtube",
+      "name": "Instituto Sanrire",
+      "status": "active",
+      "data_ok": true,
+      "note": "Série diária de nov com 28 dias; nenhum vídeo publicado em nov."
+    },
+    {
+      "id": 3672498,
+      "slug": "google_adwords",
+      "name": "Dra. Ingrid Aquino",
+      "status": "active",
+      "data_ok": true,
+      "note": ""
+    }
+  ],
+  "meta_ads": {
+    "accounts": [
+      {
+        "id": 3845075,
+        "name": "CA 03 - SANRIRE",
+        "has_data_nov": true,
+        "has_data_oct": true
+      },
+      {
+        "id": 3845074,
+        "name": "CONTA DE ANÚNCIO 02 - SANRIRE - 20/10/23",
+        "has_data_nov": false,
+        "has_data_oct": false,
+        "note": "no_data_in_period em nov e out (conta sem veiculação); totais = somente CA 03"
+      }
+    ],
+    "nov": {
+      "spend": 8937.46,
+      "reach": 67045,
+      "impressions": 207452,
+      "clicks": 1824,
+      "link_clicks": 1311,
+      "ctr": 0.8792,
+      "cpc": 4.8999,
+      "cpm": 43.0821,
+      "frequency": 3.0942,
+      "conversations": 120,
+      "cost_per_conversation": 74.4788,
+      "leads": 23,
+      "cost_per_lead": 388.5852,
+      "results": 120
+    },
+    "oct": {
+      "spend": 9065.15,
+      "reach": 80025,
+      "impressions": 349847,
+      "clicks": 2323,
+      "link_clicks": 1902,
+      "ctr": 0.664,
+      "cpc": 3.9023,
+      "cpm": 25.9118,
+      "frequency": 4.3717,
+      "conversations": 125,
+      "cost_per_conversation": 72.5212,
+      "leads": 9,
+      "cost_per_lead": 1007.2389,
+      "results": 125
+    },
+    "daily_nov": {
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "spend": [
+        324.13,
+        317.5,
+        325.05,
+        284.15,
+        370.13,
+        234.45,
+        213.07,
+        203.65,
+        468.33,
+        300.92,
+        281.71,
+        350.18,
+        231.14,
+        228.94,
+        286.75,
+        430.36,
+        247.98,
+        284.43,
+        295.86,
+        251.26,
+        270.9,
+        353,
+        381.21,
+        341.29,
+        233.75,
+        247.14,
+        267.59,
+        249.12,
+        312.25,
+        351.22
+      ],
+      "conversations": null
+    },
+    "campaigns_nov": [
+      {
+        "account": "CA 03 - SANRIRE",
+        "name": "[ESTÉTICA ORO-FACIAL] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 84,
+        "cost_per_result": 71.8077,
+        "spend": 6031.85,
+        "reach": 51992,
+        "impressions": 128729,
+        "ctr": 0.79,
+        "cpc": 5.931,
+        "cpm": 46.857,
+        "frequency": 2.4759
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "name": "[FACETAS] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 36,
+        "cost_per_result": 80.7114,
+        "spend": 2905.61,
+        "reach": 26278,
+        "impressions": 78723,
+        "ctr": 1.0251,
+        "cpc": 3.6005,
+        "cpm": 36.9093,
+        "frequency": 2.9958
+      }
+    ],
+    "campaigns_oct": [
+      {
+        "account": "CA 03 - SANRIRE",
+        "name": "[ESTÉTICA ORO-FACIAL] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 81,
+        "cost_per_result": 75.3327,
+        "spend": 6101.95,
+        "reach": 69787,
+        "impressions": 270477,
+        "ctr": 0.5808,
+        "cpc": 3.8841,
+        "cpm": 22.56,
+        "frequency": 3.8758
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "name": "[FACETAS] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 44,
+        "cost_per_result": 67.3455,
+        "spend": 2963.2,
+        "reach": 25346,
+        "impressions": 79370,
+        "ctr": 0.9475,
+        "cpc": 3.9404,
+        "cpm": 37.334,
+        "frequency": 3.1315
+      }
+    ],
+    "campaigns_bf_window": [
+      {
+        "account": "CA 03 - SANRIRE",
+        "name": "[ESTÉTICA ORO-FACIAL] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 20,
+        "cost_per_result": 110.2915,
+        "spend": 2205.83,
+        "reach": 23057,
+        "impressions": 42483,
+        "ctr": 0.7344,
+        "cpc": 7.07,
+        "cpm": 51.9227,
+        "frequency": 1.8425
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "name": "[FACETAS] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 9,
+        "cost_per_result": 116.9889,
+        "spend": 1052.9,
+        "reach": 5795,
+        "impressions": 12848,
+        "ctr": 2.0392,
+        "cpc": 4.0187,
+        "cpm": 81.9505,
+        "frequency": 2.2171
+      }
+    ],
+    "top_ads_nov": [
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "Roteiro 9 - Maio",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 39,
+        "cost_per_result": 67.0146,
+        "spend": 2613.57,
+        "reach": 35271,
+        "impressions": 70338,
+        "ctr": 0.553,
+        "cpc": 6.7187,
+        "cpm": 37.1573,
+        "frequency": 1.9942
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "Roteiro 9 - Março",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 21,
+        "cost_per_result": 88.521,
+        "spend": 1858.94,
+        "reach": 18401,
+        "impressions": 25880,
+        "ctr": 1.051,
+        "cpc": 6.8343,
+        "cpm": 71.8292,
+        "frequency": 1.4064
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "Criativo 2 - Junho",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 11,
+        "cost_per_result": 95.7018,
+        "spend": 1052.72,
+        "reach": 11847,
+        "impressions": 20763,
+        "ctr": 1.4449,
+        "cpc": 3.5091,
+        "cpm": 50.7017,
+        "frequency": 1.7526
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "Criativo 3 - Junho",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 6,
+        "cost_per_result": 18.0633,
+        "spend": 108.38,
+        "reach": 4476,
+        "impressions": 8809,
+        "ctr": 0.5222,
+        "cpc": 2.3561,
+        "cpm": 12.3033,
+        "frequency": 1.9681
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "Roteiro 01 - Agosto",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 5,
+        "cost_per_result": 82.392,
+        "spend": 411.96,
+        "reach": 3638,
+        "impressions": 5121,
+        "ctr": 1.1716,
+        "cpc": 6.866,
+        "cpm": 80.4452,
+        "frequency": 1.4076
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "08 - Criativo - Abril",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 3,
+        "cost_per_result": 121.28,
+        "spend": 363.84,
+        "reach": 4013,
+        "impressions": 6720,
+        "ctr": 0.9375,
+        "cpc": 5.7752,
+        "cpm": 54.1429,
+        "frequency": 1.6746
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "Criativo 4 - Junho",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 3,
+        "cost_per_result": 48.4167,
+        "spend": 145.25,
+        "reach": 2942,
+        "impressions": 4752,
+        "ctr": 1.5362,
+        "cpc": 1.9897,
+        "cpm": 30.5661,
+        "frequency": 1.6152
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "06 - Criativo - Abril",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 3,
+        "cost_per_result": 45.78,
+        "spend": 137.34,
+        "reach": 1200,
+        "impressions": 1790,
+        "ctr": 2.1229,
+        "cpc": 3.6142,
+        "cpm": 76.7263,
+        "frequency": 1.4917
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "10 - Criativo - Abril",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 2,
+        "cost_per_result": 142.165,
+        "spend": 284.33,
+        "reach": 4775,
+        "impressions": 7366,
+        "ctr": 0.6381,
+        "cpc": 6.0496,
+        "cpm": 38.6003,
+        "frequency": 1.5426
+      },
+      {
+        "account": "CA 03 - SANRIRE",
+        "ad": "Criativo 10 - Julho",
+        "result_type": "Conversas por mensagem iniciadas (7d)",
+        "results": 2,
+        "cost_per_result": 107.105,
+        "spend": 214.21,
+        "reach": 2162,
+        "impressions": 3601,
+        "ctr": 2.1105,
+        "cpc": 2.8186,
+        "cpm": 59.4863,
+        "frequency": 1.6656
+      }
+    ],
+    "extras": {
+      "result_type_note": "Todas as campanhas otimizam para conversas por mensagem (messaging_conversation_started_7d); 'results' = conversas.",
+      "leads_note": "leads = fb_ads:actions_lead (Total Leads, inclui leads via Messenger/Meta); campanhas não são de cadastro.",
+      "ads_active_nov_count": 62,
+      "ads_source": "fb_ads:grouped_ads (anúncios agrupados por nome); fb_ads:ads deu timeout",
+      "adsets_bf_window": [
+        "02 - [ABERTO] [V3] [ASA NORTE +8KM] [ADVANTAGE] [SEGMENTO DE PÚBLICO] — Cópia (2 conjuntos, um por campanha)"
+      ],
+      "period_split": {
+        "rest_01_19": {
+          "spend": 5678.73,
+          "conversations": 91,
+          "cost_per_conversation": 62.4
+        },
+        "bf_20_30": {
+          "spend": 3258.73,
+          "conversations": 29,
+          "cost_per_conversation": 112.37
+        }
+      }
+    }
+  },
+  "google_ads": {
+    "accounts": [
+      {
+        "id": 3672498,
+        "name": "Dra. Ingrid Aquino"
+      }
+    ],
+    "nov": {
+      "spend": 7085.63,
+      "clicks": 19645,
+      "impressions": 794254,
+      "ctr": 2.47,
+      "cpc": 0.3607,
+      "conversions": 133.0,
+      "cost_per_conversion": 53.28,
+      "conversion_value": 0,
+      "all_conversions": 470.0,
+      "all_conversions_value": 20,
+      "cost_per_all_conversions": 15.08,
+      "conversion_rate": 0.524
+    },
+    "oct": {
+      "spend": 7007.89,
+      "clicks": 23521,
+      "impressions": 572690,
+      "ctr": 4.11,
+      "cpc": 0.2979,
+      "conversions": 157.0,
+      "cost_per_conversion": 44.64,
+      "conversion_value": 0,
+      "all_conversions": 456.0,
+      "all_conversions_value": 13
+    },
+    "campaigns_nov": [
+      {
+        "name": "[GO] - [PMAX] - INSTITUTO SANRIRE - LEADS",
+        "type": "Performance_max",
+        "spend": 1519.33,
+        "clicks": 10004,
+        "impressions": 168785,
+        "ctr": 5.93,
+        "cpc": 0.15,
+        "conversions": 112.0,
+        "cost_per_conversion": 13.57
+      },
+      {
+        "name": "[GO] - [DEMAND GEN] - INSTITUTO SANRIRE - IMPLANTES",
+        "type": "Demand_gen",
+        "spend": 772.54,
+        "clicks": 9060,
+        "impressions": 614018,
+        "ctr": 1.48,
+        "cpc": 0.09,
+        "conversions": 7.0,
+        "cost_per_conversion": 110.36
+      },
+      {
+        "name": "[GO] - [SEARCH] [TERMOS GERAIS] CLÍNICA ODONTO",
+        "type": "Search",
+        "spend": 902.63,
+        "clicks": 226,
+        "impressions": 4228,
+        "ctr": 5.35,
+        "cpc": 3.99,
+        "conversions": 0.0,
+        "cost_per_conversion": null
+      },
+      {
+        "name": "[GO] - [SEARCH] - IMPLANTE/ PRÓTESE - LP + LIGAÇÃO",
+        "type": "Search",
+        "spend": 1810.55,
+        "clicks": 198,
+        "impressions": 4891,
+        "ctr": 4.05,
+        "cpc": 9.14,
+        "conversions": 12.0,
+        "cost_per_conversion": 150.88
+      },
+      {
+        "name": "[GO] - [SEARCH] - ENDODONTIA - LP e LIGAÇÃO",
+        "type": "Search",
+        "spend": 889.78,
+        "clicks": 65,
+        "impressions": 795,
+        "ctr": 8.18,
+        "cpc": 13.69,
+        "conversions": 0.0,
+        "cost_per_conversion": null
+      },
+      {
+        "name": "[GO] - [SEARCH] - LENTE DE CONTATO - LP + LIGAÇÃO",
+        "type": "Search",
+        "spend": 918.69,
+        "clicks": 62,
+        "impressions": 1209,
+        "ctr": 5.13,
+        "cpc": 14.82,
+        "conversions": 2.0,
+        "cost_per_conversion": 459.35
+      },
+      {
+        "name": "[GO] - BM | Search | Instituto Sanrire",
+        "type": "Search",
+        "spend": 272.1,
+        "clicks": 30,
+        "impressions": 328,
+        "ctr": 9.15,
+        "cpc": 9.07,
+        "conversions": 0.0,
+        "cost_per_conversion": null
+      }
+    ],
+    "campaigns_oct": [
+      {
+        "name": "[GO] - [PMAX] - INSTITUTO SANRIRE - LEADS",
+        "type": "Performance_max",
+        "spend": 1519.91,
+        "clicks": 12728,
+        "impressions": 215784,
+        "ctr": 5.9,
+        "cpc": 0.12,
+        "conversions": 133.46,
+        "cost_per_conversion": 11.39
+      },
+      {
+        "name": "[GO] - [DEMAND GEN] - INSTITUTO SANRIRE - IMPLANTES",
+        "type": "Demand_gen",
+        "spend": 685.94,
+        "clicks": 10229,
+        "impressions": 346386,
+        "ctr": 2.95,
+        "cpc": 0.07,
+        "conversions": 4.55,
+        "cost_per_conversion": 150.86
+      },
+      {
+        "name": "[GO] - [SEARCH] [TERMOS GERAIS] CLÍNICA ODONTO",
+        "type": "Search",
+        "spend": 912.08,
+        "clicks": 239,
+        "impressions": 4045,
+        "ctr": 5.91,
+        "cpc": 3.82,
+        "conversions": 0.0,
+        "cost_per_conversion": null
+      },
+      {
+        "name": "[GO] - [SEARCH] - IMPLANTE/ PRÓTESE - LP + LIGAÇÃO",
+        "type": "Search",
+        "spend": 1898.74,
+        "clicks": 195,
+        "impressions": 4805,
+        "ctr": 4.06,
+        "cpc": 9.74,
+        "conversions": 15.0,
+        "cost_per_conversion": 126.58
+      },
+      {
+        "name": "[GO] - [SEARCH] - LENTE DE CONTATO - LP + LIGAÇÃO",
+        "type": "Search",
+        "spend": 899.09,
+        "clicks": 54,
+        "impressions": 981,
+        "ctr": 5.5,
+        "cpc": 16.65,
+        "conversions": 2.0,
+        "cost_per_conversion": 449.54
+      },
+      {
+        "name": "[GO] - [SEARCH] - ENDODONTIA - LP e LIGAÇÃO",
+        "type": "Search",
+        "spend": 906.18,
+        "clicks": 44,
+        "impressions": 454,
+        "ctr": 9.69,
+        "cpc": 20.59,
+        "conversions": 2.0,
+        "cost_per_conversion": 453.09
+      },
+      {
+        "name": "[GO] - BM | Search | Instituto Sanrire",
+        "type": "Search",
+        "spend": 185.95,
+        "clicks": 32,
+        "impressions": 235,
+        "ctr": 13.62,
+        "cpc": 5.81,
+        "conversions": 0.0,
+        "cost_per_conversion": null
+      }
+    ],
+    "keywords_nov": [
+      {
+        "keyword": "\"odontologia brasília\"",
+        "clicks": 76,
+        "impressions": 1455,
+        "cost": 312.6,
+        "conversions": 0.0,
+        "cpc": 4.11,
+        "abs_top_impression_pct": 23.5
+      },
+      {
+        "keyword": "protese dentaria de silicone",
+        "clicks": 73,
+        "impressions": 1810,
+        "cost": 656.31,
+        "conversions": 3.0,
+        "cpc": 8.99,
+        "abs_top_impression_pct": 22.2
+      },
+      {
+        "keyword": "\"clínica odontológica brasília\"",
+        "clicks": 63,
+        "impressions": 1112,
+        "cost": 244.66,
+        "conversions": 0.0,
+        "cpc": 3.88,
+        "abs_top_impression_pct": 21.4
+      },
+      {
+        "keyword": "clinica de protese dentaria",
+        "clicks": 38,
+        "impressions": 748,
+        "cost": 372.67,
+        "conversions": 3.0,
+        "cpc": 9.81,
+        "abs_top_impression_pct": 24.7
+      },
+      {
+        "keyword": "implante dental",
+        "clicks": 37,
+        "impressions": 1022,
+        "cost": 370.49,
+        "conversions": 3.0,
+        "cpc": 10.01,
+        "abs_top_impression_pct": 23.5
+      },
+      {
+        "keyword": "\"clínicas odontológicas em brasília\"",
+        "clicks": 24,
+        "impressions": 479,
+        "cost": 79.83,
+        "conversions": 0.0,
+        "cpc": 3.33,
+        "abs_top_impression_pct": 25.2
+      },
+      {
+        "keyword": "\"endodontista\"",
+        "clicks": 21,
+        "impressions": 221,
+        "cost": 336.82,
+        "conversions": 0.0,
+        "cpc": 16.04,
+        "abs_top_impression_pct": 58.3
+      },
+      {
+        "keyword": "implantes dentários brasília",
+        "clicks": 19,
+        "impressions": 640,
+        "cost": 198.88,
+        "conversions": 1.0,
+        "cpc": 10.47,
+        "abs_top_impression_pct": 24.9
+      },
+      {
+        "keyword": "\"lente dental\"",
+        "clicks": 17,
+        "impressions": 293,
+        "cost": 329.59,
+        "conversions": 1.0,
+        "cpc": 19.39,
+        "abs_top_impression_pct": 62.5
+      },
+      {
+        "keyword": "\"dentista brasília df\"",
+        "clicks": 17,
+        "impressions": 328,
+        "cost": 88.41,
+        "conversions": 0.0,
+        "cpc": 5.2,
+        "abs_top_impression_pct": 18.7
+      }
+    ],
+    "daily_nov": {
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "spend": [
+        139.02,
+        272.17,
+        308.96,
+        287.7,
+        292.06,
+        210.69,
+        124.61,
+        232.86,
+        314.78,
+        261.36,
+        213.69,
+        316.68,
+        211.17,
+        111.93,
+        249.8,
+        289.85,
+        232.51,
+        308.55,
+        244.3,
+        197.17,
+        258.89,
+        237.97,
+        244.33,
+        239.18,
+        234.91,
+        217.23,
+        204.04,
+        185.71,
+        194.2,
+        249.29
+      ],
+      "conversions": [
+        1.0,
+        11.0,
+        5.0,
+        3.0,
+        5.0,
+        3.0,
+        1.0,
+        4.0,
+        6.0,
+        1.0,
+        6.0,
+        2.0,
+        2.0,
+        1.0,
+        5.0,
+        4.0,
+        9.0,
+        3.0,
+        8.0,
+        6.0,
+        10.0,
+        5.0,
+        2.0,
+        4.0,
+        6.0,
+        3.0,
+        3.0,
+        5.0,
+        2.0,
+        7.0
+      ],
+      "cpc": [
+        0.131,
+        0.2763,
+        0.4333,
+        0.4346,
+        0.2707,
+        0.314,
+        0.2274,
+        0.3507,
+        0.482,
+        0.4216,
+        0.296,
+        0.5296,
+        0.3999,
+        0.2532,
+        0.2058,
+        0.4705,
+        0.3031,
+        0.5058,
+        0.3805,
+        0.2969,
+        0.4216,
+        0.3973,
+        0.4402,
+        0.4573,
+        0.4946,
+        0.4806,
+        0.4544,
+        0.3132,
+        0.4867,
+        0.473
+      ]
+    },
+    "extras": {
+      "keywords_note": "Palavras-chave só das campanhas Search (654 termos; 581 cliques, R$ 4.793,76, 14 conversões em nov). Top 10 por cliques.",
+      "conversion_value_note": "conversions_value = 0 (sem valor configurado nas ações de conversão).",
+      "campaign_count_nov": 7,
+      "ads_count_nov": 13
+    }
+  },
+  "instagram": {
+    "handle": "instituto.sanrire",
+    "nov": {
+      "followers_total": 7343,
+      "followers_gained": null,
+      "reach": null,
+      "views": null,
+      "profile_visits": null,
+      "website_clicks": null,
+      "interactions": null,
+      "likes": 319,
+      "comments": 34,
+      "shares": null,
+      "saves": null,
+      "posts_count": 3,
+      "reels_count": 7,
+      "stories_count": null,
+      "organic_reach": null,
+      "paid_reach": null
+    },
+    "oct": {
+      "followers_total": null,
+      "followers_gained": null,
+      "reach": null,
+      "views": null,
+      "profile_visits": null,
+      "website_clicks": null,
+      "interactions": null,
+      "likes": 279,
+      "comments": 37,
+      "shares": null,
+      "saves": null,
+      "posts_count": 0,
+      "reels_count": 9,
+      "stories_count": null,
+      "organic_reach": null,
+      "paid_reach": null
+    },
+    "daily_reach_nov": null,
+    "top_posts_nov": [
+      {
+        "date": "2026-11-12",
+        "type": "Reels",
+        "caption": "Toda noiva sonha com cada detalhe do grande dia. Para a Ana, um deles era poder sorrir com a confiança de quem se reconhece no próprio sorriso! Ela já tinha…",
+        "views": null,
+        "reach": null,
+        "likes": 111,
+        "comments": 14,
+        "shares": null,
+        "saves": null,
+        "interactions": null,
+        "engagement_rate": null,
+        "permalink": "https://www.instagram.com/reel/DfpXn-DudaB/"
+      },
+      {
+        "date": "2026-11-13",
+        "type": "Carousel",
+        "caption": "A vida é boa demais! 💙 Santé! 💫",
+        "views": null,
+        "reach": null,
+        "likes": 33,
+        "comments": 6,
+        "shares": null,
+        "saves": null,
+        "interactions": null,
+        "engagement_rate": null,
+        "permalink": "https://www.instagram.com/p/Dfr0zCdlhph/"
+      },
+      {
+        "date": "2026-11-16",
+        "type": "Reels",
+        "caption": "Pequenos detalhes podem transformar a forma como você se sente ao sorrir! O Instituto Sanrire une precisão técnica, olhar sensível e atendimento individualizado",
+        "views": null,
+        "reach": null,
+        "likes": 30,
+        "comments": 2,
+        "shares": null,
+        "saves": null,
+        "interactions": null,
+        "engagement_rate": null,
+        "permalink": "https://www.instagram.com/reel/Df0DfjZOWWa/"
+      },
+      {
+        "date": "2026-11-19",
+        "type": "Carousel",
+        "caption": "Existem sonhos que não cabem em um único momento. Quando florescem, a vida inteira sente. E foi assim com a Geovana. O sonho de ter o sorriso que sempre desejou",
+        "views": null,
+        "reach": null,
+        "likes": 23,
+        "comments": 5,
+        "shares": null,
+        "saves": null,
+        "interactions": null,
+        "engagement_rate": null,
+        "permalink": "https://www.instagram.com/p/Df76mNAmXiZ/"
+      },
+      {
+        "date": "2026-11-18",
+        "type": "Reels",
+        "caption": "Antes mesmo de materializarmos sonhos, sonhávamos em construir um ambiente onde cada pessoa se sentisse acolhida, segura e especial!...",
+        "views": null,
+        "reach": null,
+        "likes": 23,
+        "comments": 1,
+        "shares": null,
+        "saves": null,
+        "interactions": null,
+        "engagement_rate": null,
+        "permalink": "https://www.instagram.com/reel/Df5ev9_uTFC/"
+      },
+      {
+        "date": "2026-11-07",
+        "type": "Carousel",
+        "caption": "Não espere o calendário virar para começar uma nova história! Ainda dá tempo. E nós esperamos por você! 💙 Santé! 💫",
+        "views": null,
+        "reach": null,
+        "likes": 22,
+        "comments": 1,
+        "shares": null,
+        "saves": null,
+        "interactions": null,
+        "engagement_rate": null,
+        "permalink": "https://www.instagram.com/p/Dfcr9jgCQZc/"
+      },
+      {
+        "date": "2026-11-23",
+        "type": "Reels",
+        "caption": "2026 já está na reta final. E 2027 está logo ali! Nessa época, começamos a listar o que queremos mudar... O seu momento Sanrire pode ser agora! 💙",
+        "views": null,
+        "reach": null,
+        "likes": 22,
+        "comments": 1,
+        "shares": null,
+        "saves": null,
+        "interactions": null,
+        "engagement_rate": null,
+        "permalink": "https://www.instagram.com/reel/DgGKf4AOjlw/"
+      },
+      {
+        "date": "2026-11-03",
+        "type": "Reels",
+        "caption": "Às vezes, aquele pequeno incômodo nos dentes é um sinal de que você precisa procurar um dentista. Afinal, o que parece simples hoje pode se tornar mais complexo",
+        "views": null,
+        "reach": null,
+        "likes": 21,
+        "comments": 1,
+        "shares": null,
+        "saves": null,
+        "interactions": null,
+        "engagement_rate": null,
+        "permalink": "https://www.instagram.com/reel/DfS0Up4uuip/"
+      }
+    ],
+    "audience": {
+      "gender": null,
+      "age": null,
+      "top_cities": null
+    },
+    "extras": {
+      "status_note": "Integração INATIVA: Instagram negou acesso aos insights ('Instagram denied access to this account's insights'). Só foi possível listar os posts e suas curtidas/comentários públicos.",
+      "followers_note": "followers_total 7343 veio de ig:followers_count (tipo last_day) sem comparação; provavelmente último valor armazenado antes da integração ficar inativa — usar com ressalva.",
+      "likes_comments_note": "likes/comments = soma das curtidas e comentários públicos dos posts publicados no mês (10 em nov: 3 carrosséis + 7 reels; 9 reels em out).",
+      "media_total_nov": 10,
+      "media_total_oct": 9,
+      "top_posts_rank": "ordenado por curtidas + comentários (únicas métricas disponíveis)"
+    }
+  },
+  "facebook": [
+    {
+      "page": "Sanrire",
+      "integration_id": 3845078,
+      "nov": {
+        "page_reach": 174083,
+        "views": 229674,
+        "followers_total": 47,
+        "new_followers": 5,
+        "posts_count": 0,
+        "messages_new": 0,
+        "engagement": 1523
+      },
+      "oct": {
+        "page_reach": 148901,
+        "views": 213556,
+        "followers_total": 42,
+        "new_followers": 4,
+        "posts_count": 0,
+        "messages_new": 0,
+        "engagement": 1068
+      },
+      "daily_reach_nov": [
+        5790,
+        6388,
+        7032,
+        6002,
+        5853,
+        4193,
+        4633,
+        4578,
+        5618,
+        5804,
+        5405,
+        7213,
+        10000,
+        5027,
+        6465,
+        7745,
+        5994,
+        5634,
+        4764,
+        3960,
+        5245,
+        6631,
+        7505,
+        6743,
+        4459,
+        3949,
+        4106,
+        4817,
+        6292,
+        6238
+      ],
+      "extras": {
+        "page_reach_note": "fb:page_reach = soma do alcance diário (não único)",
+        "unique_viewers_nov": 86434,
+        "engagement_rate_pct": {
+          "nov": 0.663,
+          "oct": 0.5
+        },
+        "views_organic": {
+          "nov": 62,
+          "oct": 44
+        },
+        "views_paid": {
+          "nov": 229612,
+          "oct": 213512
+        },
+        "reels_count": {
+          "nov": 0,
+          "oct": 0
+        },
+        "note": "Página sem posts orgânicos em out/nov; alcance e visualizações vêm quase 100% de anúncios (Meta Ads)."
+      }
+    },
+    {
+      "page": "Instituto Sanrire",
+      "integration_id": 3845077,
+      "nov": {
+        "page_reach": 0,
+        "views": 0,
+        "followers_total": 4,
+        "new_followers": 0,
+        "posts_count": 0,
+        "messages_new": 0,
+        "engagement": 0
+      },
+      "oct": {
+        "page_reach": 1,
+        "views": 3,
+        "followers_total": 4,
+        "new_followers": 0,
+        "posts_count": 0,
+        "messages_new": 0,
+        "engagement": 0
+      },
+      "daily_reach_nov": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extras": {
+        "note": "Página praticamente inativa (4 seguidores, sem alcance em nov)."
+      }
+    }
+  ],
+  "youtube": {
+    "nov": {
+      "subscribers_total": 100,
+      "subscribers_gained": 3,
+      "subscribers_lost": 0,
+      "subscribers_net": 3,
+      "views": 26867,
+      "watch_time_minutes": 5955,
+      "watch_time_hours": 99.2,
+      "likes": 2,
+      "comments": 0,
+      "shares": 4,
+      "videos_published": 0,
+      "avg_view_duration_s": 39,
+      "avg_view_pct": 67.11
+    },
+    "oct": {
+      "subscribers_total": null,
+      "subscribers_gained": 3,
+      "subscribers_lost": 0,
+      "subscribers_net": 3,
+      "views": 56879,
+      "watch_time_minutes": 12228,
+      "watch_time_hours": 203.8,
+      "likes": 12,
+      "comments": 0,
+      "shares": 6,
+      "videos_published": null
+    },
+    "daily_views_nov": [
+      1908,
+      1224,
+      652,
+      564,
+      455,
+      317,
+      578,
+      527,
+      308,
+      482,
+      558,
+      170,
+      189,
+      301,
+      841,
+      897,
+      998,
+      1147,
+      1835,
+      1507,
+      1414,
+      1281,
+      1294,
+      1216,
+      1197,
+      1364,
+      1476,
+      2167
+    ],
+    "top_videos_nov": [
+      {
+        "title": "Instituto Sanrire | No Coração de Brasília",
+        "views": 12337,
+        "avg_view_duration_s": 48,
+        "avg_view_pct": 75.86,
+        "shares": 0,
+        "comments": 0,
+        "subscribers_gained": 0
+      },
+      {
+        "title": "Instituto Sanrire | Odontologia de Excelência em Brasília",
+        "views": 9131,
+        "avg_view_duration_s": 24,
+        "avg_view_pct": 83.28,
+        "shares": 0,
+        "comments": 0,
+        "subscribers_gained": 1
+      },
+      {
+        "title": "Venha Viver a Experiência Sanrire | Instituto Sanrire",
+        "views": 4843,
+        "avg_view_duration_s": 19,
+        "avg_view_pct": 78.93,
+        "shares": 0,
+        "comments": 0,
+        "subscribers_gained": 0
+      },
+      {
+        "title": "Medo de implante? A tecnologia de hoje resolve isso.",
+        "views": 206,
+        "avg_view_duration_s": 21,
+        "avg_view_pct": 16.46,
+        "shares": 0,
+        "comments": 0,
+        "subscribers_gained": 0
+      },
+      {
+        "title": "Cirurgia parendodôntica: uma alternativa para salvar dentes.",
+        "views": 165,
+        "avg_view_duration_s": 195,
+        "avg_view_pct": 49.11,
+        "shares": 1,
+        "comments": 0,
+        "subscribers_gained": 0
+      },
+      {
+        "title": "O Mito das Facetas Dentárias | Instituto Sanrire",
+        "views": 80,
+        "avg_view_duration_s": 18,
+        "avg_view_pct": 52.04,
+        "shares": 0,
+        "comments": 0,
+        "subscribers_gained": 0
+      },
+      {
+        "title": "Pós operatório de cirurgia parendodôntica.",
+        "views": 18,
+        "avg_view_duration_s": 72,
+        "avg_view_pct": 28.25,
+        "shares": 3,
+        "comments": 0,
+        "subscribers_gained": 0
+      },
+      {
+        "title": "Pré operatório para cirurgia parendodôntica",
+        "views": 15,
+        "avg_view_duration_s": 79,
+        "avg_view_pct": 51.21,
+        "shares": 0,
+        "comments": 0,
+        "subscribers_gained": 0
+      },
+      {
+        "title": "Tratamento de canal com microscópio: o que é e por que ele faz tanta diferença.",
+        "views": 9,
+        "avg_view_duration_s": 143,
+        "avg_view_pct": 67.71,
+        "shares": 0,
+        "comments": 0,
+        "subscribers_gained": 1
+      },
+      {
+        "title": "Aumento de Coroa Clínico.",
+        "views": 7,
+        "avg_view_duration_s": 107,
+        "avg_view_pct": 53.84,
+        "shares": 0,
+        "comments": 0,
+        "subscribers_gained": 0
+      }
+    ],
+    "audience": {
+      "views_by_gender_pct": {
+        "female": 8.1,
+        "male": 91.9
+      }
+    },
+    "extras": {
+      "note": "Nenhum vídeo publicado em nov; 98% das views de nov vêm de 3 vídeos institucionais (provável veiculação paga via Google Ads Demand Gen).",
+      "daily_series_note": "Série diária de nov veio com 28 valores (YouTube ainda não processou os últimos dias); totais de nov podem estar levemente subestimados."
+    }
+  },
+  "chatgpt_ads": {
+    "nov": {
+      "spend": 167.46,
+      "impressions": 2479,
+      "clicks": 23,
+      "ctr": 0.93,
+      "cpc": 7.28,
+      "cpm": 67.55,
+      "conversions": 0,
+      "cpa": null
+    },
+    "oct": {
+      "spend": 1612.15,
+      "impressions": 25666,
+      "clicks": 196,
+      "ctr": 0.76,
+      "cpc": 8.23,
+      "cpm": 62.81,
+      "conversions": 0,
+      "cpa": null
+    },
+    "campaigns_nov": [
+      {
+        "name": "GO_GENERICA_REACH",
+        "impressions": 2479,
+        "clicks": 23,
+        "spend": 167.46,
+        "ctr": 0.93,
+        "cpc": 7.28,
+        "conversions": 0,
+        "cpa": null
+      }
+    ],
+    "campaigns_oct": [
+      {
+        "name": "GO_GENERICA_REACH",
+        "impressions": 25666,
+        "clicks": 196,
+        "spend": 1612.15,
+        "ctr": 0.76,
+        "cpc": 8.23,
+        "conversions": 0,
+        "cpa": null
+      }
+    ],
+    "daily_nov": {
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05"
+      ],
+      "spend": [
+        40.23,
+        40.92,
+        40.09,
+        40.02,
+        6.2
+      ]
+    },
+    "extras": {
+      "note": "Campanha rodou só de 01 a 05/11 (gasto zero a partir de 06/11). Sem conversões rastreadas em out/nov. Integração conectada em 02/11; dados de out são retroativos."
+    }
+  },
+  "black_friday": {
+    "did_black_friday": false,
+    "evidence": [],
+    "campaigns": [],
+    "posts": [],
+    "window": {
+      "bf_days": "20-30/11",
+      "rest_days": "01-19/11",
+      "meta_spend_per_day_bf": 296.25,
+      "meta_spend_per_day_rest": 298.88,
+      "meta_results_per_day_bf": 2.64,
+      "meta_results_per_day_rest": 4.79,
+      "ig_reach_per_day_bf": null,
+      "ig_reach_per_day_rest": null,
+      "extras": {
+        "meta_cost_per_conversation_bf": 112.37,
+        "meta_cost_per_conversation_rest": 62.4,
+        "fb_page_reach_per_day_bf": 5450.0,
+        "fb_page_reach_per_day_rest": 6007.0,
+        "gads_spend_per_day_bf": 223.9,
+        "gads_spend_per_day_rest": 243.3,
+        "gads_conversions_per_day_bf": 4.82,
+        "gads_conversions_per_day_rest": 4.21,
+        "ig_note": "Alcance IG indisponível (insights negados)."
+      }
+    },
+    "checked": [
+      "Meta Ads (CA 03): 2 campanhas ([ESTÉTICA ORO-FACIAL] e [FACETAS], ambas sempre-ativas de engajamento/mensagens), conjuntos '02 - [ABERTO] [V3] [ASA NORTE +8KM]...' e 62 anúncios de nov — nenhum nome com black/bf/promo/oferta/desconto/esquenta/cyber.",
+      "Meta Ads (CA 02): sem veiculação em out/nov.",
+      "Google Ads: 7 campanhas (PMAX Leads, Demand Gen Implantes, 5 Search) e 654 palavras-chave — nenhuma referência a Black Friday/promoção.",
+      "ChatGPT Ads: única campanha GO_GENERICA_REACH, pausada desde 06/11.",
+      "Instagram: 10 posts de nov (só 1 na janela BF, 23/11) — nenhuma legenda cita Black Friday/Black Week/promoção/desconto/condição especial. Stories não disponíveis (insights negados).",
+      "Facebook: 0 posts em nov nas duas páginas. YouTube: nenhum vídeo publicado em nov."
+    ],
+    "context_not_evidence": [
+      "Mensagens de urgência de fim de ano sem oferta: 07/11 'Não espere o calendário virar... Ainda dá tempo', 10/11 'Não espere 2027 chegar', 23/11 '2026 já está na reta final... O seu momento Sanrire pode ser agora!' — não citam BF, preço, desconto ou condição especial.",
+      "Na janela BF o Meta manteve investimento diário estável (R$ 296/dia vs R$ 299/dia) mas as conversas caíram de 4,8/dia para 2,6/dia (custo por conversa R$ 112 vs R$ 62) — típico de leilão mais caro na BF sem campanha específica."
+    ]
+  },
+  "warnings": [
+    "Meta Ads 3845074 (CONTA DE ANÚNCIO 02): no_data_in_period em nov e out — totais Meta = só CA 03.",
+    "Instagram 3845079 INATIVO: 'Instagram denied access to this account's insights' — sem alcance, views, visitas, cliques, salvamentos, compartilhamentos, stories, alcance diário e público. Apenas curtidas/comentários públicos dos posts; seguidores 7343 possivelmente defasado.",
+    "Meta Ads: não há métrica chart de conversas por dia — daily_nov.conversations = null; janela BF calculada com consultas por período (20-30/11 e 01-19/11).",
+    "Meta Ads: tabela fb_ads:ads deu timeout; top anúncios vêm de fb_ads:grouped_ads (agrupados por nome).",
+    "Facebook 3845077 'Instituto Sanrire': página sem alcance/atividade em nov.",
+    "Facebook 3845078 'Sanrire': 0 posts orgânicos em out e nov; alcance/views ~100% pagos.",
+    "YouTube: série diária de nov com 28 valores (últimos dias ainda não processados); inscritos totais de out indisponíveis.",
+    "ChatGPT Ads: campanha só rodou de 01 a 05/11; sem conversões rastreadas.",
+    "Google Ads: conversions_value = 0 (sem valor de conversão configurado); keywords cobrem só campanhas Search.",
+    "Google Meu Negócio: cliente não tem integração.",
+    "get_performance_summary/get_top_content pularam Meta/Facebook por time budget — dados buscados individualmente por integração."
+  ]
+}

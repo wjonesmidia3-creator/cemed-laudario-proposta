@@ -1,0 +1,1100 @@
+{
+  "client": "Luisa Alves Tattoo",
+  "project_id": 1350513,
+  "slug": "luisa-alves-tattoo",
+  "integrations": [
+    {
+      "id": 3850107,
+      "slug": "facebook_ads",
+      "name": "487998908345819",
+      "status": "active",
+      "data_ok": true,
+      "note": "Conta de anúncios usada em outubro (dados retroativos disponíveis: R$ 1.191,95, 3 campanhas). Sem nenhuma veiculação em novembro/2026 (no_data)."
+    },
+    {
+      "id": 3850104,
+      "slug": "facebook_ads",
+      "name": "LA Tattoo",
+      "status": "active",
+      "data_ok": true,
+      "note": "Conta nova: primeira veiculação em 09/11/2026 (campanha GO_BLACK_NOVEMBRO). Sem dados em outubro/2026."
+    },
+    {
+      "id": 3850106,
+      "slug": "facebook",
+      "name": "_luisaaalves",
+      "status": "active",
+      "data_ok": true,
+      "note": "Página com 5 seguidores e 0 posts no período; alcance/visualizações vêm basicamente dos anúncios (zero de 01 a 08/11). Outubro retroativo disponível."
+    },
+    {
+      "id": 3850105,
+      "slug": "instagram_business",
+      "name": "luisaalvestattoo",
+      "status": "active",
+      "data_ok": true,
+      "note": "Alcance, views, interações e posts são retroativos (outubro disponível). Seguidores e stories NÃO são retroativos: série de seguidores começa em 04/11/2026 (data da conexão) e stories de outubro não foram coletados."
+    }
+  ],
+  "meta_ads": {
+    "accounts": [
+      {
+        "id": 3850104,
+        "name": "LA Tattoo"
+      },
+      {
+        "id": 3850107,
+        "name": "487998908345819"
+      }
+    ],
+    "nov": {
+      "spend": 1078.43,
+      "reach": 28585,
+      "impressions": 46862,
+      "clicks": 1797,
+      "link_clicks": 1016,
+      "ctr": 3.834663,
+      "cpc": 0.600128,
+      "cpm": 23.012889,
+      "frequency": 1.639391,
+      "conversations": 286,
+      "cost_per_conversation": 3.7707,
+      "leads": 2,
+      "cost_per_lead": 539.215,
+      "results": 286
+    },
+    "oct": {
+      "spend": 1191.95,
+      "reach": 128888,
+      "impressions": 210994,
+      "clicks": 7224,
+      "link_clicks": 6103,
+      "ctr": 3.423794,
+      "cpc": 0.164999,
+      "cpm": 5.649213,
+      "frequency": 1.637034,
+      "conversations": 58,
+      "cost_per_conversation": 20.5509,
+      "leads": 0,
+      "cost_per_lead": null,
+      "results": 5943,
+      "results_breakdown": {
+        "link_click": 5938,
+        "messaging_conversation_started_7d": 5,
+        "purchase": 0
+      },
+      "results_note": "Soma de resultados de tipos diferentes (5.938 cliques no link da campanha de tráfego + 5 conversas + 0 compras). Não comparar diretamente com os 286 resultados (conversas) de novembro; para comparação use 'conversations' (58 em out vs 286 em nov)."
+    },
+    "daily_nov": {
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "spend": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14.17,
+        39.26,
+        47.11,
+        65.15,
+        49.84,
+        49.34,
+        45.8,
+        58.61,
+        49.16,
+        49.91,
+        55.75,
+        43.52,
+        46.89,
+        36.98,
+        64.09,
+        70.64,
+        52.88,
+        41.98,
+        41.72,
+        40.76,
+        47.15,
+        67.72
+      ],
+      "conversations": null,
+      "note": "Gasto diário só a partir de 09/11 (01–08/11 = 0, sem veiculação). Não há métrica chart de conversas por dia no Reportei para Meta Ads."
+    },
+    "campaigns_nov": [
+      {
+        "account": "LA Tattoo",
+        "name": "GO_BLACK_NOVEMBRO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 286,
+        "cost_per_result": 3.7707,
+        "spend": 1078.43,
+        "reach": 28585,
+        "impressions": 46862,
+        "ctr": 3.8347,
+        "cpc": 0.6001,
+        "cpm": 23.0129,
+        "frequency": 1.6394
+      }
+    ],
+    "campaigns_oct": [
+      {
+        "account": "487998908345819",
+        "name": "Campanha Outubro N Novo",
+        "result_type": "Link Click",
+        "results": 5938,
+        "cost_per_result": 0.1549,
+        "spend": 919.78,
+        "reach": 114771,
+        "impressions": 192778,
+        "ctr": 3.6099,
+        "cpc": 0.1322,
+        "cpm": 4.7712,
+        "frequency": 1.6797
+      },
+      {
+        "account": "487998908345819",
+        "name": "Campanha Combo Outubro",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 5,
+        "cost_per_result": 32.306,
+        "spend": 161.53,
+        "reach": 8333,
+        "impressions": 13215,
+        "ctr": 1.3772,
+        "cpc": 0.8875,
+        "cpm": 12.2232,
+        "frequency": 1.5859
+      },
+      {
+        "account": "487998908345819",
+        "name": "Campanha Outubro 3 ads",
+        "result_type": "Purchase",
+        "results": 0,
+        "cost_per_result": 0,
+        "spend": 110.64,
+        "reach": 3649,
+        "impressions": 5001,
+        "ctr": 1.6597,
+        "cpc": 1.333,
+        "cpm": 22.1236,
+        "frequency": 1.3705
+      }
+    ],
+    "campaigns_bf_window": [
+      {
+        "account": "LA Tattoo",
+        "name": "GO_BLACK_NOVEMBRO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 133,
+        "cost_per_result": 4.1679,
+        "spend": 554.33,
+        "reach": 17251,
+        "impressions": 26104,
+        "ctr": 3.0876,
+        "cpc": 0.6878,
+        "cpm": 21.2354,
+        "frequency": 1.5132
+      }
+    ],
+    "top_ads_nov": [
+      {
+        "account": "LA Tattoo",
+        "name": "ESTATICO1",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 215,
+        "cost_per_result": 3.7107,
+        "spend": 797.81,
+        "reach": 21580,
+        "impressions": 34795,
+        "ctr": 3.4804,
+        "cpc": 0.6588,
+        "cpm": 22.9289,
+        "frequency": 1.6124,
+        "ad_id": "120251125755030035",
+        "campaign": "GO_BLACK_NOVEMBRO"
+      },
+      {
+        "account": "LA Tattoo",
+        "name": "Final_do_Ano",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 40,
+        "cost_per_result": 2.8725,
+        "spend": 114.9,
+        "reach": 2514,
+        "impressions": 4026,
+        "ctr": 2.7819,
+        "cpc": 1.0259,
+        "cpm": 28.5395,
+        "frequency": 1.6014,
+        "ad_id": "120251124437250035",
+        "campaign": "GO_BLACK_NOVEMBRO"
+      },
+      {
+        "account": "LA Tattoo",
+        "name": "Black2",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 13,
+        "cost_per_result": 4.0046,
+        "spend": 52.06,
+        "reach": 904,
+        "impressions": 1407,
+        "ctr": 3.7669,
+        "cpc": 0.9823,
+        "cpm": 37.0007,
+        "frequency": 1.5564,
+        "ad_id": "120251106741900035",
+        "campaign": "GO_BLACK_NOVEMBRO"
+      },
+      {
+        "account": "LA Tattoo",
+        "name": "Final_do_Ano",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 9,
+        "cost_per_result": 5.2289,
+        "spend": 47.06,
+        "reach": 1918,
+        "impressions": 2673,
+        "ctr": 6.8837,
+        "cpc": 0.2558,
+        "cpm": 17.6057,
+        "frequency": 1.3936,
+        "ad_id": "120251147197040035",
+        "campaign": "GO_BLACK_NOVEMBRO"
+      },
+      {
+        "account": "LA Tattoo",
+        "name": "Video1",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 8,
+        "cost_per_result": 5.6375,
+        "spend": 45.1,
+        "reach": 2270,
+        "impressions": 2935,
+        "ctr": 7.2913,
+        "cpc": 0.2107,
+        "cpm": 15.3663,
+        "frequency": 1.293,
+        "ad_id": "120251147197070035",
+        "campaign": "GO_BLACK_NOVEMBRO"
+      },
+      {
+        "account": "LA Tattoo",
+        "name": "Video1",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 1,
+        "cost_per_result": 18.3,
+        "spend": 18.3,
+        "reach": 577,
+        "impressions": 887,
+        "ctr": 2.1421,
+        "cpc": 0.9632,
+        "cpm": 20.6313,
+        "frequency": 1.5373,
+        "ad_id": "120251124793280035",
+        "campaign": "GO_BLACK_NOVEMBRO"
+      },
+      {
+        "account": "LA Tattoo",
+        "name": "Black2",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 0,
+        "cost_per_result": null,
+        "spend": 3.2,
+        "reach": 104,
+        "impressions": 139,
+        "ctr": 2.8777,
+        "cpc": 0.8,
+        "cpm": 23.0216,
+        "frequency": 1.3365,
+        "ad_id": "120251147197050035",
+        "campaign": "GO_BLACK_NOVEMBRO"
+      }
+    ],
+    "by_account": {
+      "LA Tattoo": {
+        "nov": {
+          "spend": 1078.43,
+          "reach": 28585,
+          "impressions": 46862,
+          "clicks": 1797,
+          "link_clicks": 1016,
+          "ctr": 3.834663,
+          "cpc": 0.600128,
+          "cpm": 23.012889,
+          "frequency": 1.639391,
+          "conversations": 286,
+          "cost_per_conversation": 3.7707,
+          "leads": 2,
+          "cost_per_lead": 539.215,
+          "results": 286
+        },
+        "oct": null
+      },
+      "487998908345819": {
+        "nov": null,
+        "oct": {
+          "spend": 1191.95,
+          "reach": 128888,
+          "impressions": 210994,
+          "clicks": 7224,
+          "link_clicks": 6103,
+          "ctr": 3.423794,
+          "cpc": 0.164999,
+          "cpm": 5.649213,
+          "frequency": 1.637034,
+          "conversations": 58,
+          "cost_per_conversation": 20.5509,
+          "leads": 0,
+          "cost_per_lead": null,
+          "results": 5943,
+          "results_breakdown": {
+            "link_click": 5938,
+            "messaging_conversation_started_7d": 5,
+            "purchase": 0
+          }
+        }
+      }
+    },
+    "extras": {
+      "daily_oct": {
+        "dates": [
+          "2026-10-01",
+          "2026-10-02",
+          "2026-10-03",
+          "2026-10-04",
+          "2026-10-05",
+          "2026-10-06",
+          "2026-10-07",
+          "2026-10-08",
+          "2026-10-09",
+          "2026-10-10",
+          "2026-10-11",
+          "2026-10-12",
+          "2026-10-13",
+          "2026-10-14",
+          "2026-10-15",
+          "2026-10-16",
+          "2026-10-17",
+          "2026-10-18",
+          "2026-10-19",
+          "2026-10-20",
+          "2026-10-21",
+          "2026-10-22",
+          "2026-10-23",
+          "2026-10-24",
+          "2026-10-25",
+          "2026-10-26",
+          "2026-10-27",
+          "2026-10-28",
+          "2026-10-29",
+          "2026-10-30",
+          "2026-10-31"
+        ],
+        "spend": [
+          25.88,
+          0,
+          39.1,
+          51.66,
+          35.59,
+          26.29,
+          26.5,
+          40.18,
+          26.97,
+          0,
+          0,
+          29.14,
+          52.76,
+          42.1,
+          51.07,
+          47.56,
+          41.21,
+          56.04,
+          44.19,
+          53.29,
+          52.55,
+          36.64,
+          62.83,
+          40.87,
+          68.2,
+          39.06,
+          38.63,
+          43.79,
+          54.22,
+          44.62,
+          21.01
+        ],
+        "sum": 1191.95,
+        "note": "Conta 487998908345819; 10 e 11/10 sem linha no gráfico (tratados como 0)."
+      },
+      "first_spend_day_nov": "2026-11-09",
+      "reach_by_platform_nov": {
+        "facebook": 11147,
+        "instagram": 18810
+      },
+      "impressions_facebook_nov": 18188,
+      "bf_window_vs_rest_totals": {
+        "bf_20_30": {
+          "spend": 554.33,
+          "conversations": 133,
+          "clicks": 806,
+          "cost_per_conversation": 4.17
+        },
+        "rest_01_19": {
+          "spend": 524.1,
+          "conversations": 153,
+          "clicks": 991,
+          "cost_per_conversation": 3.43
+        }
+      }
+    }
+  },
+  "instagram": {
+    "handle": "luisaalvestattoo",
+    "nov": {
+      "followers_total": 525,
+      "followers_gained": 57,
+      "reach": 28305,
+      "views": 39716,
+      "profile_visits": 912,
+      "website_clicks": null,
+      "interactions": 506,
+      "likes": 440,
+      "comments": 7,
+      "shares": 7,
+      "saves": 19,
+      "posts_count": 3,
+      "reels_count": 2,
+      "stories_count": 13,
+      "organic_reach": 2832,
+      "paid_reach": 18454,
+      "total_reach_30d": 21286,
+      "profile_action_button_clicks": 0,
+      "stories_link_clicks": 1,
+      "stories_profile_activity": 1,
+      "followers_current_today": 529,
+      "notes": {
+        "followers_gained": "Calculado da série diária de seguidores: 468 em 04/11 (início da coleta) → 525 em 30/11. A métrica oficial de variação do mês veio sem dados (Instagram não retorna histórico de seguidores antes da conexão).",
+        "posts_count": "Publicações no feed incluindo reels (3 = 2 reels + 1 carrossel).",
+        "reach": "Soma do alcance diário (orgânico + pago).",
+        "organic_paid_reach": "Alcance único dos últimos 30 dias até 30/11 (orgânico 2.832; pago 18.454; total 21.286).",
+        "website_clicks": "Métrica de cliques no site/link da bio não disponível no Reportei; cliques em botões de ação do perfil = 0."
+      }
+    },
+    "oct": {
+      "followers_total": null,
+      "followers_gained": null,
+      "reach": 485728,
+      "views": 962720,
+      "profile_visits": 1072,
+      "website_clicks": null,
+      "interactions": 751,
+      "likes": 653,
+      "comments": 11,
+      "shares": 14,
+      "saves": 22,
+      "posts_count": 2,
+      "reels_count": 2,
+      "stories_count": null,
+      "organic_reach": 1403,
+      "paid_reach": 163618,
+      "total_reach_30d": 165021,
+      "profile_action_button_clicks": 0,
+      "notes": {
+        "stories_count": "Stories de outubro não coletados (integração conectada em 04/11; métrica não retroativa) — Reportei retorna 0.",
+        "reach_views": "Alcance/views de outubro muito maiores por causa da campanha de tráfego 'Campanha Outubro N Novo' (192 mil impressões)."
+      }
+    },
+    "daily_reach_nov": [
+      6,
+      6,
+      6,
+      2,
+      6,
+      2,
+      105,
+      14,
+      457,
+      720,
+      810,
+      1682,
+      1700,
+      1742,
+      1178,
+      1497,
+      1079,
+      770,
+      792,
+      736,
+      834,
+      674,
+      2341,
+      1928,
+      778,
+      700,
+      1063,
+      1533,
+      1024,
+      4120
+    ],
+    "followers_daily_nov": {
+      "dates": [
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08",
+        "2026-11-09",
+        "2026-11-10",
+        "2026-11-11",
+        "2026-11-12",
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15",
+        "2026-11-16",
+        "2026-11-17",
+        "2026-11-18",
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "followers": [
+        468,
+        466,
+        467,
+        465,
+        466,
+        465,
+        468,
+        469,
+        476,
+        481,
+        486,
+        486,
+        489,
+        491,
+        492,
+        496,
+        499,
+        501,
+        501,
+        503,
+        508,
+        513,
+        520,
+        522,
+        521,
+        518,
+        525
+      ]
+    },
+    "top_posts_nov": [
+      {
+        "date": "2026-11-30",
+        "created_at": "2026-11-30T15:13:07-03:00",
+        "type": "Reels",
+        "caption": "Respondendo algumas perguntas sobre tatuagem que você provavelmente já teve, mas nunca teve coragem de fazer 👀 Ficou com alguma dúvida ou quer tirar aquela tat…",
+        "views": 2582,
+        "reach": 2144,
+        "likes": 132,
+        "comments": 2,
+        "shares": 0,
+        "saves": 6,
+        "interactions": 141,
+        "engagement_rate": 6.58,
+        "follows": null,
+        "profile_visits": null,
+        "permalink": "https://www.instagram.com/reel/DgYBRYwNi7Q/",
+        "media_id": "18077697563492890"
+      },
+      {
+        "date": "2026-11-09",
+        "created_at": "2026-11-09T18:05:11-03:00",
+        "type": "Reels",
+        "caption": "Vem acompanhar comigo o processo dessa tattoo super especial pra @carol.board 🫶 Duas damas que eu adorei tatuar! Amei acompanhar cada etapa e ver como ficou o…",
+        "views": 966,
+        "reach": 664,
+        "likes": 38,
+        "comments": 3,
+        "shares": 1,
+        "saves": 0,
+        "interactions": 46,
+        "engagement_rate": 6.93,
+        "follows": null,
+        "profile_visits": null,
+        "permalink": "https://www.instagram.com/reel/DfiO_M1NLVg/",
+        "media_id": "18115328462336562"
+      },
+      {
+        "date": "2026-11-30",
+        "created_at": "2026-11-30T14:30:16-03:00",
+        "type": "Carousel",
+        "caption": "Um pouquinho de floral, mandala e muitos detalhes nessa composição que amei tatuar. 🖤 Adoro projetos que misturam a delicadeza das flores com a personalidade d…",
+        "views": 261,
+        "reach": 99,
+        "likes": 20,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0,
+        "interactions": 23,
+        "engagement_rate": 23.23,
+        "follows": 0,
+        "profile_visits": 3,
+        "permalink": "https://www.instagram.com/p/DgX8eS1mMf7/",
+        "media_id": "18140321047637264"
+      }
+    ],
+    "stories_nov": [
+      {
+        "date": "2026-11-07",
+        "reach": 112,
+        "views": 144,
+        "interactions": 10,
+        "replies": 2,
+        "profile_visits": 3
+      },
+      {
+        "date": "2026-11-22",
+        "reach": 130,
+        "views": 171,
+        "interactions": 1,
+        "replies": 1,
+        "profile_visits": 3
+      },
+      {
+        "date": "2026-11-26",
+        "reach": 152,
+        "views": 189,
+        "interactions": 8,
+        "replies": 3,
+        "profile_visits": 3
+      },
+      {
+        "date": "2026-11-26",
+        "reach": 144,
+        "views": 193,
+        "interactions": 11,
+        "replies": 2,
+        "profile_visits": 0
+      },
+      {
+        "date": "2026-11-26",
+        "reach": 143,
+        "views": 194,
+        "interactions": 0,
+        "replies": 0,
+        "profile_visits": 0
+      },
+      {
+        "date": "2026-11-26",
+        "reach": 133,
+        "views": 192,
+        "interactions": 3,
+        "replies": 0,
+        "profile_visits": 1
+      },
+      {
+        "date": "2026-11-26",
+        "reach": 115,
+        "views": 158,
+        "interactions": 7,
+        "replies": 1,
+        "profile_visits": 0
+      },
+      {
+        "date": "2026-11-28",
+        "reach": 142,
+        "views": 172,
+        "interactions": 0,
+        "replies": 0,
+        "profile_visits": 3
+      },
+      {
+        "date": "2026-11-28",
+        "reach": 144,
+        "views": 192,
+        "interactions": 12,
+        "replies": 0,
+        "profile_visits": 7
+      },
+      {
+        "date": "2026-11-28",
+        "reach": 141,
+        "views": 185,
+        "interactions": 3,
+        "replies": 3,
+        "profile_visits": 0
+      },
+      {
+        "date": "2026-11-28",
+        "reach": 133,
+        "views": 191,
+        "interactions": 2,
+        "replies": 2,
+        "profile_visits": 6
+      },
+      {
+        "date": "2026-11-30",
+        "reach": 78,
+        "views": 103,
+        "interactions": 0,
+        "replies": 0,
+        "profile_visits": 2
+      },
+      {
+        "date": "2026-11-30",
+        "reach": 68,
+        "views": 87,
+        "interactions": 1,
+        "replies": 1,
+        "profile_visits": 2
+      }
+    ],
+    "audience": {
+      "gender": {
+        "female": 302,
+        "male": 157,
+        "unknown": 59
+      },
+      "age": {
+        "13-17": 4,
+        "18-24": 110,
+        "25-34": 202,
+        "35-44": 131,
+        "45-54": 37,
+        "55-64": 25,
+        "65+": 9
+      },
+      "age_by_gender": {
+        "male": {
+          "13-17": 0,
+          "18-24": 34,
+          "25-34": 64,
+          "35-44": 33,
+          "45-54": 9,
+          "55-64": 13,
+          "65+": 4
+        },
+        "female": {
+          "13-17": 4,
+          "18-24": 48,
+          "25-34": 122,
+          "35-44": 89,
+          "45-54": 27,
+          "55-64": 10,
+          "65+": 2
+        },
+        "unknown": {
+          "13-17": 0,
+          "18-24": 28,
+          "25-34": 16,
+          "35-44": 9,
+          "45-54": 1,
+          "55-64": 2,
+          "65+": 3
+        }
+      },
+      "top_cities": [
+        {
+          "city": "São Paulo, São Paulo (state)",
+          "followers": 310
+        },
+        {
+          "city": "Araçatuba, São Paulo (state)",
+          "followers": 22
+        },
+        {
+          "city": "Guarulhos, São Paulo (state)",
+          "followers": 17
+        },
+        {
+          "city": "São Bernardo do Campo, São Paulo (state)",
+          "followers": 12
+        },
+        {
+          "city": "Osasco, São Paulo (state)",
+          "followers": 8
+        },
+        {
+          "city": "Santo André, São Paulo (state)",
+          "followers": 7
+        },
+        {
+          "city": "Sydney, New South Wales",
+          "followers": 5
+        },
+        {
+          "city": "Barueri, São Paulo (state)",
+          "followers": 5
+        },
+        {
+          "city": "Mauá, São Paulo (state)",
+          "followers": 5
+        },
+        {
+          "city": "Suzano, São Paulo (state)",
+          "followers": 5
+        }
+      ],
+      "top_countries": [
+        {
+          "country": "BR",
+          "followers": 508
+        },
+        {
+          "country": "AU",
+          "followers": 5
+        }
+      ],
+      "stories_reach_average": 125.77,
+      "note": "Demografia dos seguidores atuais (não depende do período)."
+    }
+  },
+  "facebook": [
+    {
+      "page": "_luisaaalves",
+      "nov": {
+        "page_reach": 22923,
+        "views": 27262,
+        "followers_total": 5,
+        "new_followers": 3,
+        "posts_count": 0,
+        "messages_new": 0,
+        "engagement": 1142,
+        "viewers": 16557
+      },
+      "oct": {
+        "page_reach": 74141,
+        "views": 80493,
+        "followers_total": 2,
+        "new_followers": 2,
+        "posts_count": 0,
+        "messages_new": 1,
+        "engagement": 2404,
+        "viewers": 45275
+      },
+      "daily_reach_nov": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        347,
+        800,
+        789,
+        1432,
+        1331,
+        1567,
+        1161,
+        1148,
+        907,
+        942,
+        1430,
+        1231,
+        1855,
+        872,
+        1157,
+        1305,
+        925,
+        632,
+        699,
+        565,
+        857,
+        971
+      ],
+      "daily_views_nov": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        445,
+        1022,
+        1007,
+        1809,
+        1673,
+        1916,
+        1464,
+        1502,
+        1115,
+        1093,
+        1635,
+        1348,
+        2113,
+        962,
+        1337,
+        1516,
+        1042,
+        732,
+        768,
+        658,
+        1015,
+        1090
+      ],
+      "daily_engagement_nov": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        16,
+        62,
+        31,
+        60,
+        44,
+        39,
+        32,
+        48,
+        46,
+        50,
+        86,
+        56,
+        79,
+        37,
+        55,
+        66,
+        52,
+        58,
+        43,
+        41,
+        69,
+        72
+      ],
+      "note": "Alcance/engajamento da página vêm dos anúncios (página sem posts). 'engagement' = engajamento com publicações (inclui anúncios)."
+    }
+  ],
+  "black_friday": {
+    "did_black_friday": true,
+    "evidence": [
+      {
+        "text": "Campanha Meta Ads 'GO_BLACK_NOVEMBRO' (conta LA Tattoo) foi a ÚNICA campanha de novembro, rodando de 09 a 30/11: R$ 1.078,43 investidos, 286 conversas iniciadas, R$ 3,77 por conversa, alcance 28.585.",
+        "strength": "forte"
+      },
+      {
+        "text": "Criativo 'Black2' (2 anúncios) dentro da GO_BLACK_NOVEMBRO: R$ 55,26 e 13 conversas no mês.",
+        "strength": "forte"
+      },
+      {
+        "text": "Na mesma campanha, criativo 'Final_do_Ano' (2 anúncios, R$ 161,96, 49 conversas) — tema de fim de ano/condição sazonal no período BF.",
+        "strength": "provavel"
+      }
+    ],
+    "campaigns": [
+      {
+        "platform": "Meta Ads",
+        "account": "LA Tattoo",
+        "period": "01-30/11",
+        "name": "GO_BLACK_NOVEMBRO",
+        "spend": 1078.43,
+        "results": 286,
+        "result_type": "Messaging Conversation Started 7d",
+        "cost_per_result": 3.77,
+        "reach": 28585,
+        "impressions": 46862,
+        "ctr": 3.83,
+        "cpc": 0.6,
+        "cpm": 23.01,
+        "frequency": 1.64,
+        "clicks": 1797,
+        "link_clicks": 1016,
+        "leads": 2
+      },
+      {
+        "platform": "Meta Ads",
+        "account": "LA Tattoo",
+        "period": "20-30/11",
+        "name": "GO_BLACK_NOVEMBRO",
+        "spend": 554.33,
+        "results": 133,
+        "result_type": "Messaging Conversation Started 7d",
+        "cost_per_result": 4.17,
+        "reach": 17251,
+        "impressions": 26104,
+        "ctr": 3.09,
+        "cpc": 0.69,
+        "cpm": 21.24,
+        "frequency": 1.51,
+        "clicks": 806
+      }
+    ],
+    "posts": [],
+    "posts_note": "Nenhum post/reel de novembro cita Black Friday, promoção ou desconto. Os 2 posts de 30/11 falam em 'Agenda de dezembro aberta, últimas vagas' (escassez de agenda, sem oferta). Stories (13 em nov, 6 entre 26 e 28/11) não têm texto disponível no Reportei para verificar.",
+    "window": {
+      "bf_days": "20-30/11",
+      "rest_days": "01-19/11",
+      "meta_spend_per_day_bf": 50.39,
+      "meta_spend_per_day_rest": 27.58,
+      "meta_results_per_day_bf": 12.09,
+      "meta_results_per_day_rest": 8.05,
+      "ig_reach_per_day_bf": 1430.1,
+      "ig_reach_per_day_rest": 661.8,
+      "note": "Resultados = conversas iniciadas. A campanha só começou em 09/11: considerando apenas os dias ativos 09–19/11 (11 dias), a média 'resto' seria R$ 47,65/dia e 13,91 conversas/dia — ou seja, na janela BF o investimento diário subiu ~6% e as conversas/dia caíram ~13% (custo por conversa R$ 4,17 vs R$ 3,43). O alcance IG de 01–08/11 é quase zero (sem anúncios), o que distorce a média 'resto'.",
+      "meta_spend_per_day_rest_active_days": 47.65,
+      "meta_results_per_day_rest_active_days": 13.91,
+      "ig_reach_per_day_rest_active_days_09_19": 1129.7
+    }
+  },
+  "warnings": [
+    "Meta Ads: troca de conta entre os meses — outubro veio da conta 487998908345819 (sem veiculação em nov) e novembro da conta nova 'LA Tattoo' (sem dados em out, 1ª veiculação 09/11). A comparação nov × out é entre contas/estratégias diferentes (out = tráfego/cliques no link; nov = mensagens).",
+    "Meta Ads out: 'results' (5.943) soma tipos diferentes (5.938 cliques no link); compare conversas (58 → 286).",
+    "Meta Ads: sem série diária de conversas (Reportei não tem métrica chart para isso); daily_nov.conversations = null.",
+    "Meta Ads nov: 2 leads atribuídos (custo por lead R$ 539,22 = gasto total / 2); a campanha é otimizada para conversas, não leads.",
+    "get_performance_summary pulou a conta 3850107 por limite de tempo; dados obtidos individualmente via get_metrics_data.",
+    "Instagram: seguidores não retroativos — total de outubro indisponível; ganho de novembro (+57) calculado desde 04/11 (468 → 525). Seguidores atuais (01/12) = 529.",
+    "Instagram: stories de outubro não coletados (integração conectada em 04/11).",
+    "Instagram: alcance diário de 01 a 08/11 quase zero (sem anúncios até 09/11); o alcance único de 30 dias é majoritariamente pago (99% em out: 163.618 de 165.021; 87% em nov: 18.454 de 21.286).",
+    "Instagram: cliques no site/link da bio não disponíveis; cliques em botões do perfil = 0.",
+    "Facebook (página _luisaaalves): 0 posts e 5 seguidores; alcance/views zerados de 01 a 08/11 — números refletem anúncios.",
+    "Integrações conectadas em 04/11/2026: outubro tem dados retroativos para Meta Ads, alcance/views/interações IG e página FB; não há para seguidores IG e stories."
+  ]
+}

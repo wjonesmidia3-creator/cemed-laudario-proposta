@@ -1,0 +1,4 @@
+*.html
+*.pdf
+previas/
+__pycache__/

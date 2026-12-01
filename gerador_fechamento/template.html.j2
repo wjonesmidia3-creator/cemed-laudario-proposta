@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<title>{{ c.client }} · Fechamento Novembro/2026</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="style.css">
+</head><body>
+{% macro header(title, sub, dark=False) -%}
+<div class="hdr"><div><div class="logo">Grupo Opera<i>.</i></div><div class="cl">{{ c.client }}</div></div>
+<div class="rt"><b>{{ title }}</b><span>{{ sub }}</span></div></div>
+{%- endmacro %}
+{% macro footer() -%}
+<div class="ftr"><div><b>Grupo Opera.</b> · Fechamento mensal {{ c.client }} · Novembro/2026</div><div class="pg">{{ "%02d" % c.next_page() }}</div></div>
+{%- endmacro %}
+{% macro kpicards(cards, cls="") -%}
+<div class="kpis {{ cls }}">{% for k in cards %}<div class="kpi"><div class="v">{{ k.v }}{% if k.u %}<small>{{ k.u }}</small>{% endif %}</div><div class="l">{{ k.l }}</div><div class="d">{{ k.d }}</div></div>{% endfor %}</div>
+{%- endmacro %}
+{% macro cmptable(sections, h_old="Outubro", h_new="Novembro") -%}
+<div class="cmp"><table><tr><th>Métrica</th><th>{{ h_old }}</th><th class="nov">{{ h_new }}</th><th>Variação</th></tr>
+{% for s in sections %}<tr class="sec"><td colspan="4">{{ s.title }}</td></tr>
+{% for r in s.rows %}<tr><td>{{ r.label }}</td><td class="o">{{ r.old }}</td><td class="n">{{ r.new }}</td><td>{{ r.delta }}</td></tr>{% endfor %}{% endfor %}
+</table></div>
+{%- endmacro %}
+
+{% macro cmpauto(sections) -%}
+{% set sp = c.split(sections) %}{% if sp[1] %}<div class="two cmp2">{{ cmptable(sp[0]) }}{{ cmptable(sp[1]) }}</div>{% else %}{{ cmptable(sections) }}{% endif %}
+{%- endmacro %}
+{# ============================== COVER ============================== #}
+<section class="page cover">
+  <div class="in-pad">
+    <div class="logo">Grupo Opera<i>.</i></div>
+    <div class="kick">Fechamento mensal · {{ c.client }}</div>
+    <h1>{{ c.n.h1 }}<span class="l2">{{ c.n.h2 }}</span></h1>
+    <p class="sum">{{ c.n.summary }}</p>
+    <div class="chips"><span>Outubro · 01 a 31/10</span><span class="on">Novembro · 01 a 30/11</span>{% if c.bf %}<span class="blk">BLACK FRIDAY</span>{% endif %}</div>
+  </div>
+  <div class="hlbox">
+    <div class="big num">{{ c.n.hl.num }}<small>{{ c.n.hl.label }}</small></div>
+    <div><div class="eyebrow">Destaque do mês</div><h3>{{ c.n.hl.title }}</h3><p>{{ c.n.hl.text }}</p></div>
+  </div>
+  <div class="strip">{% for s in c.n.strip %}<div><b>{{ s[0] }}</b><span>{{ s[1] }}</span></div>{% endfor %}</div>
+</section>
+
+{# ============================== RESUMO ============================== #}
+<section class="page">
+  {{ header("Resumo do mês", "Novembro × outubro/2026") }}
+  <div class="body">
+    <div class="eyebrow">{{ c.sec("Novembro × Outubro") }}</div>
+    <h2 class="title">Os números <em>do mês</em></h2>
+    <p class="lead">{{ c.n.resumo }}</p>
+    {{ kpicards(c.top_kpis) }}
+    {{ cmpauto(c.resumo_sections) }}
+    {% if c.resumo_chart %}
+    <div class="card opt" data-opt="1" style="margin-top:4mm"><h4>{{ c.resumo_chart.title }}</h4><div class="cap">{{ c.resumo_chart.cap }}</div>{{ c.resumo_chart.svg }}
+    <div class="legend">{% for l in c.resumo_chart.legend %}<span><i style="background:{{ l[1] }}"></i>{{ l[0] }}</span>{% endfor %}</div></div>
+    {% endif %}
+    <p class="src">Fonte: Reportei ({{ c.sources }}). Variações comparam novembro (01 a 30/11) com outubro (01 a 31/10). Verde = melhora; vermelho = piora (para custos, cair é melhorar).{% if c.n.resumo_src %} {{ c.n.resumo_src }}{% endif %}</p>
+  </div>
+  {{ footer() }}
+</section>
+
+{# ============================== META ADS ============================== #}
+{% if c.meta %}
+<section class="page">
+  {{ header("Anúncios · Meta Ads", "Facebook e Instagram") }}
+  <div class="body">
+    <div class="eyebrow">{{ c.sec("Mídia paga · Meta Ads") }}</div>
+    <h2 class="title">Anúncios no <em>Facebook e Instagram</em></h2>
+    <p class="lead">{{ c.n.meta }}</p>
+    {{ kpicards(c.meta.kpis) }}
+    <h3 class="sub">Campanhas de novembro</h3>
+    <div class="subcap">{{ c.meta.camp_cap }}</div>
+    <div class="dt"><table>
+      <tr><th>Campanha</th><th>Resultados</th><th>Custo/res.</th><th>Investido</th><th>Alcance</th><th>Impressões</th><th>CTR</th><th>CPC</th><th>CPM</th><th>Freq.</th></tr>
+      {% for r in c.meta.camps %}<tr class="{{ 'bf' if r.bf }}"><td>{{ r.name }}{% if r.acc %}<span class="rt">{{ r.acc }}</span>{% endif %}</td><td>{{ r.results }}<span class="rt">{{ r.rtype }}</span></td><td>{{ r.cpr }}</td><td class="hl">{{ r.spend }}</td><td>{{ r.reach }}</td><td>{{ r.impr }}</td><td>{{ r.ctr }}</td><td>{{ r.cpc }}</td><td>{{ r.cpm }}</td><td>{{ r.freq }}</td></tr>{% endfor %}
+      {% if c.meta.camp_total %}<tr class="tot"><td>Total</td><td>{{ c.meta.camp_total.results }}</td><td></td><td>{{ c.meta.camp_total.spend }}</td><td>{{ c.meta.camp_total.reach }}</td><td>{{ c.meta.camp_total.impr }}</td><td></td><td></td><td></td><td></td></tr>{% endif %}
+    </table></div>
+    <div class="two w6040" style="margin-top:4mm">
+      <div class="card"><h4>{{ c.meta.chart_title }}</h4><div class="cap">{{ c.meta.chart_cap }}</div>{{ c.meta.chart }}</div>
+      <div class="card"><h4>Onde o investimento foi</h4><div class="cap">Participação de cada campanha no investimento de novembro</div>{{ c.meta.split }}</div>
+    </div>
+    {% if c.meta.oct_camps %}
+    <div class="opt" data-opt="2"><h3 class="sub">Para comparar: campanhas de outubro</h3>
+    <div class="dt"><table><tr><th>Campanha</th><th>Resultados</th><th>Custo/res.</th><th>Investido</th><th>Alcance</th><th>CTR</th><th>CPC</th></tr>
+    {% for r in c.meta.oct_camps %}<tr><td>{{ r.name }}</td><td>{{ r.results }}<span class="rt">{{ r.rtype }}</span></td><td>{{ r.cpr }}</td><td>{{ r.spend }}</td><td>{{ r.reach }}</td><td>{{ r.ctr }}</td><td>{{ r.cpc }}</td></tr>{% endfor %}</table></div></div>
+    {% endif %}
+    {% if c.meta.top_ads %}
+    <div class="opt" data-opt="2"><h3 class="sub">Anúncios (criativos) com mais investimento</h3>
+    <div class="dt"><table><tr><th>Anúncio</th><th>Conversas</th><th>Custo/conv.</th><th>Investido</th><th>Alcance</th><th>CTR</th></tr>
+    {% for r in c.meta.top_ads %}<tr><td>{{ r.name }}</td><td>{{ r.results }}</td><td>{{ r.cpr }}</td><td>{{ r.spend }}</td><td>{{ r.reach }}</td><td>{{ r.ctr }}</td></tr>{% endfor %}</table></div></div>
+    {% endif %}
+    <p class="src">Resultados conforme o objetivo de cada campanha no Gerenciador de Anúncios (ex.: conversas iniciadas, cliques no link, leads). Conversas = pessoas que chamaram por WhatsApp, Direct ou Messenger a partir do anúncio.{% if c.meta.note %} {{ c.meta.note }}{% endif %}</p>
+  </div>
+  {{ footer() }}
+</section>
+{% endif %}
+
+{# ============================== GOOGLE ADS ============================== #}
+{% if c.google %}
+<section class="page">
+  {{ header("Anúncios · Google Ads", "Pesquisa Google") }}
+  <div class="body">
+    <div class="eyebrow">{{ c.sec("Mídia paga · Google Ads") }}</div>
+    <h2 class="title">Quem procurou <em>no Google</em></h2>
+    <p class="lead">{{ c.n.google }}</p>
+    {{ kpicards(c.google.kpis) }}
+    {% if c.google.sections %}{{ cmpauto(c.google.sections) }}{% endif %}
+    {% if c.google.camps %}
+    <h3 class="sub">Campanhas de novembro</h3>
+    <div class="dt"><table><tr><th>Campanha</th><th>Investido</th><th>Cliques</th><th>Impressões</th><th>CTR</th><th>CPC</th><th>Conversões</th><th>Custo/conv.</th></tr>
+    {% for r in c.google.camps %}<tr class="{{ 'bf' if r.bf }}"><td>{{ r.name }}</td><td class="hl">{{ r.spend }}</td><td>{{ r.clicks }}</td><td>{{ r.impr }}</td><td>{{ r.ctr }}</td><td>{{ r.cpc }}</td><td>{{ r.conv }}</td><td>{{ r.cpa }}</td></tr>{% endfor %}</table></div>
+    {% endif %}
+    {% if c.google.kws %}
+    <h3 class="sub">{{ c.google.kw_title }}</h3>
+    <div class="dt"><table><tr><th>Termo</th><th>Cliques</th><th>Impressões</th><th>CTR</th><th>Custo</th><th>Conversões</th></tr>
+    {% for r in c.google.kws %}<tr><td>{{ r.kw }}</td><td>{{ r.clicks }}</td><td>{{ r.impr }}</td><td>{{ r.ctr }}</td><td>{{ r.cost }}</td><td>{{ r.conv }}</td></tr>{% endfor %}</table></div>
+    {% endif %}
+    {% if c.google.chart %}<div class="card opt" data-opt="2" style="margin-top:4mm"><h4>{{ c.google.chart_title }}</h4><div class="cap">{{ c.google.chart_cap }}</div>{{ c.google.chart }}</div>{% endif %}
+    {% if c.google.note %}<div class="note opt" data-opt="1"><div class="eyebrow">Atenção</div>{{ c.google.note }}</div>{% endif %}
+  </div>
+  {{ footer() }}
+</section>
+{% endif %}
+
+{# ============================== SOCIAL ============================== #}
+{% if c.social %}
+<section class="page">
+  {{ header("Redes sociais", "Instagram e Facebook") }}
+  <div class="body">
+    <div class="eyebrow">{{ c.sec("Redes sociais") }}</div>
+    <h2 class="title">Presença <em>orgânica e paga</em></h2>
+    <p class="lead">{{ c.n.social }}</p>
+    {{ kpicards(c.social.kpis) }}
+    {{ cmpauto(c.social.sections) }}
+    {% if c.social.chart %}<div class="card opt" data-opt="1" style="margin-top:4mm"><h4>{{ c.social.chart_title }}</h4><div class="cap">{{ c.social.chart_cap }}</div>{{ c.social.chart }}
+    {% if c.social.legend %}<div class="legend">{% for l in c.social.legend %}<span><i style="background:{{ l[1] }}"></i>{{ l[0] }}</span>{% endfor %}</div>{% endif %}</div>{% endif %}
+    {% if c.social.audience %}<div class="two opt" data-opt="2" style="margin-top:4mm">{% for a in c.social.audience %}<div class="card aud"><h4>{{ a.title }}</h4><div class="cap">{{ a.cap }}</div>{{ a.html }}</div>{% endfor %}</div>{% endif %}
+    {% if c.social.note %}<p class="src">{{ c.social.note }}</p>{% endif %}
+  </div>
+  {{ footer() }}
+</section>
+{% endif %}
+
+{# ============================== CONTENT ============================== #}
+{% if c.posts %}
+<section class="page">
+  {{ header("Conteúdo", "Publicações de novembro") }}
+  <div class="body">
+    <div class="eyebrow">{{ c.sec("Conteúdo") }}</div>
+    <h2 class="title">O que <em>mais funcionou</em></h2>
+    <p class="lead">{{ c.n.content }}</p>
+    <div class="posts">
+    {% for p in c.posts %}<div class="post {{ 'feat' if loop.index <= 2 }} {{ 'bfp' if p.bf }}"><div class="dte">{{ p.day }}<small>{{ p.mon }}</small><span class="ty">{{ p.type }}</span></div>
+      <div class="pb"><div class="tag">{{ p.tag }}</div><div class="cap">{{ p.caption }}</div>
+      <div class="ms">{% for m in p.ms %}<span><b>{{ m[0] }}</b>{{ m[1] }}</span>{% endfor %}</div></div></div>{% endfor %}
+    </div>
+    {% if c.n.content_note %}<div class="note opt" data-opt="1"><div class="eyebrow">Leitura</div>{{ c.n.content_note }}</div>{% endif %}
+    <p class="src">Ranking por interações (curtidas + comentários + compartilhamentos + salvamentos) e visualizações. Métricas acumuladas desde a publicação até 30/11.</p>
+  </div>
+  {{ footer() }}
+</section>
+{% endif %}
+
+{# ============================== OTHER CHANNELS ============================== #}
+{% if c.others %}
+<section class="page">
+  {{ header(c.others_eyebrow, c.others_sub) }}
+  <div class="body">
+    <div class="eyebrow">{{ c.sec(c.others_eyebrow) }}</div>
+    <h2 class="title">{{ c.others_title }}</h2>
+    <p class="lead">{{ c.n.others }}</p>
+    {% for o in c.others %}<div>
+      <h3 class="sub">{{ o.title }}</h3>
+      {% if o.kpis %}{{ kpicards(o.kpis, o.kcls) }}{% endif %}
+      {% if o.sections %}{{ cmptable(o.sections, o.h_old or "Outubro", o.h_new or "Novembro") }}{% endif %}
+      {% if o.table %}<div class="dt" style="margin-top:3mm"><table><tr>{% for h in o.table.head %}<th>{{ h }}</th>{% endfor %}</tr>{% for r in o.table.rows %}<tr>{% for v in r %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</table></div>{% endif %}
+      {% if o.note %}<p class="src">{{ o.note }}</p>{% endif %}
+    </div>{% endfor %}
+  </div>
+  {{ footer() }}
+</section>
+{% endif %}
+
+{# ============================== BLACK FRIDAY ============================== #}
+{% if c.bf %}
+<section class="page bfpage">
+  {{ header("Black Friday 2026", "Ação especial de novembro") }}
+  <div class="body">
+    <div class="eyebrow">{{ c.sec("Especial") }}</div>
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;margin-top:2mm">
+      <div><div class="bfmark">BLACK<br><span>FRIDAY</span></div></div>
+      <div style="text-align:right;font-size:8pt;color:#A5A5B3">Sexta, 27/11/2026<br>Janela analisada: 20 a 30/11</div>
+    </div>
+    <h2 class="title" style="margin-top:4mm">{{ c.n.bf.title }}</h2>
+    <p class="lead">{{ c.n.bf.text }}</p>
+    {% if c.bf.kpis %}<div class="bfk">{% for k in c.bf.kpis %}<div><b>{{ k.v }}{% if k.u %}<small>{{ k.u }}</small>{% endif %}</b><span>{{ k.l }}</span>{{ k.d }}</div>{% endfor %}</div>{% endif %}
+    {% if c.bf.camps %}
+    <div class="dt"><table><tr><th>Campanha Black / promo</th><th>Canal</th><th>Resultados</th><th>Custo/res.</th><th>Investido</th><th>Alcance</th><th>Impressões</th><th>CTR</th><th>CPC</th></tr>
+    {% for r in c.bf.camps %}<tr><td>{{ r.name }}{% if r.period %}<span class="rt">{{ r.period }}</span>{% endif %}</td><td>{{ r.platform }}</td><td>{{ r.results }}<span class="rt">{{ r.rtype }}</span></td><td>{{ r.cpr }}</td><td>{{ r.spend }}</td><td>{{ r.reach }}</td><td>{{ r.impr }}</td><td>{{ r.ctr }}</td><td>{{ r.cpc }}</td></tr>{% endfor %}</table></div>
+    {% endif %}
+    {% if c.bf.window %}
+    <h3 class="sub" style="color:#fff">Semana da Black × resto do mês <span style="font-weight:400;color:#8C8C99;font-size:8pt">(média por dia)</span></h3>
+    <div class="bfcmp">{% for w in c.bf.window %}<div class="bfcard"><h4>{{ w.title }}</h4>
+      <div class="r"><span>{{ c.bf.rest_label }}</span><b>{{ w.rest }}</b></div><div class="r"><span>20 a 30/11</span><b class="g">{{ w.bf }}</b></div><div style="margin-top:1.6mm">{{ w.d }}</div></div>{% endfor %}</div>
+    {% endif %}
+    {% if c.bf.chart %}<div class="bfcard opt" data-opt="2" style="margin-top:4mm"><h4>{{ c.bf.chart_title }}</h4><div style="font-size:7.4pt;color:#A5A5B3;margin-bottom:1mm">{{ c.bf.chart_cap }}</div>{{ c.bf.chart }}</div>{% endif %}
+    <div class="two" style="margin-top:4mm">
+      <div class="bfcard"><h4>O que foi feito</h4><ul class="bfev">{% for e in c.bf.evidence %}<li class="{{ e.strength }}">{{ e.text }}</li>{% endfor %}</ul></div>
+      <div class="bfcard"><h4>Aprendizados para a próxima</h4><ul class="bfev">{% for l in c.n.bf.learn %}<li>{{ l }}</li>{% endfor %}</ul></div>
+    </div>
+    {% if c.bf.posts %}<div class="opt" data-opt="3"><h3 class="sub" style="color:#fff">Posts da Black</h3><div class="bfpost">{% for p in c.bf.posts %}<div class="post"><div class="dte">{{ p.day }}<small>{{ p.mon }}</small><span class="ty" style="background:rgba(0,0,0,.12)">{{ p.type }}</span></div><div class="pb"><div class="cap">{{ p.caption }}</div><div class="ms">{% for m in p.ms %}<span><b>{{ m[0] }}</b>{{ m[1] }}</span>{% endfor %}</div></div></div>{% endfor %}</div></div>{% endif %}
+    {% if c.n.bf.note %}<div class="bfnote opt" data-opt="1"><div class="eyebrow">Leitura</div>{{ c.n.bf.note }}</div>{% endif %}
+  </div>
+  {{ footer() }}
+</section>
+{% endif %}
+
+{# ============================== LEITURA + PRÓXIMOS ============================== #}
+<section class="page">
+  {{ header("Leitura e próximos passos", "Planejamento de dezembro") }}
+  <div class="body">
+    <div class="eyebrow">{{ c.sec("Conclusão") }}</div>
+    <h2 class="title">O que novembro <em>ensinou</em></h2>
+    <p class="lead">{{ c.n.leitura }}</p>
+    <div class="ins">{% for i in c.n.insights %}<div class="in {{ 'warn' if i[2] is defined and i[2] }}"><h5>{{ i[0] }}</h5><p>{{ i[1] }}</p></div>{% endfor %}</div>
+    <h3 class="sub" style="margin-top:6mm">Próximos passos · dezembro</h3>
+    <div class="steps">{% for s in c.n.next %}<div class="step"><div class="eyebrow">Próximo {{ "%02d" % loop.index }}</div><h5>{{ s[0] }}</h5><p>{{ s[1] }}</p></div>{% endfor %}</div>
+    <div class="opt" data-opt="1"><h3 class="sub" style="margin-top:6mm">Canais analisados</h3>
+    <div>{% for i in c.integrations %}<span class="pill">{{ i }}</span>{% endfor %}</div></div>
+    {% if c.warnings %}<p class="src">Observações sobre os dados: {{ c.warnings }}</p>{% endif %}
+    <p class="src">Relatório gerado pelo Grupo Opera em 01/12/2026 a partir dos dados do Reportei. Números das plataformas podem ser ajustados retroativamente por Meta e Google nos dias seguintes ao fechamento.</p>
+  </div>
+  {{ footer() }}
+</section>
+</body></html>

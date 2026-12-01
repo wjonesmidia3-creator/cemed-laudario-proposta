@@ -1,0 +1,10 @@
+# slug do JSON/narrativa | nome da pasta de saída
+all-start-concept|All_Star_Concept
+cemed|CEMED
+dreisson|Dreisson
+dplacido|DPlacido
+ego|EGO_Odontologia
+fiorini|Fiorini
+sanrire|Instituto_Sanrire
+luisa-alves-tattoo|Luisa_Alves_Tattoo
+trait|Trait_Odontologia

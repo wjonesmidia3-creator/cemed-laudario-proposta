@@ -1,0 +1,1105 @@
+{
+  "client": "All Star Concept",
+  "project_name": "All Start Concept",
+  "project_id": 1355919,
+  "slug": "all-start-concept",
+  "integrations": [
+    {
+      "id": 3867761,
+      "slug": "instagram_business",
+      "name": "allstarconcept",
+      "status": "active",
+      "data_ok": true,
+      "note": "Conectada em 19/11/2026. Métricas de conta (alcance, views, interações, visitas) e posts são retroativas e cobrem 01/10 a 30/11. Seguidores só a partir de 20/11 (928) e stories só a partir de 19/11 (não retroativos)."
+    },
+    {
+      "id": 3867731,
+      "slug": "google_adwords",
+      "name": "Google Ads Account - ID: 3912700158",
+      "status": "active",
+      "data_ok": true,
+      "note": "Conectada em 19/11/2026. Nenhuma campanha com veiculação em novembro (custo, impressões e cliques = 0) e nenhum dado em outubro."
+    }
+  ],
+  "google_ads": {
+    "accounts": [
+      {
+        "id": 3867731,
+        "name": "Google Ads Account - ID: 3912700158",
+        "customer_id": "3912700158"
+      }
+    ],
+    "nov": {
+      "spend": 0,
+      "clicks": 0,
+      "impressions": 0,
+      "ctr": null,
+      "cpc": null,
+      "conversions": 0,
+      "cost_per_conversion": null,
+      "conversion_value": 0
+    },
+    "oct": {
+      "spend": null,
+      "clicks": null,
+      "impressions": null,
+      "ctr": null,
+      "cpc": null,
+      "conversions": null,
+      "cost_per_conversion": null,
+      "conversion_value": null
+    },
+    "campaigns_nov": [],
+    "campaigns_oct": [],
+    "keywords_nov": [],
+    "daily_nov": {},
+    "extras": {
+      "note": "Conta sem campanhas ativas em out/nov (tabela de campanhas: 'no data'; contagem de campanhas = 0)."
+    }
+  },
+  "instagram": {
+    "handle": "@allstarconcept",
+    "business_context": "Salão de beleza/estética (cabelo, unhas, pele) em Miami (Midtown), conteúdo em inglês/espanhol/português.",
+    "nov": {
+      "followers_total": 946,
+      "followers_gained": 18,
+      "reach": 21959,
+      "views": 79616,
+      "profile_visits": 1169,
+      "website_clicks": null,
+      "interactions": 2380,
+      "likes": 860,
+      "comments": 215,
+      "shares": 168,
+      "saves": 37,
+      "posts_count": 29,
+      "reels_count": 22,
+      "stories_count": 10,
+      "organic_reach": 11243,
+      "paid_reach": 3880,
+      "unique_reach_30d": 15123,
+      "profile_action_clicks": 64,
+      "posts_engagement_rate": 10.63,
+      "posts_reach_sum": 12313,
+      "posts_views_sum": 79898,
+      "posts_interactions_sum": 1309,
+      "carousels_count": 5,
+      "images_count": 2,
+      "follower_reach_30d": 484,
+      "non_follower_reach_30d": 14748
+    },
+    "oct": {
+      "followers_total": null,
+      "followers_gained": null,
+      "reach": 32923,
+      "views": 93566,
+      "profile_visits": 1247,
+      "website_clicks": null,
+      "interactions": 2713,
+      "likes": 1002,
+      "comments": 172,
+      "shares": 186,
+      "saves": 42,
+      "posts_count": 28,
+      "reels_count": 24,
+      "stories_count": null,
+      "organic_reach": 22857,
+      "paid_reach": 2158,
+      "unique_reach_30d": 25015,
+      "profile_action_clicks": 46,
+      "posts_engagement_rate": 5.9,
+      "posts_reach_sum": 24280,
+      "posts_views_sum": 77966,
+      "posts_interactions_sum": 1432,
+      "carousels_count": 4,
+      "images_count": 0
+    },
+    "daily_reach_nov": [
+      547,
+      623,
+      781,
+      616,
+      1086,
+      759,
+      1189,
+      279,
+      241,
+      1003,
+      1114,
+      925,
+      1358,
+      1584,
+      581,
+      377,
+      362,
+      479,
+      583,
+      412,
+      785,
+      1254,
+      667,
+      348,
+      819,
+      433,
+      330,
+      810,
+      1110,
+      504
+    ],
+    "daily_reach_oct": [
+      679,
+      829,
+      876,
+      1376,
+      1655,
+      1173,
+      837,
+      2656,
+      1251,
+      904,
+      792,
+      607,
+      560,
+      1112,
+      901,
+      881,
+      959,
+      571,
+      587,
+      996,
+      883,
+      769,
+      1161,
+      2538,
+      479,
+      1608,
+      2036,
+      896,
+      738,
+      854,
+      759
+    ],
+    "followers_daily_nov": {
+      "dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23",
+        "2026-11-24",
+        "2026-11-25",
+        "2026-11-26",
+        "2026-11-27",
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "followers": [
+        928,
+        936,
+        941,
+        944,
+        946,
+        945,
+        944,
+        944,
+        946,
+        948,
+        946
+      ]
+    },
+    "top_posts_nov": [
+      {
+        "date": "2026-11-22",
+        "type": "Reels",
+        "caption": "The finishing touch makes all the difference. Defined waves, movement, volume, and shine to enhance the hair’s natural beauty. Every detail is designed to cr...",
+        "views": 62663,
+        "reach": 1639,
+        "likes": 96,
+        "comments": 102,
+        "shares": 46,
+        "saves": 1,
+        "interactions": 247,
+        "engagement_rate": 15.07,
+        "permalink": "https://www.instagram.com/reel/DgCwZ9KhYZs/"
+      },
+      {
+        "date": "2026-11-28",
+        "type": "Reels",
+        "caption": "Dezembro chega e Miami vira o epicentro da arte nas Américas com a Miami Art Week. O mundo inteiro desembarca aqui — e estar pronto para viver cada momento f...",
+        "views": 1885,
+        "reach": 1238,
+        "likes": 66,
+        "comments": 30,
+        "shares": 14,
+        "saves": 4,
+        "interactions": 119,
+        "engagement_rate": 9.61,
+        "permalink": "https://www.instagram.com/reel/DgTPt6ShPiL/"
+      },
+      {
+        "date": "2026-11-25",
+        "type": "Reels",
+        "caption": "A change in your look can be all you need to see yourself in a whole new light. ✨ A fresh haircut, more movement, and a lighter feel, always embracing each w...",
+        "views": 947,
+        "reach": 730,
+        "likes": 18,
+        "comments": 3,
+        "shares": 3,
+        "saves": 1,
+        "interactions": 25,
+        "engagement_rate": 3.42,
+        "permalink": "https://www.instagram.com/reel/DgKnXRoBQ_b/"
+      },
+      {
+        "date": "2026-11-13",
+        "type": "Reels",
+        "caption": "It’s about more than caring for your hair — it’s about understanding what it needs. 🤍 We begin with a scalp analysis, followed by personalized care, targeted...",
+        "views": 1057,
+        "reach": 713,
+        "likes": 62,
+        "comments": 17,
+        "shares": 37,
+        "saves": 5,
+        "interactions": 127,
+        "engagement_rate": 17.81,
+        "permalink": "https://www.instagram.com/reel/DfrzgsOBdh0/"
+      },
+      {
+        "date": "2026-11-21",
+        "type": "Reels",
+        "caption": "Sometimes, all we need is a moment to pause and take care of ourselves. 🤍 At Back to Bath with Camila, care begins at the scalp and goes beyond: analysis, sc...",
+        "views": 1003,
+        "reach": 668,
+        "likes": 75,
+        "comments": 27,
+        "shares": 34,
+        "saves": 7,
+        "interactions": 149,
+        "engagement_rate": 22.31,
+        "permalink": "https://www.instagram.com/reel/DgALlVbh3QU/"
+      },
+      {
+        "date": "2026-11-07",
+        "type": "Reels",
+        "caption": "The world can wait 60 minutes. 🤍 A moment of skin care, with massage, products, and thoughtful techniques designed to help you relax and reset. Because somet...",
+        "views": 804,
+        "reach": 616,
+        "likes": 28,
+        "comments": 1,
+        "shares": 6,
+        "saves": 1,
+        "interactions": 36,
+        "engagement_rate": 5.84,
+        "permalink": "https://www.instagram.com/reel/DfcIgS_hAJH/"
+      },
+      {
+        "date": "2026-11-03",
+        "type": "Reels",
+        "caption": "A moment to relax, take care of yourself, and leave feeling even more beautiful. A cleansing wash, thermal treatment, and soft waves to bring shine, volume,...",
+        "views": 854,
+        "reach": 576,
+        "likes": 32,
+        "comments": 4,
+        "shares": 4,
+        "saves": 1,
+        "interactions": 41,
+        "engagement_rate": 7.12,
+        "permalink": "https://www.instagram.com/reel/DfR8q4EBZxM/"
+      },
+      {
+        "date": "2026-11-15",
+        "type": "Reels",
+        "caption": "A change in your look can be all you need to see yourself in a whole new light. ✨ We created soft, natural-looking highlights, followed by a hair treatment,...",
+        "views": 779,
+        "reach": 512,
+        "likes": 34,
+        "comments": 0,
+        "shares": 2,
+        "saves": 1,
+        "interactions": 37,
+        "engagement_rate": 7.23,
+        "permalink": "https://www.instagram.com/reel/DfwuwrYhgLF/"
+      }
+    ],
+    "audience": {
+      "gender": {
+        "male": 156,
+        "female": 671,
+        "unknown": 120
+      },
+      "age": {
+        "13-17": 6,
+        "18-24": 35,
+        "25-34": 205,
+        "35-44": 332,
+        "45-54": 225,
+        "55-64": 108,
+        "65+": 36
+      },
+      "age_by_gender": {
+        "labels": [
+          "13-17",
+          "18-24",
+          "25-34",
+          "35-44",
+          "45-54",
+          "55-64",
+          "65+"
+        ],
+        "male": [
+          2,
+          5,
+          28,
+          61,
+          38,
+          18,
+          4
+        ],
+        "female": [
+          3,
+          25,
+          145,
+          237,
+          157,
+          78,
+          26
+        ],
+        "unknown": [
+          1,
+          5,
+          32,
+          34,
+          30,
+          12,
+          6
+        ]
+      },
+      "top_cities": [
+        {
+          "city": "Miami, Florida",
+          "followers": 154
+        },
+        {
+          "city": "São Paulo, São Paulo (state)",
+          "followers": 74
+        },
+        {
+          "city": "Doral, Florida",
+          "followers": 28
+        },
+        {
+          "city": "Sunny Isles Beach, Florida",
+          "followers": 26
+        },
+        {
+          "city": "Miami Beach, Florida",
+          "followers": 26
+        },
+        {
+          "city": "North Miami, Florida",
+          "followers": 20
+        },
+        {
+          "city": "Aventura, Florida",
+          "followers": 18
+        },
+        {
+          "city": "Hialeah, Florida",
+          "followers": 14
+        },
+        {
+          "city": "North Miami Beach, Florida",
+          "followers": 13
+        },
+        {
+          "city": "Weston, Florida",
+          "followers": 13
+        }
+      ],
+      "top_countries": [
+        {
+          "country": "US",
+          "followers": 636
+        },
+        {
+          "country": "BR",
+          "followers": 233
+        },
+        {
+          "country": "MX",
+          "followers": 7
+        },
+        {
+          "country": "IR",
+          "followers": 6
+        },
+        {
+          "country": "AR",
+          "followers": 6
+        },
+        {
+          "country": "UY",
+          "followers": 5
+        },
+        {
+          "country": "ES",
+          "followers": 5
+        },
+        {
+          "country": "CU",
+          "followers": 5
+        }
+      ],
+      "note": "Instantâneo atual dos seguidores (não varia por período)."
+    },
+    "extras": {
+      "deltas_pct_nov_vs_oct": {
+        "reach": -33.3,
+        "views": -14.91,
+        "profile_visits": -6.26,
+        "interactions": -12.27,
+        "organic_reach_30d": -50.81,
+        "paid_reach_30d": 79.8,
+        "unique_reach_30d": -39.54,
+        "profile_action_clicks": 39.13,
+        "posts_count": 3.57,
+        "reels_count": -8.33
+      },
+      "profile_clicks_breakdown_nov": {
+        "directions": 59,
+        "phone": 4,
+        "email": 1,
+        "book_now": 0,
+        "total": 64
+      },
+      "profile_clicks_breakdown_oct": {
+        "directions": 40,
+        "phone": 6,
+        "email": 0,
+        "book_now": 0,
+        "total": 46
+      },
+      "performance_by_type_nov": [
+        {
+          "type": "Reels",
+          "reach": 10939,
+          "views": 76444,
+          "likes": 726,
+          "comments": 210,
+          "saves": 33,
+          "shares": 164,
+          "interactions": 1160
+        },
+        {
+          "type": "Carrossel",
+          "reach": 1097,
+          "views": 2947,
+          "likes": 117,
+          "comments": 5,
+          "saves": 2,
+          "shares": 3,
+          "interactions": 129
+        },
+        {
+          "type": "Imagem",
+          "reach": 277,
+          "views": 508,
+          "likes": 17,
+          "comments": 0,
+          "saves": 2,
+          "shares": 1,
+          "interactions": 20
+        }
+      ],
+      "performance_by_type_oct": [
+        {
+          "type": "Reels",
+          "reach": 23157,
+          "views": 75412,
+          "likes": 859,
+          "comments": 155,
+          "saves": 41,
+          "shares": 180,
+          "interactions": 1263
+        },
+        {
+          "type": "Carrossel",
+          "reach": 1123,
+          "views": 2554,
+          "likes": 143,
+          "comments": 17,
+          "saves": 1,
+          "shares": 6,
+          "interactions": 169
+        }
+      ],
+      "stories_nov": {
+        "count": 10,
+        "period_covered": "19/11 a 26/11 (nenhum story de 27 a 30/11)",
+        "reach_sum": 489,
+        "views_sum": 657,
+        "items": [
+          {
+            "date": "2026-11-19",
+            "reach": 50,
+            "views": 65,
+            "interactions": 6
+          },
+          {
+            "date": "2026-11-19",
+            "reach": 47,
+            "views": 60,
+            "interactions": 0
+          },
+          {
+            "date": "2026-11-19",
+            "reach": 43,
+            "views": 53,
+            "interactions": 1
+          },
+          {
+            "date": "2026-11-24",
+            "reach": 48,
+            "views": 68,
+            "interactions": 0
+          },
+          {
+            "date": "2026-11-24",
+            "reach": 46,
+            "views": 61,
+            "interactions": 0
+          },
+          {
+            "date": "2026-11-24",
+            "reach": 45,
+            "views": 68,
+            "interactions": 0
+          },
+          {
+            "date": "2026-11-25",
+            "reach": 46,
+            "views": 63,
+            "interactions": 0
+          },
+          {
+            "date": "2026-11-25",
+            "reach": 45,
+            "views": 57,
+            "interactions": 1
+          },
+          {
+            "date": "2026-11-26",
+            "reach": 58,
+            "views": 86,
+            "interactions": 5
+          },
+          {
+            "date": "2026-11-26",
+            "reach": 61,
+            "views": 76,
+            "interactions": 0
+          }
+        ]
+      },
+      "ads_on_instagram_nov": {
+        "paid_reach": 3880,
+        "ad_interactions": 15,
+        "note": "Há alcance pago no IG (impulsionamentos/anúncios), mas a conta de Meta Ads não está conectada ao Reportei: sem nomes de campanhas nem investimento."
+      },
+      "viral_highlight": "Reel de 22/11 ('The finishing touch makes all the difference...') teve 62.663 views (79% das views de posts do mês) e 247 interações.",
+      "all_posts_nov": [
+        {
+          "date": "2026-11-27",
+          "type": "Carrossel",
+          "caption": "Your next favorite shade starts here! ✨ By All Star Concept. #allstarconcept #haircut #hairstyles #miditown",
+          "views": 252,
+          "reach": 92,
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 7,
+          "engagement_rate": 7.61,
+          "follows": 0,
+          "profile_visits": 2,
+          "permalink": "https://www.instagram.com/p/DgQcAdjFVbq/"
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Imagem",
+          "caption": "More than just beautiful nails, it’s about how you feel and present yourself to the world. ✨ Every detail is part of your image, your style, and the way you...",
+          "views": 199,
+          "reach": 83,
+          "likes": 13,
+          "comments": 0,
+          "shares": 0,
+          "saves": 1,
+          "interactions": 14,
+          "engagement_rate": 16.87,
+          "follows": 0,
+          "profile_visits": 2,
+          "permalink": "https://www.instagram.com/p/DgIAj5ihyaA/"
+        },
+        {
+          "date": "2026-11-20",
+          "type": "Carrossel",
+          "caption": "Smoother hair, beautiful shine, and less frizz. ✨ Keratin smoothing treatment provides a sleek finish with natural movement and softness, making your daily h...",
+          "views": 195,
+          "reach": 75,
+          "likes": 9,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 10,
+          "engagement_rate": 13.33,
+          "follows": 0,
+          "profile_visits": 2,
+          "permalink": "https://www.instagram.com/p/Df9mxXOHzct/"
+        },
+        {
+          "date": "2026-11-19",
+          "type": "Carrossel",
+          "caption": "Meet Laura, our Hair Colorist, with 12 years of experience and a passion for the little details that make all the difference. ✨ Specializing in balayage, hig...",
+          "views": 968,
+          "reach": 328,
+          "likes": 58,
+          "comments": 3,
+          "shares": 0,
+          "saves": 2,
+          "interactions": 64,
+          "engagement_rate": 19.51,
+          "follows": 0,
+          "profile_visits": 2,
+          "permalink": "https://www.instagram.com/p/Df7VhBflfnd/"
+        },
+        {
+          "date": "2026-11-17",
+          "type": "Imagem",
+          "caption": "Beautiful nails are all about the little details. 🤍✨ A timeless French manicure, made with care for an elegant, effortless look. Ready for a little self-care...",
+          "views": 309,
+          "reach": 194,
+          "likes": 4,
+          "comments": 0,
+          "shares": 1,
+          "saves": 1,
+          "interactions": 6,
+          "engagement_rate": 3.09,
+          "follows": 0,
+          "profile_visits": 1,
+          "permalink": "https://www.instagram.com/p/Df2jQL_BYi0/"
+        },
+        {
+          "date": "2026-11-09",
+          "type": "Carrossel",
+          "caption": "Shine, length, and elegance. BY ALL STAR. // Brillo, largura y elegancia. #allstarconcept #miditown #hairmovement",
+          "views": 749,
+          "reach": 281,
+          "likes": 22,
+          "comments": 2,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 24,
+          "engagement_rate": 8.54,
+          "follows": 0,
+          "profile_visits": 6,
+          "permalink": "https://www.instagram.com/p/DfhW5fHFUuQ/"
+        },
+        {
+          "date": "2026-11-06",
+          "type": "Carrossel",
+          "caption": "Meet Mayra, our Hair Colorist, with 11 years of experience bringing personality and creativity to every look. ✨ From dimensional color to personalized stylin...",
+          "views": 783,
+          "reach": 321,
+          "likes": 21,
+          "comments": 0,
+          "shares": 3,
+          "saves": 0,
+          "interactions": 24,
+          "engagement_rate": 7.48,
+          "follows": 0,
+          "profile_visits": 3,
+          "permalink": "https://www.instagram.com/p/DfZvLPpkb32/"
+        },
+        {
+          "date": "2026-11-30",
+          "type": "Reels",
+          "caption": "Trust is built one result at a time. 🤍 Henrique’s favorite smoothing product here at the salon is Truss: no smell at all, and hair that comes out perfect, sl...",
+          "views": 445,
+          "reach": 234,
+          "likes": 32,
+          "comments": 1,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 33,
+          "engagement_rate": 14.1,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DgSNHLFhW3n/"
+        },
+        {
+          "date": "2026-11-29",
+          "type": "Reels",
+          "caption": "Smooth hair that still moves. ✨ Tati arrived with volume and frizz. The progressive smoothing treatment was applied, followed by a blowout and flat iron to s...",
+          "views": 308,
+          "reach": 214,
+          "likes": 16,
+          "comments": 0,
+          "shares": 1,
+          "saves": 1,
+          "interactions": 18,
+          "engagement_rate": 8.41,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DgUx90xBIhF/"
+        },
+        {
+          "date": "2026-11-28",
+          "type": "Reels",
+          "caption": "Dezembro chega e Miami vira o epicentro da arte nas Américas com a Miami Art Week. O mundo inteiro desembarca aqui — e estar pronto para viver cada momento f...",
+          "views": 1885,
+          "reach": 1238,
+          "likes": 66,
+          "comments": 30,
+          "shares": 14,
+          "saves": 4,
+          "interactions": 119,
+          "engagement_rate": 9.61,
+          "permalink": "https://www.instagram.com/reel/DgTPt6ShPiL/"
+        },
+        {
+          "date": "2026-11-26",
+          "type": "Reels",
+          "caption": "Today, we celebrate what makes our journey so special: you. 🤍 Thank you for your trust, every visit, and every beautiful moment shared with us. From the enti...",
+          "views": 282,
+          "reach": 154,
+          "likes": 19,
+          "comments": 3,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 22,
+          "engagement_rate": 14.29,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DgNt6LqhWVL/"
+        },
+        {
+          "date": "2026-11-25",
+          "type": "Reels",
+          "caption": "A change in your look can be all you need to see yourself in a whole new light. ✨ A fresh haircut, more movement, and a lighter feel, always embracing each w...",
+          "views": 947,
+          "reach": 730,
+          "likes": 18,
+          "comments": 3,
+          "shares": 3,
+          "saves": 1,
+          "interactions": 25,
+          "engagement_rate": 3.42,
+          "permalink": "https://www.instagram.com/reel/DgKnXRoBQ_b/"
+        },
+        {
+          "date": "2026-11-23",
+          "type": "Reels",
+          "caption": "A new color, a fresh haircut, and so much more movement. Warm-toned highlights added dimension to the hair, while the cut and styling completed a light, eleg...",
+          "views": 562,
+          "reach": 369,
+          "likes": 35,
+          "comments": 7,
+          "shares": 0,
+          "saves": 1,
+          "interactions": 43,
+          "engagement_rate": 11.65,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DgFieJEBB_q/"
+        },
+        {
+          "date": "2026-11-22",
+          "type": "Reels",
+          "caption": "The finishing touch makes all the difference. Defined waves, movement, volume, and shine to enhance the hair’s natural beauty. Every detail is designed to cr...",
+          "views": 62663,
+          "reach": 1639,
+          "likes": 96,
+          "comments": 102,
+          "shares": 46,
+          "saves": 1,
+          "interactions": 247,
+          "engagement_rate": 15.07,
+          "permalink": "https://www.instagram.com/reel/DgCwZ9KhYZs/"
+        },
+        {
+          "date": "2026-11-21",
+          "type": "Reels",
+          "caption": "Sometimes, all we need is a moment to pause and take care of ourselves. 🤍 At Back to Bath with Camila, care begins at the scalp and goes beyond: analysis, sc...",
+          "views": 1003,
+          "reach": 668,
+          "likes": 75,
+          "comments": 27,
+          "shares": 34,
+          "saves": 7,
+          "interactions": 149,
+          "engagement_rate": 22.31,
+          "permalink": "https://www.instagram.com/reel/DgALlVbh3QU/"
+        },
+        {
+          "date": "2026-11-18",
+          "type": "Reels",
+          "caption": "Every transformation begins with a thoughtful and caring approach. From the initial consultation to the final touch, every detail is designed to enhance your...",
+          "views": 658,
+          "reach": 407,
+          "likes": 33,
+          "comments": 6,
+          "shares": 4,
+          "saves": 0,
+          "interactions": 44,
+          "engagement_rate": 10.81,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/Df4jxehBdyu/"
+        },
+        {
+          "date": "2026-11-16",
+          "type": "Reels",
+          "caption": "A transformation that enhances beauty in every detail. Perfectly placed highlights, soft waves, and natural movement for a lighter, more elegant look. _ Una...",
+          "views": 377,
+          "reach": 238,
+          "likes": 11,
+          "comments": 0,
+          "shares": 1,
+          "saves": 1,
+          "interactions": 13,
+          "engagement_rate": 5.46,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DfzawwqBhyQ/"
+        },
+        {
+          "date": "2026-11-15",
+          "type": "Reels",
+          "caption": "A change in your look can be all you need to see yourself in a whole new light. ✨ We created soft, natural-looking highlights, followed by a hair treatment,...",
+          "views": 779,
+          "reach": 512,
+          "likes": 34,
+          "comments": 0,
+          "shares": 2,
+          "saves": 1,
+          "interactions": 37,
+          "engagement_rate": 7.23,
+          "permalink": "https://www.instagram.com/reel/DfwuwrYhgLF/"
+        },
+        {
+          "date": "2026-11-14",
+          "type": "Reels",
+          "caption": "A rich shade for a detail that makes all the difference. 🤎 Precise application, a flawless finish, and a deep brown tone that brings effortless elegance. You...",
+          "views": 250,
+          "reach": 199,
+          "likes": 23,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 24,
+          "engagement_rate": 12.06,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DfuJ_4zhoAk/"
+        },
+        {
+          "date": "2026-11-13",
+          "type": "Reels",
+          "caption": "It’s about more than caring for your hair — it’s about understanding what it needs. 🤍 We begin with a scalp analysis, followed by personalized care, targeted...",
+          "views": 1057,
+          "reach": 713,
+          "likes": 62,
+          "comments": 17,
+          "shares": 37,
+          "saves": 5,
+          "interactions": 127,
+          "engagement_rate": 17.81,
+          "permalink": "https://www.instagram.com/reel/DfrzgsOBdh0/"
+        },
+        {
+          "date": "2026-11-12",
+          "type": "Reels",
+          "caption": "A new way to care for your face. ✨ Inspired by her own personal experience, Lana created the Face Fitness Method, combining techniques from different culture...",
+          "views": 603,
+          "reach": 372,
+          "likes": 29,
+          "comments": 7,
+          "shares": 2,
+          "saves": 3,
+          "interactions": 42,
+          "engagement_rate": 11.29,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DfpGKb3BHVY/"
+        },
+        {
+          "date": "2026-11-11",
+          "type": "Reels",
+          "caption": "A day for two, just the way you both deserve it. Scalp care, steam, high-frequency therapy, and a relaxing experience to care for your scalp and hair. A mome...",
+          "views": 693,
+          "reach": 459,
+          "likes": 34,
+          "comments": 1,
+          "shares": 3,
+          "saves": 2,
+          "interactions": 41,
+          "engagement_rate": 8.93,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/Dfmg_FphVtj/"
+        },
+        {
+          "date": "2026-11-10",
+          "type": "Reels",
+          "caption": "Chemicals are a choice. Taking care of your hair is essential. A hair treatment begins at the basin with cleansing and care, and ends with hair that feels li...",
+          "views": 481,
+          "reach": 327,
+          "likes": 19,
+          "comments": 1,
+          "shares": 1,
+          "saves": 0,
+          "interactions": 23,
+          "engagement_rate": 7.03,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/Dfj8YniB15d/"
+        },
+        {
+          "date": "2026-11-07",
+          "type": "Reels",
+          "caption": "The world can wait 60 minutes. 🤍 A moment of skin care, with massage, products, and thoughtful techniques designed to help you relax and reset. Because somet...",
+          "views": 804,
+          "reach": 616,
+          "likes": 28,
+          "comments": 1,
+          "shares": 6,
+          "saves": 1,
+          "interactions": 36,
+          "engagement_rate": 5.84,
+          "permalink": "https://www.instagram.com/reel/DfcIgS_hAJH/"
+        },
+        {
+          "date": "2026-11-05",
+          "type": "Reels",
+          "caption": "Nails that begin with care and end with attention to detail. 🤍 Cuticle care, nail extensions, and precise finishing create a soft, elegant, perfectly polishe...",
+          "views": 457,
+          "reach": 326,
+          "likes": 22,
+          "comments": 0,
+          "shares": 1,
+          "saves": 0,
+          "interactions": 24,
+          "engagement_rate": 7.36,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DfXDQorBuRa/"
+        },
+        {
+          "date": "2026-11-04",
+          "type": "Reels",
+          "caption": "Simple care, a finish that makes all the difference. 🤍 A cleansing wash, blowout, and styling to bring shine, movement, and beautiful flow to the hair. Becau...",
+          "views": 479,
+          "reach": 320,
+          "likes": 12,
+          "comments": 0,
+          "shares": 3,
+          "saves": 0,
+          "interactions": 15,
+          "engagement_rate": 4.69,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DfUmABBB0uJ/"
+        },
+        {
+          "date": "2026-11-03",
+          "type": "Reels",
+          "caption": "A moment to relax, take care of yourself, and leave feeling even more beautiful. A cleansing wash, thermal treatment, and soft waves to bring shine, volume,...",
+          "views": 854,
+          "reach": 576,
+          "likes": 32,
+          "comments": 4,
+          "shares": 4,
+          "saves": 1,
+          "interactions": 41,
+          "engagement_rate": 7.12,
+          "permalink": "https://www.instagram.com/reel/DfR8q4EBZxM/"
+        },
+        {
+          "date": "2026-11-02",
+          "type": "Reels",
+          "caption": "Cuticle care, nail prep, shaping, and precise finishing come together to create clean, polished, and sophisticated nails. A delicate experience designed to m...",
+          "views": 365,
+          "reach": 268,
+          "likes": 9,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 9,
+          "engagement_rate": 3.36,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DfPQbV4BAQh/"
+        },
+        {
+          "date": "2026-11-01",
+          "type": "Reels",
+          "caption": "If you needed a sign to take care of your hair… here it is. Your next haircut, your next color, your next transformation can start here. Book your appointmen...",
+          "views": 491,
+          "reach": 360,
+          "likes": 21,
+          "comments": 0,
+          "shares": 2,
+          "saves": 4,
+          "interactions": 28,
+          "engagement_rate": 7.78,
+          "follows": null,
+          "profile_visits": null,
+          "permalink": "https://www.instagram.com/reel/DfMrsJohvM9/"
+        }
+      ]
+    }
+  },
+  "black_friday": {
+    "did_black_friday": false,
+    "evidence": [],
+    "campaigns": [],
+    "posts": [],
+    "window": {
+      "bf_days": "20-30/11",
+      "rest_days": "01-19/11",
+      "meta_spend_per_day_bf": null,
+      "meta_spend_per_day_rest": null,
+      "meta_results_per_day_bf": null,
+      "meta_results_per_day_rest": null,
+      "ig_reach_per_day_bf": 679.3,
+      "ig_reach_per_day_rest": 762.5,
+      "ig_reach_bf_total": 7472,
+      "ig_reach_rest_total": 14487,
+      "ig_posts_bf": 11,
+      "ig_posts_rest": 18,
+      "ig_post_interactions_per_post_bf": 62.5,
+      "ig_post_interactions_per_post_rest": 34.6
+    },
+    "investigation_notes": [
+      "Negócio é salão de beleza em Miami (não varejo/loja).",
+      "Varredura das 29 legendas de feed/reels de novembro por black, friday, BF, promo, oferta, desconto, discount, % off, sale, deal, cyber, special, week, gift, voucher, cupom: nenhuma menção a Black Friday, promoção ou desconto (acertos foram falsos positivos como 'ideal', 'desconectar', 'especialista').",
+      "No fim de novembro os posts foram: 26/11 mensagem de Thanksgiving; 27/11 carrossel 'Your next favorite shade starts here'; 28/11 reel de collab para a Miami Art Week; 29-30/11 reels de alisamento — sem oferta.",
+      "Stories: 10 stories entre 19 e 26/11 (sem legenda/texto disponível na API; não é possível checar o conteúdo); nenhum story em 27-30/11.",
+      "Google Ads: nenhuma campanha veiculada em novembro.",
+      "Meta Ads não conectado: houve alcance pago no IG (3.880 contas em 30 dias), mas não é possível ver se algum impulsionamento era de Black Friday."
+    ]
+  },
+  "warnings": [
+    "Cliente novo: integrações conectadas em 19/11/2026.",
+    "Instagram: seguidores não são retroativos — total de 946 em 30/11; ganho de +18 refere-se só a 20/11 (928) a 30/11; sem seguidores para outubro nem para 01-19/11.",
+    "Instagram: stories não são retroativos — stories_count 10 cobre apenas 19 a 30/11; outubro sem stories (null).",
+    "Instagram: alcance, views, interações, visitas ao perfil e posts SÃO retroativos — cobrem nov completo (01-30/11) e out completo (01-31/10), permitindo comparação.",
+    "Instagram: não há métrica de cliques no link da bio/site; 'profile_action_clicks' = botões do perfil (Como chegar 59, Ligar 4, Email 1).",
+    "Instagram: likes/comments/shares/saves são somas dos posts publicados no período (vitalício até a geração), não da conta no período.",
+    "Instagram: organic_reach/paid_reach/unique_reach_30d são métricas de 30 dias até o fim do período (alcance único).",
+    "Google Ads (3912700158): sem campanhas/veiculação em nov (zeros) e sem dados em out (null).",
+    "Meta Ads não conectado ao projeto, apesar de haver alcance pago no Instagram (3.880 em nov vs 2.158 em out).",
+    "get_top_content para o projeto retornou Bad Gateway; posts obtidos via ig:media_datatable.",
+    "Nome: o projeto no Reportei se chama \"All Start Concept\", mas a marca nas legendas e no @ é \"All Star Concept\" (@allstarconcept)."
+  ]
+}

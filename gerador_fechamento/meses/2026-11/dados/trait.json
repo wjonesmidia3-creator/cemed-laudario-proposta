@@ -1,0 +1,1317 @@
+{
+  "client": "Trait Odontologia",
+  "project_id": 1292584,
+  "slug": "trait",
+  "integrations": [
+    {
+      "id": 3830336,
+      "slug": "google_adwords",
+      "name": "Trait Odontologia",
+      "status": "active",
+      "data_ok": true,
+      "note": "Performance Max veiculou só 01-07/11; conversões primárias = 0."
+    },
+    {
+      "id": 3719069,
+      "slug": "google_my_business",
+      "name": "Clínica Odontológica Trait em Guarapuava...",
+      "status": "active",
+      "data_ok": true,
+      "note": "Parcial: views, ligações, site, rotas e avaliações OK; conversas/total de ações/séries diárias deram timeout."
+    },
+    {
+      "id": 3697302,
+      "slug": "instagram_business",
+      "name": "traitodontologia",
+      "status": "active",
+      "data_ok": true,
+      "note": ""
+    },
+    {
+      "id": 3672501,
+      "slug": "facebook_ads",
+      "name": "Traito Odontologia (ID3279)",
+      "status": "active",
+      "data_ok": true,
+      "note": ""
+    },
+    {
+      "id": 3672500,
+      "slug": "facebook",
+      "name": "Trait Odontologia",
+      "status": "inactive",
+      "data_ok": false,
+      "note": "integration_expired: precisa reintegrar a página no Reportei."
+    }
+  ],
+  "meta_ads": {
+    "accounts": [
+      {
+        "id": 3672501,
+        "name": "Traito Odontologia (ID3279)"
+      }
+    ],
+    "nov": {
+      "spend": 3447.94,
+      "reach": 43230,
+      "impressions": 178195,
+      "clicks": 1611,
+      "link_clicks": 508,
+      "ctr": 0.904,
+      "cpc": 2.14,
+      "cpm": 19.35,
+      "frequency": 4.122,
+      "conversations": 124,
+      "cost_per_conversation": 27.81,
+      "leads": 15,
+      "cost_per_lead": 229.86,
+      "results": 124
+    },
+    "oct": {
+      "spend": 3460.57,
+      "reach": 53058,
+      "impressions": 206664,
+      "clicks": 2157,
+      "link_clicks": 752,
+      "ctr": 1.044,
+      "cpc": 1.6,
+      "cpm": 16.74,
+      "frequency": 3.895,
+      "conversations": 197,
+      "cost_per_conversation": 17.57,
+      "leads": 11,
+      "cost_per_lead": 314.6,
+      "results": 197
+    },
+    "daily_nov": {
+      "spend": [
+        96.45,
+        90.58,
+        148.1,
+        192.86,
+        130.36,
+        91.23,
+        53.83,
+        70.02,
+        192.36,
+        183.68,
+        126.16,
+        107.05,
+        72.23,
+        51.83,
+        116.58,
+        121.51,
+        181.25,
+        128.3,
+        101.63,
+        65.04,
+        86.31,
+        118.76,
+        190.42,
+        175.93,
+        108.24,
+        83.02,
+        76.31,
+        51,
+        42.28,
+        194.62
+      ],
+      "conversations": null,
+      "note": "Sem métrica chart diária de conversas no catálogo (só spend_by_date)."
+    },
+    "campaigns_nov": [
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_ALINHADORES_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 11,
+        "cost_per_result": 41.03,
+        "spend": 451.38,
+        "reach": 8646,
+        "impressions": 22657,
+        "ctr": 0.6,
+        "cpc": 3.32,
+        "cpm": 19.92,
+        "frequency": 2.621
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_PROTOCOLO_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 47,
+        "cost_per_result": 25.5,
+        "spend": 1198.45,
+        "reach": 24877,
+        "impressions": 66167,
+        "ctr": 0.913,
+        "cpc": 1.98,
+        "cpm": 18.11,
+        "frequency": 2.66
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_IMPLANTES_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 29,
+        "cost_per_result": 25.89,
+        "spend": 750.87,
+        "reach": 13480,
+        "impressions": 39400,
+        "ctr": 0.827,
+        "cpc": 2.3,
+        "cpm": 19.06,
+        "frequency": 2.923
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_INSTITUCIONAL_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 21,
+        "cost_per_result": 21.33,
+        "spend": 447.88,
+        "reach": 8102,
+        "impressions": 18884,
+        "ctr": 1.853,
+        "cpc": 1.28,
+        "cpm": 23.72,
+        "frequency": 2.331
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_LENTESEFACETAS_MENSAGEM_AGOSTO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 16,
+        "cost_per_result": 37.46,
+        "spend": 599.36,
+        "reach": 10161,
+        "impressions": 31085,
+        "ctr": 0.624,
+        "cpc": 3.09,
+        "cpm": 19.28,
+        "frequency": 3.059
+      }
+    ],
+    "campaigns_oct": [
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_ALINHADORES_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 20,
+        "cost_per_result": 22.6,
+        "spend": 452.09,
+        "reach": 9464,
+        "impressions": 29718,
+        "ctr": 0.76,
+        "cpc": 2.0,
+        "cpm": 15.21,
+        "frequency": 3.14
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_PROTOCOLO_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 64,
+        "cost_per_result": 18.86,
+        "spend": 1207.31,
+        "reach": 23997,
+        "impressions": 73337,
+        "ctr": 0.993,
+        "cpc": 1.66,
+        "cpm": 16.46,
+        "frequency": 3.056
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_IMPLANTES_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 68,
+        "cost_per_result": 10.97,
+        "spend": 746.13,
+        "reach": 24890,
+        "impressions": 43715,
+        "ctr": 1.139,
+        "cpc": 1.5,
+        "cpm": 17.07,
+        "frequency": 1.756
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_INSTITUCIONAL_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 19,
+        "cost_per_result": 23.8,
+        "spend": 452.15,
+        "reach": 10488,
+        "impressions": 26699,
+        "ctr": 1.476,
+        "cpc": 1.15,
+        "cpm": 16.94,
+        "frequency": 2.546
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_LENTESEFACETAS_MENSAGEM_AGOSTO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 26,
+        "cost_per_result": 23.18,
+        "spend": 602.78,
+        "reach": 9765,
+        "impressions": 33188,
+        "ctr": 0.937,
+        "cpc": 1.94,
+        "cpm": 18.16,
+        "frequency": 3.399
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_DEPOIMENTOS_MSG_OUTUBRO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 0,
+        "cost_per_result": null,
+        "spend": 0.11,
+        "reach": 7,
+        "impressions": 7,
+        "ctr": 0.0,
+        "cpc": 0.0,
+        "cpm": 15.71,
+        "frequency": 1.0
+      }
+    ],
+    "campaigns_bf_window": [
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_ALINHADORES_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 5,
+        "cost_per_result": 31.63,
+        "spend": 158.15,
+        "reach": 3351,
+        "impressions": 6834,
+        "ctr": 0.717,
+        "cpc": 3.23,
+        "cpm": 23.14,
+        "frequency": 2.039
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_PROTOCOLO_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 15,
+        "cost_per_result": 27.43,
+        "spend": 411.51,
+        "reach": 10398,
+        "impressions": 20200,
+        "ctr": 0.931,
+        "cpc": 2.19,
+        "cpm": 20.37,
+        "frequency": 1.943
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_IMPLANTES_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 9,
+        "cost_per_result": 29.13,
+        "spend": 262.21,
+        "reach": 5703,
+        "impressions": 12374,
+        "ctr": 0.808,
+        "cpc": 2.62,
+        "cpm": 21.19,
+        "frequency": 2.17
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_INSTITUCIONAL_MENSAGEM_WPP_AGOSTO_V3",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 5,
+        "cost_per_result": 30.57,
+        "spend": 152.86,
+        "reach": 3064,
+        "impressions": 5880,
+        "ctr": 1.99,
+        "cpc": 1.31,
+        "cpm": 26.0,
+        "frequency": 1.919
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "name": "GO_LENTESEFACETAS_MENSAGEM_AGOSTO",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 7,
+        "cost_per_result": 29.6,
+        "spend": 207.2,
+        "reach": 4065,
+        "impressions": 8942,
+        "ctr": 0.705,
+        "cpc": 3.29,
+        "cpm": 23.17,
+        "frequency": 2.2
+      }
+    ],
+    "top_ads_nov": [
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120251120726060563",
+        "name": "GO_2UsaDentaduraSoltaemGuarapuava_Agosto",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 43,
+        "cost_per_result": 26.93,
+        "spend": 1158.15,
+        "reach": 24854,
+        "impressions": 64950,
+        "ctr": 0.888,
+        "cpc": 2.01,
+        "cpm": 17.83,
+        "frequency": 2.613
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120252384343550563",
+        "name": "GO_AnteseDepois_Outubro",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 10,
+        "cost_per_result": 43.03,
+        "spend": 430.31,
+        "reach": 9009,
+        "impressions": 24662,
+        "ctr": 0.551,
+        "cpc": 3.16,
+        "cpm": 17.45,
+        "frequency": 2.737
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120252565323550563",
+        "name": "GO_Guarapuava-Mudanças_Outubro",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 10,
+        "cost_per_result": 17.78,
+        "spend": 177.79,
+        "reach": 5231,
+        "impressions": 8238,
+        "ctr": 1.942,
+        "cpc": 1.11,
+        "cpm": 21.58,
+        "frequency": 1.575
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120252531876160563",
+        "name": "GO_Aparelho_Outubro",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 9,
+        "cost_per_result": 31.84,
+        "spend": 286.6,
+        "reach": 7690,
+        "impressions": 15363,
+        "ctr": 0.651,
+        "cpc": 2.87,
+        "cpm": 18.66,
+        "frequency": 1.998
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120251280993700563",
+        "name": "GO_DenteEEspaço_Agosto",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 9,
+        "cost_per_result": 27.9,
+        "spend": 251.08,
+        "reach": 7908,
+        "impressions": 17157,
+        "ctr": 0.641,
+        "cpc": 2.28,
+        "cpm": 14.63,
+        "frequency": 2.17
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120252439807760563",
+        "name": "GO_Implante-unitario_Outubro",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 8,
+        "cost_per_result": 16.82,
+        "spend": 134.56,
+        "reach": 3407,
+        "impressions": 6408,
+        "ctr": 1.014,
+        "cpc": 2.07,
+        "cpm": 21.0,
+        "frequency": 1.881
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120252440295790563",
+        "name": "GO_Implante-unitario2_Outubro",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 7,
+        "cost_per_result": 18.93,
+        "spend": 132.51,
+        "reach": 4240,
+        "impressions": 7154,
+        "ctr": 1.006,
+        "cpc": 1.84,
+        "cpm": 18.52,
+        "frequency": 1.687
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120252384879850563",
+        "name": "GO_TraitCuida_Outubro",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 6,
+        "cost_per_result": 28.18,
+        "spend": 169.05,
+        "reach": 3533,
+        "impressions": 6557,
+        "ctr": 1.296,
+        "cpc": 1.99,
+        "cpm": 25.78,
+        "frequency": 1.856
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120251120772430563",
+        "name": "GO_GuarapuavaéBonitaDemais_Agosto",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 4,
+        "cost_per_result": 9.01,
+        "spend": 36.04,
+        "reach": 929,
+        "impressions": 1433,
+        "ctr": 4.047,
+        "cpc": 0.62,
+        "cpm": 25.15,
+        "frequency": 1.543
+      },
+      {
+        "account": "Traito Odontologia (ID3279)",
+        "ad_id": "120251734525010563",
+        "name": "GO_FacetasIguais_Setembro",
+        "result_type": "Messaging Conversation Started 7d",
+        "results": 3,
+        "cost_per_result": 21.42,
+        "spend": 64.26,
+        "reach": 1311,
+        "impressions": 2524,
+        "ctr": 0.475,
+        "cpc": 5.36,
+        "cpm": 25.46,
+        "frequency": 1.925
+      }
+    ],
+    "extras": {
+      "link_ctr": {
+        "nov": 0.285,
+        "oct": 0.364
+      },
+      "cost_per_link_click": {
+        "nov": 6.79,
+        "oct": 4.6
+      },
+      "reach_by_platform_nov": {
+        "facebook": 25959,
+        "instagram": 23295
+      },
+      "reach_by_platform_oct": {
+        "facebook": 31678,
+        "instagram": 27244
+      },
+      "impressions_facebook": {
+        "nov": 95415,
+        "oct": 110009
+      },
+      "campaigns_count": {
+        "nov": 5,
+        "oct": 6
+      },
+      "results_note": "Todas as campanhas otimizam para 'Messaging Conversation Started 7d' (conversas no WhatsApp); results = conversas.",
+      "leads_note": "leads = fb_ads:actions_lead (total de leads atribuídos); cost_per_lead calculado = investimento total / leads (campanhas não otimizam para lead).",
+      "ads_with_delivery_nov": 44
+    }
+  },
+  "google_ads": {
+    "accounts": [
+      {
+        "id": 3830336,
+        "name": "Trait Odontologia"
+      }
+    ],
+    "nov": {
+      "spend": 382.12,
+      "clicks": 848,
+      "impressions": 17406,
+      "ctr": 4.87,
+      "cpc": 0.45,
+      "conversions": 0,
+      "cost_per_conversion": null,
+      "conversion_value": 0
+    },
+    "oct": {
+      "spend": 1598.53,
+      "clicks": 3184,
+      "impressions": 55219,
+      "ctr": 5.77,
+      "cpc": 0.5,
+      "conversions": 0,
+      "cost_per_conversion": null,
+      "conversion_value": 0
+    },
+    "campaigns_nov": [
+      {
+        "name": "Campaign #1",
+        "type": "Performance Max",
+        "spend": 382.12,
+        "clicks": 848,
+        "impressions": 17406,
+        "ctr": 4.87,
+        "cpc": 0.45,
+        "conversions": 0,
+        "cost_per_conversion": null
+      }
+    ],
+    "campaigns_oct": [
+      {
+        "name": "Campaign #1",
+        "type": "Performance Max",
+        "spend": 1598.53,
+        "clicks": 3184,
+        "impressions": 55219,
+        "ctr": 5.77,
+        "cpc": 0.5,
+        "conversions": 0,
+        "cost_per_conversion": null
+      }
+    ],
+    "keywords_nov": [],
+    "daily_nov": {
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07"
+      ],
+      "spend": [
+        37.11,
+        98.12,
+        67.23,
+        33.63,
+        86.7,
+        52.94,
+        6.39
+      ],
+      "clicks": [
+        165,
+        240,
+        125,
+        27,
+        170,
+        107,
+        14
+      ],
+      "ctr": [
+        5.07,
+        5.37,
+        4.59,
+        4.77,
+        4.42,
+        4.65,
+        5.74
+      ],
+      "cpc": [
+        0.22,
+        0.41,
+        0.54,
+        1.25,
+        0.51,
+        0.49,
+        0.46
+      ],
+      "note": "A API só retornou dias com veiculação: a campanha rodou de 01/11 a 07/11 e não teve custo de 08/11 a 30/11."
+    },
+    "extras": {
+      "all_conversions": {
+        "nov": 60,
+        "oct": 372,
+        "note": "'Todas as conversões' (inclui ações secundárias); a coluna 'Conversões' (primárias) ficou em 0 nos dois meses e o valor de conversão é 0."
+      },
+      "cost_per_all_conversions_calc": {
+        "nov": 6.37,
+        "oct": 4.3
+      },
+      "keywords_note": "Campanha única Performance Max: tabelas de palavras-chave e termos de pesquisa sem dados no período."
+    }
+  },
+  "instagram": {
+    "handle": "traitodontologia",
+    "nov": {
+      "followers_total": 3768,
+      "followers_gained": 46,
+      "reach": 157058,
+      "views": 291496,
+      "profile_visits": 633,
+      "website_clicks": null,
+      "interactions": 486,
+      "likes": 362,
+      "comments": 7,
+      "shares": 43,
+      "saves": 13,
+      "posts_count": 17,
+      "reels_count": 13,
+      "stories_count": 48,
+      "organic_reach": 1676,
+      "paid_reach": 83570
+    },
+    "oct": {
+      "followers_total": 3722,
+      "followers_gained": 54,
+      "reach": 94847,
+      "views": 162287,
+      "profile_visits": 698,
+      "website_clicks": null,
+      "interactions": 603,
+      "likes": 456,
+      "comments": 11,
+      "shares": 53,
+      "saves": 4,
+      "posts_count": 21,
+      "reels_count": 14,
+      "stories_count": 54,
+      "organic_reach": 2593,
+      "paid_reach": 40503
+    },
+    "daily_reach_nov": [
+      53111,
+      19704,
+      9697,
+      14515,
+      5842,
+      2497,
+      1890,
+      1567,
+      5796,
+      4374,
+      2121,
+      1852,
+      1454,
+      1305,
+      2055,
+      2796,
+      3867,
+      2219,
+      1560,
+      945,
+      1803,
+      1468,
+      3250,
+      3225,
+      1588,
+      1211,
+      1392,
+      756,
+      475,
+      2723
+    ],
+    "top_posts_nov": [
+      {
+        "date": "2026-11-11",
+        "type": "Carousel",
+        "caption": "Às vezes, uma transformação vai muito além da estética. É sobre voltar a sorrir com liberdade, recuperar a confiança e se sentir bem consigo mesma! 🤍 Neste cas…",
+        "views": 928,
+        "reach": 368,
+        "likes": 9,
+        "comments": 0,
+        "shares": 2,
+        "saves": 1,
+        "interactions": 13,
+        "engagement_rate": 3.53,
+        "permalink": "https://www.instagram.com/p/DfnQULdIKap/",
+        "follows": 0,
+        "profile_visits": 2
+      },
+      {
+        "date": "2026-11-24",
+        "type": "Reels",
+        "caption": "Você usa dentadura ou perdeu vários dentes e gostaria de ter uma prótese fixa? O protocolo pode ser uma alternativa! 🦷✨ Com o apoio de implantes, ele substitui…",
+        "views": 489,
+        "reach": 337,
+        "likes": 17,
+        "comments": 1,
+        "shares": 1,
+        "saves": 0,
+        "interactions": 21,
+        "engagement_rate": 6.23,
+        "permalink": "https://www.instagram.com/reel/DgIdMFkFL4u/",
+        "follows": null,
+        "profile_visits": null
+      },
+      {
+        "date": "2026-11-09",
+        "type": "Reels",
+        "caption": "O clima de Natal já tomou conta da Trait! 🎄🤍 Nossa reunião foi marcada por momentos especiais, trabalho em equipe, decoração da nossa árvore e uma confraterniz…",
+        "views": 573,
+        "reach": 308,
+        "likes": 13,
+        "comments": 0,
+        "shares": 2,
+        "saves": 0,
+        "interactions": 16,
+        "engagement_rate": 5.19,
+        "permalink": "https://www.instagram.com/reel/DfiDofxCSas/",
+        "follows": null,
+        "profile_visits": null
+      },
+      {
+        "date": "2026-11-06",
+        "type": "Reels",
+        "caption": "O sorriso também faz parte da forma como nos apresentamos ao mundo e da confiança que sentimos em diferentes momentos. 🤍 Se existe algo no seu sorriso que inco…",
+        "views": 393,
+        "reach": 267,
+        "likes": 9,
+        "comments": 0,
+        "shares": 0,
+        "saves": 1,
+        "interactions": 11,
+        "engagement_rate": 4.12,
+        "permalink": "https://www.instagram.com/reel/DfaM5gUmfzS/",
+        "follows": null,
+        "profile_visits": null
+      },
+      {
+        "date": "2026-11-26",
+        "type": "Image",
+        "caption": "Um novo sorriso pode transformar muito mais do que a aparência. Pode renovar a autoestima, trazer confiança e devolver a vontade de sorrir sem receio! 🤍 Cada t…",
+        "views": 430,
+        "reach": 233,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "interactions": 3,
+        "engagement_rate": 1.29,
+        "permalink": "https://www.instagram.com/p/DgNxpoOMFaR/",
+        "follows": 0,
+        "profile_visits": 0
+      },
+      {
+        "date": "2026-11-27",
+        "type": "Reels",
+        "caption": "Nem sempre o menor preço representa a melhor escolha, principalmente quando o assunto é a sua saúde! 🦷 Um tratamento odontológico de qualidade envolve bons mat…",
+        "views": 372,
+        "reach": 222,
+        "likes": 4,
+        "comments": 0,
+        "shares": 1,
+        "saves": 0,
+        "interactions": 7,
+        "engagement_rate": 3.15,
+        "permalink": "https://www.instagram.com/reel/DgQHMQvCojT/",
+        "follows": null,
+        "profile_visits": null
+      },
+      {
+        "date": "2026-11-03",
+        "type": "Reels",
+        "caption": "Sorrir deveria ser um gesto espontâneo, sem preocupações ou inseguranças. 🤍 Seu sorriso merece ser motivo de alegria, não de receio.",
+        "views": 266,
+        "reach": 186,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "interactions": 3,
+        "engagement_rate": 1.61,
+        "permalink": "https://www.instagram.com/reel/DfSdLJ2Db4V/",
+        "follows": null,
+        "profile_visits": null
+      },
+      {
+        "date": "2026-11-04",
+        "type": "Reels",
+        "caption": "Você sabe como funciona um implante dentário? 🦷 Ele é uma solução para substituir dentes perdidos, ajudando a recuperar a mastigação, a funcionalidade e a conf…",
+        "views": 269,
+        "reach": 184,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0,
+        "interactions": 2,
+        "engagement_rate": 1.09,
+        "permalink": "https://www.instagram.com/reel/DfVDTs5iakt/",
+        "follows": null,
+        "profile_visits": null
+      }
+    ],
+    "audience": {
+      "gender": {
+        "female_pct": 68.2,
+        "male_pct": 20.8,
+        "unknown_pct": 11.0,
+        "counts": {
+          "male": 765,
+          "female": 2510,
+          "unknown": 403
+        }
+      },
+      "age": {
+        "13-17": 0.3,
+        "18-24": 7.0,
+        "25-34": 32.0,
+        "35-44": 31.1,
+        "45-54": 19.2,
+        "55-64": 7.7,
+        "65+": 2.8
+      },
+      "age_counts": {
+        "13-17": 10,
+        "18-24": 256,
+        "25-34": 1176,
+        "35-44": 1144,
+        "45-54": 706,
+        "55-64": 283,
+        "65+": 103
+      },
+      "top_cities": [
+        {
+          "city": "Guarapuava, Paraná",
+          "followers": 2457
+        },
+        {
+          "city": "Ponta Grossa, Paraná",
+          "followers": 45
+        },
+        {
+          "city": "São Paulo, São Paulo (state)",
+          "followers": 29
+        },
+        {
+          "city": "Candói, Paraná",
+          "followers": 26
+        },
+        {
+          "city": "Prudentópolis, Paraná",
+          "followers": 23
+        },
+        {
+          "city": "Laranjeiras do Sul, Paraná",
+          "followers": 19
+        },
+        {
+          "city": "Reserva do Iguaçu, Paraná",
+          "followers": 17
+        },
+        {
+          "city": "Rio de Janeiro, Rio de Janeiro (state)",
+          "followers": 12
+        },
+        {
+          "city": "Pato Branco, Paraná",
+          "followers": 12
+        },
+        {
+          "city": "Chapecó, Santa Catarina",
+          "followers": 12
+        }
+      ],
+      "note": "Público de seguidores no momento da coleta (Instagram não é retroativo). Cidades: amostra de 20 cidades retornada pela API, ordenada aqui por seguidores."
+    },
+    "extras": {
+      "reach_note": "reach = ig:reach (soma do alcance diário, coerente com daily_reach_nov). Alcance único do período (contas alcançadas) em reach_unique; organic_reach + paid_reach = reach_unique.",
+      "reach_unique": {
+        "nov": 85246,
+        "oct": 43096
+      },
+      "viewers": {
+        "nov": 85246,
+        "oct": 43470
+      },
+      "follower_reach": {
+        "nov": 1837,
+        "oct": 1650
+      },
+      "non_follower_reach": {
+        "nov": 83058,
+        "oct": 41677
+      },
+      "stories_reach_sum": {
+        "nov": 5962,
+        "oct": 8684
+      },
+      "stories_reach_avg": {
+        "nov": 124.2,
+        "oct": 160.8
+      },
+      "profile_action_button_clicks": {
+        "nov": 2,
+        "oct": 0,
+        "note": "ig:total_clicks (telefone/email/rotas etc.). Cliques no site/link da bio não disponíveis como métrica separada."
+      },
+      "feed_posts_interaction_rate_nov_pct": 3.76,
+      "feed_posts_engagement_sum_nov": 125,
+      "posts_by_type_nov": {
+        "Image": 2,
+        "Carousel": 2,
+        "Reels": 13
+      },
+      "all_posts_nov": [
+        {
+          "date": "2026-11-03",
+          "type": "Reels",
+          "caption": "Sorrir deveria ser um gesto espontâneo, sem preocupações ou inseguranças. 🤍 Seu sorriso merece ser motivo de alegria, não de receio.",
+          "views": 266,
+          "reach": 186,
+          "likes": 3,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 3,
+          "engagement_rate": 1.61,
+          "permalink": "https://www.instagram.com/reel/DfSdLJ2Db4V/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-04",
+          "type": "Reels",
+          "caption": "Você sabe como funciona um implante dentário? 🦷 Ele é uma solução para substituir dentes perdidos, ajudando a recuperar a mastigação, a funcionalidade e a conf…",
+          "views": 269,
+          "reach": 184,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 2,
+          "engagement_rate": 1.09,
+          "permalink": "https://www.instagram.com/reel/DfVDTs5iakt/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-05",
+          "type": "Carousel",
+          "caption": "Um sorriso pode transformar a forma como você se sente e se expressa! 🤍 As facetas em resina são uma possibilidade para quem deseja melhorar a estética do sorr…",
+          "views": 360,
+          "reach": 163,
+          "likes": 8,
+          "comments": 2,
+          "shares": 0,
+          "saves": 1,
+          "interactions": 13,
+          "engagement_rate": 7.98,
+          "permalink": "https://www.instagram.com/p/DfXrhE-nFrP/",
+          "follows": 0,
+          "profile_visits": 0
+        },
+        {
+          "date": "2026-11-06",
+          "type": "Reels",
+          "caption": "O sorriso também faz parte da forma como nos apresentamos ao mundo e da confiança que sentimos em diferentes momentos. 🤍 Se existe algo no seu sorriso que inco…",
+          "views": 393,
+          "reach": 267,
+          "likes": 9,
+          "comments": 0,
+          "shares": 0,
+          "saves": 1,
+          "interactions": 11,
+          "engagement_rate": 4.12,
+          "permalink": "https://www.instagram.com/reel/DfaM5gUmfzS/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-09",
+          "type": "Reels",
+          "caption": "O clima de Natal já tomou conta da Trait! 🎄🤍 Nossa reunião foi marcada por momentos especiais, trabalho em equipe, decoração da nossa árvore e uma confraterniz…",
+          "views": 573,
+          "reach": 308,
+          "likes": 13,
+          "comments": 0,
+          "shares": 2,
+          "saves": 0,
+          "interactions": 16,
+          "engagement_rate": 5.19,
+          "permalink": "https://www.instagram.com/reel/DfiDofxCSas/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-10",
+          "type": "Reels",
+          "caption": "Perdeu um dente e não sabe como recuperar seu sorriso? 🦷 O implante dentário é uma alternativa para substituir o dente perdido sem precisar desgastar os dentes…",
+          "views": 287,
+          "reach": 169,
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 8,
+          "engagement_rate": 4.73,
+          "permalink": "https://www.instagram.com/reel/DfkrNxsibdI/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-11",
+          "type": "Carousel",
+          "caption": "Às vezes, uma transformação vai muito além da estética. É sobre voltar a sorrir com liberdade, recuperar a confiança e se sentir bem consigo mesma! 🤍 Neste cas…",
+          "views": 928,
+          "reach": 368,
+          "likes": 9,
+          "comments": 0,
+          "shares": 2,
+          "saves": 1,
+          "interactions": 13,
+          "engagement_rate": 3.53,
+          "permalink": "https://www.instagram.com/p/DfnQULdIKap/",
+          "follows": 0,
+          "profile_visits": 2
+        },
+        {
+          "date": "2026-11-13",
+          "type": "Reels",
+          "caption": "São 20 anos fazendo parte de Guarapuava, acompanhando gerações, construindo relações de confiança e cuidando de muitos sorrisos. 🤍 Mas uma história bonita tamb…",
+          "views": 256,
+          "reach": 162,
+          "likes": 3,
+          "comments": 1,
+          "shares": 1,
+          "saves": 0,
+          "interactions": 5,
+          "engagement_rate": 3.09,
+          "permalink": "https://www.instagram.com/reel/DfsObkVJd4K/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-16",
+          "type": "Reels",
+          "caption": "Novembro Vermelho é um convite para olhar com mais atenção para a saúde da nossa boca! ❤️ O câncer de boca pode apresentar sinais como feridas que não cicatriz…",
+          "views": 222,
+          "reach": 149,
+          "likes": 9,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 10,
+          "engagement_rate": 6.71,
+          "permalink": "https://www.instagram.com/reel/Df0Dh2Ujtla/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-17",
+          "type": "Reels",
+          "caption": "Guarapuava tem uma identidade única, feita de tradição, cultura, desenvolvimento e pessoas que ajudam a construir sua história todos os dias. 🤍 É nessa cidade…",
+          "views": 208,
+          "reach": 120,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 2,
+          "engagement_rate": 1.67,
+          "permalink": "https://www.instagram.com/reel/Df2qlgxmXNo/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-19",
+          "type": "Image",
+          "caption": "Muito mais do que um novo dente: é conforto, segurança ao mastigar, preservação do osso, estética e autoestima todos os dias. 🦷 Fale com a equipe da Trait Odon…",
+          "views": 213,
+          "reach": 113,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 1,
+          "engagement_rate": 0.88,
+          "permalink": "https://www.instagram.com/p/Df7rRQMsqha/",
+          "follows": 0,
+          "profile_visits": 0
+        },
+        {
+          "date": "2026-11-20",
+          "type": "Reels",
+          "caption": "Um sorriso alinhado com discrição e tecnologia! ✨ Os alinhadores transparentes movimentam os dentes gradualmente, com planejamento personalizado para cada sorr…",
+          "views": 226,
+          "reach": 136,
+          "likes": 4,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 5,
+          "engagement_rate": 3.68,
+          "permalink": "https://www.instagram.com/reel/Df-RtZzDKxj/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-23",
+          "type": "Reels",
+          "caption": "Nem todo problema bucal causa dor logo no início. Por isso, manter suas avaliações em dia é essencial para identificar alterações e cuidar da saúde do seu sorr…",
+          "views": 209,
+          "reach": 127,
+          "likes": 3,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 3,
+          "engagement_rate": 2.36,
+          "permalink": "https://www.instagram.com/reel/DgGLCGrCTyz/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-24",
+          "type": "Reels",
+          "caption": "Você usa dentadura ou perdeu vários dentes e gostaria de ter uma prótese fixa? O protocolo pode ser uma alternativa! 🦷✨ Com o apoio de implantes, ele substitui…",
+          "views": 489,
+          "reach": 337,
+          "likes": 17,
+          "comments": 1,
+          "shares": 1,
+          "saves": 0,
+          "interactions": 21,
+          "engagement_rate": 6.23,
+          "permalink": "https://www.instagram.com/reel/DgIdMFkFL4u/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-26",
+          "type": "Image",
+          "caption": "Um novo sorriso pode transformar muito mais do que a aparência. Pode renovar a autoestima, trazer confiança e devolver a vontade de sorrir sem receio! 🤍 Cada t…",
+          "views": 430,
+          "reach": 233,
+          "likes": 3,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 3,
+          "engagement_rate": 1.29,
+          "permalink": "https://www.instagram.com/p/DgNxpoOMFaR/",
+          "follows": 0,
+          "profile_visits": 0
+        },
+        {
+          "date": "2026-11-27",
+          "type": "Reels",
+          "caption": "Nem sempre o menor preço representa a melhor escolha, principalmente quando o assunto é a sua saúde! 🦷 Um tratamento odontológico de qualidade envolve bons mat…",
+          "views": 372,
+          "reach": 222,
+          "likes": 4,
+          "comments": 0,
+          "shares": 1,
+          "saves": 0,
+          "interactions": 7,
+          "engagement_rate": 3.15,
+          "permalink": "https://www.instagram.com/reel/DgQHMQvCojT/",
+          "follows": null,
+          "profile_visits": null
+        },
+        {
+          "date": "2026-11-30",
+          "type": "Reels",
+          "caption": "O Natal está chegando, e nada melhor do que aproveitar cada momento com um sorriso que faz você se sentir ainda mais confiante! ✨🎄 O clareamento dental pode se…",
+          "views": 140,
+          "reach": 81,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saves": 0,
+          "interactions": 2,
+          "engagement_rate": 2.47,
+          "permalink": "https://www.instagram.com/reel/DgX97fFDYEr/",
+          "follows": null,
+          "profile_visits": null
+        }
+      ],
+      "followers_gained_note": "followers_gained = variação líquida de seguidores (ig:new_followers_count)."
+    }
+  },
+  "google_my_business": {
+    "nov": {
+      "search_views": 149,
+      "maps_views": 166,
+      "total_views": 315,
+      "calls": 1,
+      "website_clicks": 2,
+      "directions": 68,
+      "conversations": null
+    },
+    "oct": {
+      "search_views": 133,
+      "maps_views": 373,
+      "total_views": 506,
+      "calls": 5,
+      "website_clicks": 7,
+      "directions": 104,
+      "conversations": null
+    },
+    "reviews": {
+      "nov": {
+        "count_in_period": 17,
+        "avg_rating_in_period": 4.88,
+        "reply_rate_pct": 0,
+        "awaiting_reply": 17
+      },
+      "oct": {
+        "count_in_period": 6,
+        "avg_rating_in_period": 5.0
+      }
+    },
+    "search_keywords_nov": [],
+    "notes": "total_views = busca + Maps (soma calculada; gmb:total_views deu timeout). Conversas/total de ações e série diária indisponíveis (timeout repetido). Termos de busca: tabela vazia para nov."
+  },
+  "black_friday": {
+    "did_black_friday": false,
+    "evidence": [],
+    "campaigns": [],
+    "posts": [],
+    "window": {
+      "bf_days": "20-30/11",
+      "rest_days": "01-19/11",
+      "meta_spend_per_day_bf": 108.36,
+      "meta_spend_per_day_rest": 118.74,
+      "meta_results_per_day_bf": 3.73,
+      "meta_results_per_day_rest": 4.37,
+      "ig_reach_per_day_bf": 1712.4,
+      "ig_reach_per_day_rest": 7274.8
+    },
+    "window_totals": {
+      "meta_spend_bf": 1191.93,
+      "meta_spend_rest": 2256.01,
+      "meta_conversations_bf": 41,
+      "meta_conversations_rest": 83,
+      "meta_cost_per_conversation_bf": 29.07,
+      "meta_cost_per_conversation_rest": 27.18,
+      "meta_reach_bf": 18768,
+      "meta_reach_rest": 35710,
+      "meta_impressions_bf": 54231,
+      "meta_impressions_rest": 123964,
+      "ig_reach_sum_bf": 18836,
+      "ig_reach_sum_rest": 138222,
+      "ig_reach_note": "Média 01-19/11 inflada pelos primeiros dias do mês (53.111 em 01/11; 19.704 em 02/11)."
+    },
+    "checked": [
+      "Meta Ads: 5 campanhas ativas em nov (todas evergreen, nomes *_MENSAGEM_WPP_AGOSTO_V3 / *_AGOSTO), as mesmas na janela 20-30/11; nenhuma com black/bf/blackfriday/black week/cyber/esquenta/promo/oferta/desconto.",
+      "Meta Ads: 44 anúncios com entrega em nov; criativos novos de nov (GO_Clareamento, GO_Dentadura-Copo, GO_Comer+Liberdade, GO_ComoEstá?, GO_ChegandoAoFim, GO_PeçasdeCarro, GO_FacetasemResina, GO_LeiteDerramado, GO_AnteseDepois3) sem termos de BF/promoção nos nomes.",
+      "Google Ads: única campanha (Performance Max 'Campaign #1') veiculou só de 01 a 07/11; sem investimento na janela BF.",
+      "Instagram: 17 posts/reels de nov lidos na íntegra; nenhuma legenda cita Black Friday, Black Week, promoção, desconto ou condição especial. Conteúdo do fim do mês: Natal/clareamento para as festas (30/11), 'menor preço não é a melhor escolha' (27/11), protocolo, alinhadores, avaliação.",
+      "Instagram stories: 15 stories na janela 20-30/11 (API não traz texto/legenda dos stories, só métricas) — não é possível checar conteúdo."
+    ],
+    "notes": "Sem evidência de ação de Black Friday. Na janela BF o investimento diário Meta caiu ~9% vs 01-19/11 e as conversas/dia caíram ~15%. Reel de 27/11 (dia da BF) fala que 'nem sempre o menor preço representa a melhor escolha' — posicionamento contra preço, não oferta. Reel de 30/11 aproveita o Natal para clareamento, sem promoção."
+  },
+  "warnings": [
+    "facebook (3672500, página 'Trait Odontologia'): integração inativa/expirada (integration_expired) — sem dados de página do Facebook.",
+    "google_my_business: timeouts recorrentes (cURL 28). Coletados: views busca/Maps, ligações, cliques no site, rotas, avaliações. Indisponíveis: conversas, total de ações, série diária, termos de busca (tabela vazia).",
+    "google_ads: campanha Performance Max sem custo após 07/11 (pausada/sem saldo?) — investimento caiu 76% vs out. Conversões primárias = 0 em nov e out (só 'todas as conversões': 60 nov / 372 out). Sem dados de palavras-chave/termos (PMax).",
+    "meta_ads: série diária de conversas indisponível; leads (15) vêm de fb_ads:actions_lead e o custo/lead é calculado.",
+    "instagram: cliques no site/link da bio não disponíveis (só cliques em botões de ação do perfil = 2). organic_reach muito baixo (1.676) vs paid_reach (83.570) conforme API pós-migração Meta."
+  ]
+}
