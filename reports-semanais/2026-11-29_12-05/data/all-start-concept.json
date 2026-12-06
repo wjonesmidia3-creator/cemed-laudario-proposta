@@ -1,0 +1,325 @@
+{
+  "client": "All Star Concept",
+  "slug": "all-start-concept",
+  "project_id": 1355919,
+  "period": {
+    "cur": [
+      "2026-11-29",
+      "2026-12-05"
+    ],
+    "prev": [
+      "2026-11-22",
+      "2026-11-28"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "CTA ALL STAR",
+      "integration_id": 3876438,
+      "cur": {
+        "spend": 41.45,
+        "reach": 804,
+        "impressions": 1126,
+        "link_clicks": 49,
+        "conversations": 0,
+        "leads": 0
+      },
+      "prev": {
+        "spend": 0,
+        "reach": 0,
+        "impressions": 0,
+        "link_clicks": 0,
+        "conversations": 0,
+        "leads": 0
+      },
+      "daily": [
+        [
+          "2026-11-22",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-11-23",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-11-24",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-11-25",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-11-26",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-11-27",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-11-28",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-11-29",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-11-30",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-12-01",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-12-02",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-12-03",
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "2026-12-04",
+          5.5,
+          0,
+          0,
+          6
+        ],
+        [
+          "2026-12-05",
+          35.95,
+          0,
+          0,
+          43
+        ]
+      ],
+      "campaigns": [
+        [
+          "GO_LP_BOOKING | IG-FB | 12-2026 | LEADS",
+          41.45,
+          0,
+          0,
+          49,
+          1126
+        ]
+      ]
+    }
+  ],
+  "google_ads": [
+    {
+      "account_name": "Google Ads Account - ID: 3912700158",
+      "integration_id": 3867731,
+      "cur": {
+        "cost": 0,
+        "clicks": 0,
+        "impressions": 0,
+        "conversions": 0
+      },
+      "prev": {
+        "cost": null,
+        "clicks": null,
+        "impressions": null,
+        "conversions": null
+      }
+    }
+  ],
+  "instagram": [
+    {
+      "account_name": "allstarconcept",
+      "integration_id": 3867761,
+      "cur": {
+        "reach": 7733,
+        "views": 31299
+      },
+      "prev": {
+        "reach": 4661,
+        "views": 10709
+      },
+      "followers_current": 985,
+      "followers_delta": 38,
+      "reels": [
+        {
+          "title": "Algumas pessoas escolhem a profissão; outras são escolhidas (Gustavo)",
+          "date": "2026-12-04",
+          "reach": 1610,
+          "views": 2751,
+          "interactions": 280,
+          "eng_rate": 0.1739,
+          "likes": 154,
+          "comments": 79,
+          "shares": 26,
+          "saved": 3,
+          "url": "https://www.instagram.com/reel/Dgh4DcvBZse/"
+        },
+        {
+          "title": "Sedoso da raiz às pontas, e ainda cheio de movimento",
+          "date": "2026-12-03",
+          "reach": 1531,
+          "views": 37693,
+          "interactions": 196,
+          "eng_rate": 0.128,
+          "likes": 87,
+          "comments": 61,
+          "shares": 45,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgfmT95Bz3Q/"
+        },
+        {
+          "title": "Antes da cor, a estratégia (correção de cor)",
+          "date": "2026-12-02",
+          "reach": 661,
+          "views": 1071,
+          "interactions": 54,
+          "eng_rate": 0.0817,
+          "likes": 46,
+          "comments": 5,
+          "shares": 2,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/Dgcn2FbB5ET/"
+        },
+        {
+          "title": "A confiança se constrói a cada resultado (alisamento Truss)",
+          "date": "2026-11-30",
+          "reach": 369,
+          "views": 672,
+          "interactions": 40,
+          "eng_rate": 0.1084,
+          "likes": 38,
+          "comments": 1,
+          "shares": 1,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgSNHLFhW3n/"
+        },
+        {
+          "title": "A cor é a paixão dela, e agora tem um novo lar (Mayra)",
+          "date": "2026-12-01",
+          "reach": 317,
+          "views": 476,
+          "interactions": 32,
+          "eng_rate": 0.1009,
+          "likes": 27,
+          "comments": 3,
+          "shares": 1,
+          "saved": 1,
+          "url": "https://www.instagram.com/reel/DgagjAYBsnH/"
+        },
+        {
+          "title": "Um liso que não perde o movimento (progressiva)",
+          "date": "2026-11-29",
+          "reach": 248,
+          "views": 354,
+          "interactions": 18,
+          "eng_rate": 0.0726,
+          "likes": 16,
+          "comments": 0,
+          "shares": 1,
+          "saved": 1,
+          "url": "https://www.instagram.com/reel/DgUx90xBIhF/"
+        },
+        {
+          "title": "Limpas, suaves e polidas até o último detalhe (manicure nude)",
+          "date": "2026-12-05",
+          "reach": 219,
+          "views": 288,
+          "interactions": 14,
+          "eng_rate": 0.0639,
+          "likes": 14,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgkOqPth7wl/"
+        }
+      ],
+      "posts": []
+    }
+  ],
+  "facebook_page": [],
+  "other": [
+    {
+      "platform": "google_my_business",
+      "account_name": "All Star Concept",
+      "metrics": [
+        {
+          "label_pt": "Visualizações do perfil",
+          "cur": 60,
+          "prev": 83
+        },
+        {
+          "label_pt": "Visualizações via pesquisa",
+          "cur": 20,
+          "prev": 37
+        },
+        {
+          "label_pt": "Rotas solicitadas",
+          "cur": 17,
+          "prev": 14
+        },
+        {
+          "label_pt": "Ligações",
+          "cur": 1,
+          "prev": 4
+        },
+        {
+          "label_pt": "Cliques no site",
+          "cur": 3,
+          "prev": 7
+        },
+        {
+          "label_pt": "Novas avaliações",
+          "cur": 4,
+          "prev": 2
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "notes": [
+    "Meta Ads (CTA ALL STAR) e Google Meu Negócio conectados ao Reportei em 01/12/2026; dados retroativos buscados para as duas semanas.",
+    "Meta Ads: sem veiculação na semana anterior (comparação retornou null; diário sem valores de 22/11 a 03/12 — registrados como 0). Primeira veiculação em 04/12 (R$ 5,50) e 05/12 (R$ 35,95), somando R$ 41,45 = total da conta.",
+    "Meta Ads: campanha GO_LP_BOOKING | IG-FB | 12-2026 | LEADS sem conversas nem leads registrados; coluna de resultados retornou 0 (tipo \"Mixed\"). Houve 49 cliques no link e 46 visualizações da página de destino.",
+    "Google Ads: semana atual zerada (sem custo, cliques, impressões ou conversões; 0 campanhas) e semana anterior sem valores retornados (null) — conta sem veiculação.",
+    "Google Meu Negócio: 4 avaliações novas com nota média 5,0 (semana anterior: 2, média 5,0); as 4 aguardando resposta (taxa de resposta 0%).",
+    "Instagram: 7 reels e nenhum post de feed na semana; followers_delta = novos seguidores no período (38).",
+    "Instagram: o reel de 03/12 aparece com 37.693 visualizações para 1.531 de alcance, acima do total de visualizações da conta na semana (31.299); valor conforme a API (provável contagem acumulada/replays).",
+    "Legendas dos posts em inglês/espanhol; títulos traduzidos para português. Projeto se chama \"All Start Concept\" no Reportei."
+  ]
+}

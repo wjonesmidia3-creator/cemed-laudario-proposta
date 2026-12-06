@@ -1,0 +1,34 @@
+{
+  "client_short": "D’Placido Odonto",
+  "headline_1": "*76 conversas*, custo menor.",
+  "headline_2": "Instagram com alcance 5 vezes maior.",
+  "intro": "Resumo da semana de **29/11 a 05/12** da D’Placido Odonto nos **anúncios Meta e Instagram**, comparando com a semana anterior (22 a 28/11).",
+  "highlight": {
+    "number": "35",
+    "label": "CONVERSAS",
+    "title": "*Protocolo* trouxe *35 das 76 conversas*, a R$ 3,99 cada.",
+    "text": "Com 19% do investimento (R$ 139,52), segue como a campanha mais eficiente da conta. Depoimentos teve a maior verba (R$ 244,94) e trouxe 10 conversas, a R$ 24,49 cada."
+  },
+  "strip": [
+    {"key": "meta.conversations", "desc": "conversas iniciadas pelos anúncios (semana anterior: 63)"},
+    {"key": "meta.cpconv", "desc": "custo médio por conversa, 17% menor"},
+    {"value": "8,7 mil", "desc": "contas alcançadas no Instagram (antes: 1,7 mil)"},
+    {"value": "6 posts", "desc": "2 Reels e 4 posts publicados no Instagram"}
+  ],
+  "s1_intro": "Com o **mesmo investimento** (R$ 733), as conversas subiram de 63 para **76** e o custo por conversa caiu para **R$ 9,64**. No orgânico, o Instagram teve alcance **5 vezes maior**, puxado pelos posts da Experiência do Lar.",
+  "kpis": [
+    {"key": "meta.conversations", "suffix": "/63", "label": "Conversas iniciadas: esta semana / anterior"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
+    {"key": "ig.reach", "label": "Alcance do Instagram na semana"},
+    {"key": "meta.link_clicks", "label": "Cliques no link dos anúncios"}
+  ],
+  "key_rows": ["meta.conversations", "meta.cpconv", "ig.reach", "ig.views"],
+  "footnote1": "Fonte: Reportei (Meta Ads e Instagram Business). Custos por conversa e por clique calculados como investimento ÷ resultado. O alcance do Instagram na semana foi todo orgânico.",
+  "s2_intro": "**Protocolo** voltou a concentrar quase metade das conversas. No Instagram, os posts sobre a **Imersão Experiência do Lar** foram os de maior alcance.",
+  "leitura": "Terça e quarta (01 e 02/12) somaram **35 conversas**, quase metade da semana. Nos anúncios, a diferença de eficiência continua: **Protocolo** a R$ 3,99 por conversa contra **Depoimentos** a R$ 24,49. No Instagram, o alcance veio dos posts da Experiência do Lar; vale intercalar conteúdo de odontologia para aproveitar o público novo.",
+  "proximos": [
+    {"title": "Mais verba para Protocolo", "text": "Seguir reforçando Protocolo, que mantém o menor custo por conversa da conta (R$ 3,99)."},
+    {"title": "Rever Depoimentos", "text": "A campanha de maior verba está em R$ 24,49 por conversa. Trocar criativos ou redistribuir parte do orçamento."},
+    {"title": "Odonto no Instagram", "text": "Aproveitar o alcance maior do perfil para intercalar posts de tratamentos e depoimentos de pacientes."}
+  ]
+}

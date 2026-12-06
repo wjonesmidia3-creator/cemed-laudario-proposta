@@ -298,6 +298,8 @@ def nice_step(x, integer=False):
 def build_chart(data, chart_spec):
     """Barras diárias (14 dias): semana anterior em azul, semana atual em laranja."""
     spec = chart_spec or {}
+    if spec.get("disabled"):
+        return None
     days = {}
     if spec.get("source") == "google":
         idx = {"clicks": 1, "conversions": 2}
@@ -426,8 +428,9 @@ def build_content(data, n=8):
         it["eng_s"] = fmt_pct(it.get("eng_rate")) if it.get("eng_rate") is not None else None
         it["reach_s"] = fmt_compact(it.get("reach") or 0)
         it["views_s"] = fmt_compact(it.get("views") or 0)
-    items.sort(key=lambda i: i["date"], reverse=True)
-    return {"cards": items[:n], "total": total, "hidden": max(0, len(items) - n)}
+    shown = sorted(items, key=lambda i: i.get("reach") or 0, reverse=True)[:n]  # os de maior alcance
+    shown.sort(key=lambda i: i["date"], reverse=True)
+    return {"cards": shown, "total": total, "hidden": max(0, len(items) - n)}
 
 
 def build_campaigns(data, n=8):
@@ -545,9 +548,11 @@ def comparison_height(groups):
 def build_client(week_dir: Path, slug: str, env):
     data = json.loads((week_dir / "data" / f"{slug}.json").read_text())
     nar = json.loads((week_dir / "narrativas" / f"{slug}.json").read_text())
+    if nar.get("hide_other"):  # plataformas com dados incompletos na semana
+        data["other"] = [o for o in data.get("other", []) if o.get("platform") not in nar["hide_other"]]
     M, groups = build_metrics(data)
     chart = build_chart(data, nar.get("chart"))
-    content = build_content(data)
+    content = build_content(data, nar.get("content_max", 8))
     campaigns = build_campaigns(data)
 
     pc, pp = data["period"]["cur"], data["period"]["prev"]

@@ -1,0 +1,34 @@
+{
+  "client_short": "Dreisson",
+  "headline_1": "Semana *estável* no WhatsApp.",
+  "headline_2": "16 conversas com a mesma verba.",
+  "intro": "Resumo da semana de **29/11 a 05/12** do Dreisson nos **anúncios Meta**, comparando com a semana anterior (22 a 28/11).",
+  "highlight": {
+    "number": "16",
+    "label": "CONVERSAS",
+    "title": "*Carrossel* e *Reels* dividiram as conversas: *8 e 7*.",
+    "text": "Com verbas iguais (cerca de R$ 210 cada), o Carrossel segue um pouco mais eficiente: R$ 26,23 por conversa, contra R$ 29,87 do Reels."
+  },
+  "strip": [
+    {"key": "meta.conversations", "desc": "conversas no WhatsApp (semana anterior: 17)"},
+    {"key": "meta.cpconv", "desc": "custo médio por conversa"},
+    {"value": "8,7 mil", "desc": "pessoas alcançadas, 5% a mais"},
+    {"value": "509", "desc": "cliques no link, 318 deles da campanha de seguidores"}
+  ],
+  "s1_intro": "Investimento igual ao da semana anterior (R$ 489) e resultado parecido: **16 conversas**, contra 17. Um padrão se repete nas duas semanas: o gasto diário cai de cerca de **R$ 90 no domingo para R$ 45 no sábado**.",
+  "kpis": [
+    {"key": "meta.conversations", "suffix": "/17", "label": "Conversas iniciadas: esta semana / anterior"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
+    {"key": "meta.reach", "label": "Pessoas alcançadas pelos anúncios"},
+    {"key": "meta.spend", "label": "Investimento em anúncios Meta"}
+  ],
+  "key_rows": ["meta.conversations", "meta.cpconv"],
+  "footnote1": "Fonte: Reportei (Meta Ads). Custos calculados como investimento ÷ resultado.",
+  "s2_intro": "Três campanhas: **Carrossel** e **Reels** para WhatsApp e uma de **seguidores**, que concentrou 318 dos 509 cliques e trouxe 1 conversa.",
+  "leitura": "As conversas vêm das duas campanhas de WhatsApp, com custo parecido. O gasto que cai ao longo da semana pode indicar que a configuração de orçamento está limitando a entrega nos últimos dias: vale revisar para manter o ritmo de domingo a sábado.",
+  "proximos": [
+    {"title": "Revisar o orçamento", "text": "Conferir a configuração de orçamento das campanhas para manter a entrega estável durante toda a semana."},
+    {"title": "Criativos novos", "text": "Testar novos imóveis e chamadas no Carrossel e no Reels para baixar o custo por conversa."},
+    {"title": "Medir visitas", "text": "Acompanhar quantas conversas viram visita agendada, para comparar as campanhas pelo resultado final."}
+  ]
+}

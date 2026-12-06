@@ -1,0 +1,34 @@
+{
+  "client_short": "Trait Odontologia",
+  "headline_1": "*Implantes* puxou as conversas.",
+  "headline_2": "E 7 novas avaliações no Google.",
+  "intro": "Resumo da semana de **29/11 a 05/12** da Trait Odontologia nos **anúncios Meta, Instagram e perfil da empresa no Google**, comparando com a semana anterior (22 a 28/11).",
+  "highlight": {
+    "number": "11",
+    "label": "CONVERSAS",
+    "title": "*Implantes* trouxe *11 das 26 conversas*, a R$ 15,89 cada.",
+    "text": "É menos da metade do custo das outras campanhas (cerca de R$ 35 por conversa). Alinhadores investiu R$ 104,92 e não gerou conversa na semana."
+  },
+  "strip": [
+    {"key": "meta.conversations", "desc": "conversas iniciadas pelos anúncios (semana anterior: 28)"},
+    {"value": "R$ 15,89", "desc": "custo por conversa em Implantes, a melhor campanha"},
+    {"value": "7 avaliações", "desc": "novas no Google, com média 5,0"},
+    {"value": "105", "desc": "cliques no link dos anúncios, 24% a mais"}
+  ],
+  "s1_intro": "Com o mesmo investimento (R$ 804), as conversas ficaram em **26** (28 na semana anterior) e o custo por conversa em **R$ 30,94**. Os cliques no link subiram 24%. No Google, o perfil teve **7 avaliações novas** e mais visualizações; as rotas solicitadas caíram de 20 para 13.",
+  "kpis": [
+    {"key": "meta.conversations", "suffix": "/28", "label": "Conversas iniciadas: esta semana / anterior"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
+    {"key": "meta.link_clicks", "label": "Cliques no link dos anúncios"},
+    {"value": "7", "label": "Novas avaliações no Google (média 5,0)", "delta": "▲ 40% vs. semana anterior", "tone": "good"}
+  ],
+  "key_rows": ["meta.conversations", "meta.cpconv", "other0.5"],
+  "footnote1": "Fonte: Reportei (Meta Ads, Instagram Business e Perfil da Empresa no Google). Custos calculados como investimento ÷ resultado. O Google Ads não teve veiculação e a página do Facebook segue desconectada do Reportei.",
+  "s2_intro": "Cinco campanhas de mensagem. **Implantes** foi a única abaixo de R$ 30 por conversa; **Alinhadores** não gerou conversa.",
+  "leitura": "A conta depende cada vez mais de **Implantes**: 11 conversas a R$ 15,89, enquanto **Protocolo**, **Lentes e Facetas** e **Institucional** ficaram perto de R$ 35. **Alinhadores** gastou R$ 104,92 sem nenhuma conversa. No Instagram, os conteúdos de fim de ano (clareamento para as festas) ainda tiveram pouco engajamento.",
+  "proximos": [
+    {"title": "Pausar Alinhadores", "text": "Pausar ou trocar o criativo de Alinhadores e levar a verba para Implantes."},
+    {"title": "Criativos de dezembro", "text": "As campanhas ainda usam a versão de agosto (V3). Trazer o tema de fim de ano (clareamento para as festas) para os anúncios."},
+    {"title": "Responder avaliações", "text": "Responder as 7 avaliações novas no Google, que ainda aguardam resposta."}
+  ]
+}

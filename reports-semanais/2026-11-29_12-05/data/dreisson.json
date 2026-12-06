@@ -1,0 +1,174 @@
+{
+  "client": "Dreisson",
+  "slug": "dreisson",
+  "project_id": 1340198,
+  "period": {
+    "cur": [
+      "2026-11-29",
+      "2026-12-05"
+    ],
+    "prev": [
+      "2026-11-22",
+      "2026-11-28"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "CA - DREISSON VIVO IMÓVEIS",
+      "integration_id": 3818000,
+      "cur": {
+        "spend": 488.82,
+        "reach": 8652,
+        "impressions": 18256,
+        "link_clicks": 509,
+        "conversations": 16,
+        "leads": 0
+      },
+      "prev": {
+        "spend": 489.2,
+        "reach": 8207,
+        "impressions": 17637,
+        "link_clicks": 500,
+        "conversations": 17,
+        "leads": 0
+      },
+      "daily": [
+        [
+          "2026-11-22",
+          92.14,
+          4,
+          0,
+          126
+        ],
+        [
+          "2026-11-23",
+          89.47,
+          4,
+          0,
+          85
+        ],
+        [
+          "2026-11-24",
+          86.47,
+          2,
+          0,
+          75
+        ],
+        [
+          "2026-11-25",
+          71.45,
+          4,
+          0,
+          66
+        ],
+        [
+          "2026-11-26",
+          59.36,
+          1,
+          0,
+          59
+        ],
+        [
+          "2026-11-27",
+          47.12,
+          1,
+          0,
+          45
+        ],
+        [
+          "2026-11-28",
+          43.19,
+          1,
+          0,
+          44
+        ],
+        [
+          "2026-11-29",
+          90.04,
+          3,
+          0,
+          98
+        ],
+        [
+          "2026-11-30",
+          79.06,
+          3,
+          0,
+          69
+        ],
+        [
+          "2026-12-01",
+          77.3,
+          1,
+          0,
+          76
+        ],
+        [
+          "2026-12-02",
+          77.36,
+          2,
+          0,
+          87
+        ],
+        [
+          "2026-12-03",
+          67.08,
+          1,
+          0,
+          48
+        ],
+        [
+          "2026-12-04",
+          53.17,
+          4,
+          0,
+          67
+        ],
+        [
+          "2026-12-05",
+          44.81,
+          2,
+          0,
+          64
+        ]
+      ],
+      "campaigns": [
+        [
+          "[OZ] [WHATS] CARROSSEL",
+          209.82,
+          8,
+          0,
+          149,
+          7454
+        ],
+        [
+          "[OZ] [WHATS] | REELS",
+          209.1,
+          7,
+          0,
+          42,
+          4865
+        ],
+        [
+          "[OZ] [SEGUIDORES]",
+          69.9,
+          1,
+          0,
+          318,
+          5937
+        ]
+      ]
+    }
+  ],
+  "google_ads": [],
+  "instagram": [],
+  "facebook_page": [],
+  "other": [],
+  "errors": [],
+  "notes": [
+    "Nenhum lead de formulário (actions:lead = 0) nas duas semanas; os resultados vêm de conversas iniciadas no WhatsApp (16 vs 17).",
+    "Investimento praticamente igual (R$ 488,82 vs R$ 489,20); nas duas semanas o gasto diário cai ao longo da semana (de ~R$ 90 no domingo para ~R$ 44 no sábado).",
+    "Campanha [OZ] [SEGUIDORES] (R$ 69,90) é de seguidores: 1 conversa, mas 318 dos 509 cliques no link.",
+    "Soma do gasto diário 29/11–05/12 e das campanhas confere com o total da semana (R$ 488,82)."
+  ]
+}

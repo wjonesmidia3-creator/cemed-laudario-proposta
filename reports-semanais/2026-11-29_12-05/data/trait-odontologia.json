@@ -1,0 +1,317 @@
+{
+  "client": "Trait Odontologia",
+  "slug": "trait-odontologia",
+  "project_id": 1292584,
+  "period": {
+    "cur": [
+      "2026-11-29",
+      "2026-12-05"
+    ],
+    "prev": [
+      "2026-11-22",
+      "2026-11-28"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "Traito Odontologia (ID3279)",
+      "integration_id": 3672501,
+      "cur": {
+        "spend": 804.43,
+        "reach": 14277,
+        "impressions": 39672,
+        "link_clicks": 105,
+        "conversations": 26,
+        "leads": 3
+      },
+      "prev": {
+        "spend": 803.68,
+        "reach": 14164,
+        "impressions": 35522,
+        "link_clicks": 85,
+        "conversations": 28,
+        "leads": 4
+      },
+      "daily": [
+        [
+          "2026-11-22",
+          118.76,
+          7,
+          0,
+          24
+        ],
+        [
+          "2026-11-23",
+          190.42,
+          9,
+          3,
+          16
+        ],
+        [
+          "2026-11-24",
+          175.93,
+          5,
+          1,
+          15
+        ],
+        [
+          "2026-11-25",
+          108.24,
+          0,
+          0,
+          5
+        ],
+        [
+          "2026-11-26",
+          83.02,
+          4,
+          0,
+          6
+        ],
+        [
+          "2026-11-27",
+          76.31,
+          1,
+          0,
+          12
+        ],
+        [
+          "2026-11-28",
+          51,
+          2,
+          0,
+          7
+        ],
+        [
+          "2026-11-29",
+          42.28,
+          1,
+          0,
+          10
+        ],
+        [
+          "2026-11-30",
+          195.13,
+          6,
+          2,
+          23
+        ],
+        [
+          "2026-12-01",
+          192.36,
+          9,
+          0,
+          25
+        ],
+        [
+          "2026-12-02",
+          118.86,
+          2,
+          0,
+          16
+        ],
+        [
+          "2026-12-03",
+          94.11,
+          1,
+          0,
+          10
+        ],
+        [
+          "2026-12-04",
+          81.47,
+          4,
+          1,
+          10
+        ],
+        [
+          "2026-12-05",
+          80.22,
+          3,
+          0,
+          11
+        ]
+      ],
+      "campaigns": [
+        [
+          "GO_PROTOCOLO_MENSAGEM_WPP_AGOSTO_V3",
+          279.94,
+          8,
+          3,
+          31,
+          14555
+        ],
+        [
+          "GO_IMPLANTES_MENSAGEM_WPP_AGOSTO_V3",
+          174.83,
+          11,
+          0,
+          29,
+          9426
+        ],
+        [
+          "GO_LENTESEFACETAS_MENSAGEM_AGOSTO",
+          139.89,
+          4,
+          0,
+          14,
+          6007
+        ],
+        [
+          "GO_ALINHADORES_MENSAGEM_WPP_AGOSTO_V3",
+          104.92,
+          0,
+          0,
+          11,
+          5044
+        ],
+        [
+          "GO_INSTITUCIONAL_MENSAGEM_WPP_AGOSTO_V3",
+          104.85,
+          3,
+          0,
+          20,
+          4640
+        ]
+      ]
+    }
+  ],
+  "google_ads": [
+    {
+      "account_name": "Trait Odontologia",
+      "integration_id": 3830336,
+      "cur": {
+        "cost": 0,
+        "clicks": 0,
+        "impressions": 0,
+        "conversions": 0
+      },
+      "prev": {
+        "cost": null,
+        "clicks": null,
+        "impressions": null,
+        "conversions": null
+      }
+    }
+  ],
+  "instagram": [
+    {
+      "account_name": "traitodontologia",
+      "integration_id": 3697302,
+      "cur": {
+        "reach": 11662,
+        "views": 21043
+      },
+      "prev": {
+        "reach": 12890,
+        "views": 22337
+      },
+      "followers_current": 3767,
+      "followers_delta": 2,
+      "reels": [
+        {
+          "title": "O Natal está chegando: sorriso iluminado para as festas (clareamento)",
+          "date": "2026-11-30",
+          "reach": 103,
+          "views": 167,
+          "interactions": 2,
+          "eng_rate": 0.0194,
+          "likes": 2,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgX97fFDYEr/"
+        },
+        {
+          "title": "Um sorriso que combina com a sua autoestima (facetas em resina)",
+          "date": "2026-12-01",
+          "reach": 102,
+          "views": 181,
+          "interactions": 0,
+          "eng_rate": 0,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgafDjhE3X-/"
+        },
+        {
+          "title": "Tem um dente incomodando e você continua deixando para depois?",
+          "date": "2026-12-04",
+          "reach": 57,
+          "views": 95,
+          "interactions": 1,
+          "eng_rate": 0.0175,
+          "likes": 1,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/Dgh3-ktCJJr/"
+        }
+      ],
+      "posts": [
+        {
+          "title": "Um sorriso mais branco traz mais confiança (clareamento dental)",
+          "date": "2026-12-03",
+          "reach": 74,
+          "views": 212,
+          "interactions": 5,
+          "eng_rate": 0.0676,
+          "likes": 5,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/DgfwBnoheLl/"
+        }
+      ]
+    }
+  ],
+  "facebook_page": [],
+  "other": [
+    {
+      "platform": "google_my_business",
+      "account_name": "Clínica Odontológica Trait em Guarapuava",
+      "metrics": [
+        {
+          "label_pt": "Visualizações do perfil",
+          "cur": 80,
+          "prev": 74
+        },
+        {
+          "label_pt": "Visualizações via pesquisa",
+          "cur": 47,
+          "prev": 50
+        },
+        {
+          "label_pt": "Rotas solicitadas",
+          "cur": 13,
+          "prev": 20
+        },
+        {
+          "label_pt": "Ligações",
+          "cur": 1,
+          "prev": 0
+        },
+        {
+          "label_pt": "Cliques no site",
+          "cur": 0,
+          "prev": 0
+        },
+        {
+          "label_pt": "Novas avaliações",
+          "cur": 7,
+          "prev": 5
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "Página do Facebook Trait Odontologia desconectada no Reportei (integração inativa; API retornou integration_expired)"
+  ],
+  "notes": [
+    "Google Ads Trait Odontologia: conta sem veiculação na semana atual (custo, cliques e impressões zerados; 0 campanhas ativas) e semana anterior sem valores retornados (null).",
+    "Google Meu Negócio: 7 avaliações novas na semana com nota média 5,0 (semana anterior: 5 avaliações, média 4,8); as 7 estão aguardando resposta (taxa de resposta 0%).",
+    "Meta Ads: soma do investimento diário de CUR (R$ 804,43) confere com o total da conta. Investimento estável (R$ 804,43 × R$ 803,68); GO_ALINHADORES investiu R$ 104,92 sem conversas nem leads na semana.",
+    "Instagram: 3 reels e 1 post de feed na semana; followers_delta = novos seguidores no período (2)."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "client_short": "Instituto Sanrire",
+  "headline_1": "Google Ads segue *em alta*.",
+  "headline_2": "37 conversões, custo 23% menor.",
+  "intro": "Resumo da semana de **29/11 a 05/12** do Instituto Sanrire em **Meta Ads, Google Ads e Facebook**, comparando com a semana anterior (22 a 28/11).",
+  "highlight": {
+    "number": "37",
+    "label": "CONVERSÕES",
+    "title": "O *Google Ads* trouxe *37 conversões*, 9 a mais que na semana anterior.",
+    "text": "Com investimento quase igual (R$ 1.599), o custo por conversão caiu de R$ 55,84 para R$ 43,22. A sexta-feira (04/12) foi o melhor dia, com 11 conversões."
+  },
+  "strip": [
+    {"value": "55", "desc": "resultados pagos: 18 na Meta e 37 no Google (antes: 48)"},
+    {"key": "google.cpa", "desc": "custo por conversão no Google, 23% menor"},
+    {"value": "4.854", "desc": "cliques no Google Ads, 33% a mais"},
+    {"key": "meta.cpconv", "desc": "custo por conversa na Meta, o ponto de atenção"}
+  ],
+  "s1_intro": "Com investimento estável (R$ 3,7 mil em Meta e Google), os resultados pagos subiram de 48 para **55**, puxados pelo **Google Ads** (37 conversões). Na Meta, alcance e cliques cresceram, mas as conversas ficaram em **17**, com custo alto: **R$ 122,02** por conversa.",
+  "kpis": [
+    {"value": "55", "suffix": "/48", "label": "Resultados pagos (Meta + Google): esta semana / anterior", "delta": "▲ 15% vs. semana anterior", "tone": "good"},
+    {"key": "google.conversions", "suffix": "/28", "label": "Conversões no Google Ads"},
+    {"key": "google.cpa", "label": "Custo por conversão no Google"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na Meta"}
+  ],
+  "key_rows": ["google.conversions", "google.cpa", "meta.conversations", "meta.cpconv"],
+  "chart": {"source": "google", "metric": "conversions", "subtitle": "Conversões registradas pelo Google Ads de 22/11 a 05/12"},
+  "hide_other": ["youtube"],
+  "footnote1": "Fonte: Reportei (Meta Ads, Google Ads e Página do Facebook). Custos calculados como investimento ÷ resultado. O YouTube ficou fora desta semana porque os dados de 04 e 05/12 ainda não chegaram. O Instagram está desconectado do Reportei (7.367 seguidores, +32 na semana); ChatGPT Ads e a segunda conta Meta seguem sem dados.",
+  "s2_intro": "Duas campanhas na Meta. **Estética Oro-facial** levou 67% da verba e trouxe 9 conversas; **Facetas**, com metade do investimento, trouxe 8.",
+  "leitura": "Na Meta, **Facetas** converte por pouco mais da metade do custo de **Estética Oro-facial** (R$ 84,34 contra R$ 155,51 por conversa). Mesmo assim, as duas estão bem acima do custo por conversão do **Google Ads** (R$ 43,22), que hoje é o canal mais eficiente da conta.",
+  "proximos": [
+    {"title": "Rebalancear a Meta", "text": "Levar parte da verba de Estética Oro-facial para Facetas, que converte a R$ 84,34 por conversa."},
+    {"title": "Mais verba no Google", "text": "Avaliar aumentar o orçamento do Google Ads, que hoje traz conversão pelo menor custo."},
+    {"title": "Reconectar o Instagram", "text": "O Instagram segue desconectado no Reportei. Reconectar para voltar a medir alcance e conteúdo."}
+  ]
+}

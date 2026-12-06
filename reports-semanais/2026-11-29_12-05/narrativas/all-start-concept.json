@@ -1,0 +1,75 @@
+{
+  "client_short": "All Star Concept",
+  "headline_1": "*Reels* com alcance 66% maior.",
+  "headline_2": "E a estreia dos anúncios na Meta.",
+  "intro": "Resumo da semana de **29/11 a 05/12** da All Star Concept no **Instagram, anúncios Meta e perfil da empresa no Google**, comparando com a semana anterior (22 a 28/11).",
+  "highlight": {
+    "number": "280",
+    "label": "INTERAÇÕES",
+    "title": "O Reels de apresentação do *Gustavo* gerou *280 interações*.",
+    "text": "Publicado na sexta (04/12), alcançou 1.610 contas, o maior alcance da semana, com 17% de engajamento. Apresentar a equipe segue sendo o formato que mais engaja."
+  },
+  "strip": [
+    {
+      "value": "7,7 mil",
+      "desc": "contas alcançadas no Instagram (antes: 4,7 mil)"
+    },
+    {
+      "value": "7 Reels",
+      "desc": "publicados na semana, um por dia"
+    },
+    {
+      "value": "+38",
+      "desc": "novos seguidores no Instagram"
+    },
+    {
+      "value": "4 avaliações",
+      "desc": "novas no Google, todas com nota 5"
+    }
+  ],
+  "s1_intro": "O Instagram teve uma semana forte: **7 Reels**, um por dia, alcance **66% maior** e 38 novos seguidores. Os anúncios da Meta começaram na sexta (04/12), com R$ 41,45 e 49 cliques para a página de agendamento. No Google, o perfil teve menos visualizações, mas mais pedidos de rota (17).",
+  "kpis": [
+    {
+      "key": "ig.reach",
+      "label": "Contas alcançadas no Instagram"
+    },
+    {
+      "key": "ig.views",
+      "label": "Visualizações no Instagram"
+    },
+    {
+      "value": "+38",
+      "label": "Novos seguidores (total: 985)"
+    },
+    {
+      "value": "634",
+      "label": "Interações nos 7 Reels da semana"
+    }
+  ],
+  "key_rows": [
+    "ig.reach",
+    "ig.views"
+  ],
+  "chart": {
+    "disabled": true
+  },
+  "footnote1": "Fonte: Reportei (Instagram Business, Meta Ads e Perfil da Empresa no Google). Meta Ads e Perfil da Empresa conectados ao Reportei em 01/12. O Google Ads não teve veiculação e ficou fora da tabela.",
+  "s2_intro": "A primeira campanha da Meta (**agendamento pela página**) rodou só 2 dias e ainda não registrou agendamentos. No Instagram, o Reels de **apresentação do Gustavo** e o de **resultado** (cabelo sedoso) lideraram o engajamento.",
+  "leitura": "A campanha de agendamento levou **46 pessoas à página** e não registrou agendamentos em 2 dias: ainda é cedo, mas vale conferir se o evento de agendamento da página está configurado na Meta. No Instagram, a frequência diária de Reels funcionou: alcance e seguidores subiram.",
+  "proximos": [
+    {
+      "title": "Medir agendamentos",
+      "text": "Conferir o pixel e o evento de agendamento da página para a Meta otimizar a campanha por agendamento."
+    },
+    {
+      "title": "Manter Reels diários",
+      "text": "Seguir com 1 Reels por dia, alternando apresentação da equipe e resultados de atendimento."
+    },
+    {
+      "title": "Responder avaliações",
+      "text": "Responder as 4 avaliações novas no Google, que ainda aguardam resposta."
+    }
+  ],
+  "footnote2": "Números dos Reels acumulados desde a publicação até 06/12. O Instagram registra 37.693 visualizações para o Reels de 03/12 com 1.531 contas alcançadas (a métrica de visualizações conta repetições).",
+  "content_max": 5
+}

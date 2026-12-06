@@ -1,0 +1,30 @@
+{
+  "client": "Luisa Alves Tattoo",
+  "slug": "luisa-alves-tattoo",
+  "project_id": 1350513,
+  "period": {
+    "cur": [
+      "2026-11-29",
+      "2026-12-05"
+    ],
+    "prev": [
+      "2026-11-22",
+      "2026-11-28"
+    ]
+  },
+  "meta_ads": [],
+  "google_ads": [],
+  "instagram": [],
+  "facebook_page": [],
+  "other": [],
+  "errors": [
+    "Projeto sem integrações ativas no Reportei: compare_periods retornou \"No active integrations found for this project.\" (todas as integrações inativadas em 05/12/2026)",
+    "Meta Ads LA Tattoo desconectada no Reportei (integração inativa): métricas das duas semanas retornaram \"Some error occurred while getting your data. Please contact support or try again.\" (2 tentativas, inclusive só a semana anterior); tabelas diária e de campanhas vieram vazias (0 linhas)",
+    "Meta Ads 487998908345819 desconectada no Reportei (integração inativa): \"Some error occurred while getting your data. Please contact support or try again.\"",
+    "Página do Facebook _luisaaalves desconectada no Reportei (integração inativa): \"This integration has expired. Please reintegrate this network and then click in 'Try again'\" (integration_expired, 2 tentativas)",
+    "Instagram luisaalvestattoo desconectado no Reportei (integração inativa): \"This integration has expired. Please reintegrate this network and then click in 'Try again'\" em alcance, visualizações e seguidores; tabelas de reels e posts vieram vazias"
+  ],
+  "notes": [
+    "Nenhum número da semana 29/11–05/12 nem da semana anterior (22–28/11) pôde ser obtido no Reportei; o projeto também não tem relatórios salvos (list_reports vazio). É preciso reconectar as integrações para recuperar os dados."
+  ]
+}

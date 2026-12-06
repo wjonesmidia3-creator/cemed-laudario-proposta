@@ -1,0 +1,286 @@
+{
+  "client": "D`placido",
+  "slug": "dplacido",
+  "project_id": 1302453,
+  "period": {
+    "cur": [
+      "2026-11-29",
+      "2026-12-05"
+    ],
+    "prev": [
+      "2026-11-22",
+      "2026-11-28"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "D`Placido Odonto - Principal",
+      "integration_id": 3698205,
+      "cur": {
+        "spend": 732.98,
+        "reach": 13901,
+        "impressions": 22184,
+        "link_clicks": 354,
+        "conversations": 76,
+        "leads": 6
+      },
+      "prev": {
+        "spend": 733.77,
+        "reach": 12279,
+        "impressions": 20134,
+        "link_clicks": 272,
+        "conversations": 63,
+        "leads": 8
+      },
+      "daily": [
+        [
+          "2026-11-22",
+          140.91,
+          10,
+          0,
+          48
+        ],
+        [
+          "2026-11-23",
+          133.21,
+          12,
+          3,
+          56
+        ],
+        [
+          "2026-11-24",
+          153.25,
+          15,
+          3,
+          73
+        ],
+        [
+          "2026-11-25",
+          94.99,
+          9,
+          0,
+          30
+        ],
+        [
+          "2026-11-26",
+          78.08,
+          9,
+          1,
+          23
+        ],
+        [
+          "2026-11-27",
+          87.11,
+          6,
+          0,
+          26
+        ],
+        [
+          "2026-11-28",
+          46.22,
+          2,
+          1,
+          16
+        ],
+        [
+          "2026-11-29",
+          100.78,
+          7,
+          0,
+          39
+        ],
+        [
+          "2026-11-30",
+          142.54,
+          6,
+          0,
+          56
+        ],
+        [
+          "2026-12-01",
+          167.36,
+          18,
+          2,
+          72
+        ],
+        [
+          "2026-12-02",
+          107.51,
+          17,
+          2,
+          62
+        ],
+        [
+          "2026-12-03",
+          88.29,
+          7,
+          1,
+          32
+        ],
+        [
+          "2026-12-04",
+          65.4,
+          13,
+          0,
+          51
+        ],
+        [
+          "2026-12-05",
+          61.1,
+          8,
+          1,
+          42
+        ]
+      ],
+      "campaigns": [
+        [
+          "[OZ] [DEPOIMENTOS] [NOVA]",
+          244.94,
+          10,
+          1,
+          108,
+          6399
+        ],
+        [
+          "[OZ] [PROTOCOLO]",
+          139.52,
+          35,
+          3,
+          186,
+          5120
+        ],
+        [
+          "[OZ] [INVISALIGN]",
+          139.17,
+          10,
+          0,
+          16,
+          2033
+        ],
+        [
+          "[OZ] [SEDAÇÃO]",
+          104.75,
+          10,
+          1,
+          23,
+          4233
+        ],
+        [
+          "[OZ] Base Antiga – Top Leads",
+          104.6,
+          11,
+          1,
+          21,
+          4399
+        ]
+      ]
+    }
+  ],
+  "google_ads": [],
+  "instagram": [
+    {
+      "account_name": "dralucianadeplacido",
+      "integration_id": 3698229,
+      "cur": {
+        "reach": 8728,
+        "views": 24001
+      },
+      "prev": {
+        "reach": 1678,
+        "views": 6155
+      },
+      "followers_current": 2284,
+      "followers_delta": 16,
+      "reels": [
+        {
+          "title": "Hoje, nos ajoelhamos para servir",
+          "date": "2026-11-29",
+          "reach": 658,
+          "views": 965,
+          "interactions": 35,
+          "eng_rate": 0.0532,
+          "likes": 28,
+          "comments": 2,
+          "shares": 3,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgViAVxBDj5/"
+        },
+        {
+          "title": "Alcançada pela graça, a Experiência do Lar começou a fazer sentido",
+          "date": "2026-12-05",
+          "reach": 543,
+          "views": 988,
+          "interactions": 77,
+          "eng_rate": 0.1418,
+          "likes": 61,
+          "comments": 12,
+          "shares": 2,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DglJ_wxTwCj/"
+        }
+      ],
+      "posts": [
+        {
+          "title": "A Imersão Experiência do Lar é muito mais do que um curso de mesa posta",
+          "date": "2026-11-29",
+          "reach": 783,
+          "views": 2008,
+          "interactions": 74,
+          "eng_rate": 0.0945,
+          "likes": 67,
+          "comments": 4,
+          "shares": 1,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/DgWWMcSpV7B/"
+        },
+        {
+          "title": "10ª turma da Experiência do Lar",
+          "date": "2026-11-29",
+          "reach": 616,
+          "views": 1240,
+          "interactions": 57,
+          "eng_rate": 0.0925,
+          "likes": 46,
+          "comments": 7,
+          "shares": 1,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/DgUb4nVB5Sa/"
+        },
+        {
+          "title": "Intencionalidade e constância nas redes para crescer nos negócios",
+          "date": "2026-12-02",
+          "reach": 486,
+          "views": 1101,
+          "interactions": 59,
+          "eng_rate": 0.1214,
+          "likes": 57,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/Dgd8qqoJYw_/"
+        },
+        {
+          "title": "Dentista, esposa, mãe e empresária que deseja viver os propósitos de Deus",
+          "date": "2026-12-03",
+          "reach": 316,
+          "views": 645,
+          "interactions": 41,
+          "eng_rate": 0.1297,
+          "likes": 35,
+          "comments": 2,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/DgfHDvhBavJ/"
+        }
+      ]
+    }
+  ],
+  "facebook_page": [],
+  "other": [],
+  "errors": [],
+  "notes": [
+    "Instagram: 6 publicações na semana (2 reels e 4 posts de feed/carrossel), a maioria sobre a Imersão Experiência do Lar; alcance subiu de 1.678 para 8.728 e views de 6.155 para 24.001, todo orgânico (alcance pago = 0).",
+    "Meta Ads: investimento estável (R$ 732,98 vs R$ 733,77) com mais conversas (76 vs 63) e menos leads de formulário (6 vs 8); [OZ] [PROTOCOLO] concentrou 35 das 76 conversas.",
+    "Soma do gasto diário 29/11–05/12 e das campanhas confere com o total da semana (R$ 732,98)."
+  ]
+}
