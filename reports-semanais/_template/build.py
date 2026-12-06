@@ -642,7 +642,9 @@ def main():
         import unicodedata
         base = unicodedata.normalize("NFKD", nar.get("client_short", data["client"])).encode("ascii", "ignore").decode()
         name = re.sub(r"[^A-Za-z0-9]+", "_", base).strip("_")
-        pdf = week_dir / "pdf" / f"Report_Semanal_{name}_{a.day:02d}-{b.day:02d}{MESES[b.month - 1]}{b.year}.pdf"
+        span = (f"{a.day:02d}-{b.day:02d}{MESES[b.month - 1]}" if a.month == b.month
+                else f"{a.day:02d}{MESES[a.month - 1]}-{b.day:02d}{MESES[b.month - 1]}")
+        pdf = week_dir / "pdf" / f"Report_Semanal_{name}_{span}{b.year}.pdf"
         pdf.parent.mkdir(parents=True, exist_ok=True)
         jobs.append({"html": str(html), "pdf": str(pdf)})
         print("html:", html)

@@ -24,20 +24,25 @@ reports-semanais/
 
 ## Gerar uma semana nova
 
-1. Criar `reports-semanais/AAAA-MM-DD_DD/data/` com um JSON por cliente, no formato de
+A semana do report é sempre a semana oficial do calendário: **domingo a sábado**, comparada
+com o domingo a sábado anterior. A pasta leva o primeiro e o último dia (ex.: `2026-11-29_12-05`).
+O passo a passo da coleta no Reportei está em `_template/COLETA.md`. A pasta `2026-11-16_22`
+(segunda a domingo) foi gerada antes dessa regra.
+
+1. Criar `reports-semanais/AAAA-MM-DD_MM-DD/data/` com um JSON por cliente, no formato de
    `2026-11-16_22/data/ego-odontologia.json` (coleta pelo conector do Reportei:
    Meta Ads, Google Ads, Instagram, Facebook e outras plataformas).
 2. Ver o resumo dos números para escrever os textos:
 
    ```bash
-   cd reports-semanais/_template && python3 summarize.py ../AAAA-MM-DD_DD <slug>
+   cd reports-semanais/_template && python3 summarize.py ../AAAA-MM-DD_MM-DD <slug>
    ```
 3. Escrever `narrativas/<slug>.json` (copiar o de uma semana anterior e ajustar).
    Em textos, `**negrito**` e `*destaque em laranja*`.
 4. Gerar os PDFs (todos ou só alguns slugs):
 
    ```bash
-   cd reports-semanais/_template && python3 build.py ../AAAA-MM-DD_DD
+   cd reports-semanais/_template && python3 build.py ../AAAA-MM-DD_MM-DD
    ```
 
 Regras automáticas: contas de Meta Ads com menos de R$ 20 nas duas semanas ficam fora
