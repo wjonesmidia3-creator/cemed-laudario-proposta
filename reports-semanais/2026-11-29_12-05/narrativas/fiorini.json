@@ -1,34 +1,75 @@
 {
   "client_short": "Fiorini Odontologia",
   "headline_1": "Mesmo volume, *custo menor*.",
-  "headline_2": "Black Friday segue à frente de Protocolo.",
+  "headline_2": "Clique 19% mais barato.",
   "intro": "Resumo da semana de **29/11 a 05/12** da Fiorini Odontologia nos **anúncios Meta**, comparando com a semana anterior (22 a 28/11).",
   "highlight": {
-    "number": "15",
+    "number": "46",
     "label": "CONVERSAS",
-    "title": "*Black Friday* trouxe 15 conversas a *R$ 23,28*, contra R$ 39,35 de Protocolo.",
-    "text": "Protocolo segue com a maior verba (R$ 629,53, 42% do total) e 16 conversas. Implantes também converteu bem: 6 conversas a R$ 23,29."
+    "title": "*46 conversas* com *R$ 62 a menos* de investimento.",
+    "text": "O custo por conversa caiu de R$ 34,78 para R$ 32,67, e o custo por clique no link ficou 19% menor (R$ 4,09). Segunda e terça (30/11 e 01/12) foram os dias mais fortes, com 21 conversas."
   },
   "strip": [
-    {"key": "meta.conversations", "desc": "conversas iniciadas pelos anúncios (semana anterior: 45)"},
-    {"key": "meta.cpconv", "desc": "custo médio por conversa, 6% menor"},
-    {"key": "meta.cpc", "desc": "custo por clique no link, 19% menor"},
-    {"value": "26,7 mil", "desc": "pessoas alcançadas pelos anúncios"}
+    {
+      "key": "meta.conversations",
+      "desc": "conversas iniciadas pelos anúncios (semana anterior: 45)"
+    },
+    {
+      "key": "meta.cpconv",
+      "desc": "custo médio por conversa, 6% menor"
+    },
+    {
+      "key": "meta.cpc",
+      "desc": "custo por clique no link, 19% menor"
+    },
+    {
+      "value": "26,7 mil",
+      "desc": "pessoas alcançadas pelos anúncios"
+    }
   ],
   "s1_intro": "Com investimento 4% menor (R$ 1.503), a Fiorini manteve o volume de conversas (**46**, contra 45) e reduziu o custo por conversa para **R$ 32,67**. Os cliques no link subiram 18%.",
   "kpis": [
-    {"key": "meta.conversations", "suffix": "/45", "label": "Conversas iniciadas: esta semana / anterior"},
-    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
-    {"key": "meta.link_clicks", "label": "Cliques no link dos anúncios"},
-    {"key": "meta.spend", "label": "Investimento em anúncios Meta"}
+    {
+      "key": "meta.conversations",
+      "suffix": "/45",
+      "label": "Conversas iniciadas: esta semana / anterior"
+    },
+    {
+      "key": "meta.cpconv",
+      "label": "Custo por conversa na semana"
+    },
+    {
+      "key": "meta.link_clicks",
+      "label": "Cliques no link dos anúncios"
+    },
+    {
+      "key": "meta.spend",
+      "label": "Investimento em anúncios Meta"
+    }
   ],
-  "key_rows": ["meta.conversations", "meta.cpconv", "meta.cpc"],
+  "key_rows": [
+    "meta.conversations",
+    "meta.cpconv",
+    "meta.cpc"
+  ],
   "footnote1": "Fonte: Reportei (Meta Ads). Custos por conversa e por clique calculados como investimento ÷ resultado. O Google Ads não teve veiculação nas duas semanas e a página do Facebook segue desconectada do Reportei.",
-  "s2_intro": "Seis campanhas no ar. **Black Friday** e **Implantes** tiveram o menor custo por conversa (cerca de R$ 23); **Invisalign** gastou R$ 139,80 para 2 conversas.",
-  "leitura": "**Protocolo** continua com a maior fatia da verba e custo acima da média (R$ 39,35 por conversa). **Black Friday** e **Implantes** entregam conversa a cerca de R$ 23 com bem menos investimento. **Invisalign** (R$ 69,90) e **Depoimento** (R$ 46,55) foram as menos eficientes da semana.",
+  "s2_intro": "",
+  "leitura": "A semana foi de **mais eficiência**: com investimento menor, a conta manteve as conversas e baixou o custo por conversa e por clique, com alcance estável (26,7 mil pessoas). As conversas se concentraram no início da semana (21 entre segunda e terça) e caíram no fim de semana (2 no domingo e 4 no sábado).",
   "proximos": [
-    {"title": "Oferta de fim de ano", "text": "Black Friday é a campanha mais eficiente: transformar a oferta em uma campanha de fim de ano para dezembro."},
-    {"title": "Rever Invisalign", "text": "2 conversas na semana, a R$ 69,90 cada. Trocar o criativo ou pausar e levar a verba para Implantes."},
-    {"title": "Renovar Protocolo", "text": "A campanha ainda usa a versão de junho (V2). Novos criativos podem baixar o custo por conversa."}
-  ]
+    {
+      "title": "Verba nos dias fortes",
+      "text": "Concentrar mais orçamento de segunda a quinta, quando as conversas acontecem."
+    },
+    {
+      "title": "Criativos de fim de ano",
+      "text": "Renovar as peças com o tema de fim de ano para manter o custo por conversa em queda em dezembro."
+    },
+    {
+      "title": "Reconectar canais",
+      "text": "Reconectar a página do Facebook no Reportei e decidir se o Google Ads volta a rodar."
+    }
+  ],
+  "hide_campaigns": true,
+  "s2_eyebrow": "LEITURA E PRÓXIMOS PASSOS",
+  "s2_title": "O que *fazer* agora"
 }

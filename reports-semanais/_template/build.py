@@ -558,7 +558,7 @@ def build_client(week_dir: Path, slug: str, env):
     M, groups = build_metrics(data)
     chart = build_chart(data, nar.get("chart"))
     content = build_content(data, nar.get("content_max", 8))
-    campaigns = build_campaigns(data)
+    campaigns = None if nar.get("hide_campaigns") else build_campaigns(data)  # só números macro
 
     pc, pp = data["period"]["cur"], data["period"]["prev"]
     ctx = {
