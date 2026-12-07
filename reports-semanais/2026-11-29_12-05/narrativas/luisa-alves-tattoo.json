@@ -1,0 +1,72 @@
+{
+  "client_short": "Luisa Alves Tattoo",
+  "headline_1": "*102 conversas* no WhatsApp.",
+  "headline_2": "42% a mais, com a mesma verba.",
+  "intro": "Resumo da semana de **29/11 a 05/12** da Luisa Alves Tattoo nos **anúncios Meta, Instagram e Facebook**, comparando com a semana anterior (22 a 28/11).",
+  "highlight": {
+    "number": "102",
+    "label": "CONVERSAS",
+    "title": "Cada conversa custou *R$ 3,43*, contra R$ 4,85 na semana anterior.",
+    "text": "Com o mesmo investimento (R$ 349,58), a campanha Black de Novembro trouxe 30 conversas a mais. O domingo (29/11) foi o melhor dia, com 24 conversas."
+  },
+  "strip": [
+    {
+      "key": "meta.conversations",
+      "desc": "conversas iniciadas pelos anúncios (semana anterior: 72)"
+    },
+    {
+      "key": "meta.cpconv",
+      "desc": "custo médio por conversa, 29% menor"
+    },
+    {
+      "value": "13,7 mil",
+      "desc": "contas alcançadas no Instagram, 52% a mais"
+    },
+    {
+      "value": "2,2 mil",
+      "desc": "contas alcançadas pelo Reels de 30/11"
+    }
+  ],
+  "s1_intro": "Com o **mesmo investimento** (R$ 350), as conversas subiram de 72 para **102** e o custo por conversa caiu para **R$ 3,43**. No Instagram, a semana teve 1 Reels e 1 carrossel, alcance **52% maior** e 24% mais visitas ao perfil.",
+  "kpis": [
+    {
+      "key": "meta.conversations",
+      "suffix": "/72",
+      "label": "Conversas iniciadas: esta semana / anterior"
+    },
+    {
+      "key": "meta.cpconv",
+      "label": "Custo por conversa na semana"
+    },
+    {
+      "key": "ig.reach",
+      "label": "Alcance do Instagram na semana"
+    },
+    {
+      "key": "meta.link_clicks",
+      "label": "Cliques no link dos anúncios"
+    }
+  ],
+  "key_rows": [
+    "meta.conversations",
+    "meta.cpconv",
+    "ig.reach"
+  ],
+  "footnote1": "Fonte: Reportei (Meta Ads, Instagram e Página do Facebook), reconectados em 07/12. Custos = investimento ÷ resultado. A segunda conta de anúncios, sem veiculação nas últimas semanas, não foi reconectada.",
+  "s2_intro": "Toda a verba seguiu na **Black de Novembro**. No Instagram, o Reels de dúvidas liderou o alcance.",
+  "leitura": "A campanha ficou **mais eficiente** sem aumento de verba: 24% mais cliques e 42% mais conversas. O Reels de 30/11 (perguntas sobre tatuagem) alcançou **2,2 mil contas**, e o carrossel do mesmo dia teve o maior engajamento proporcional (20%). Os dois chamam para a **agenda de dezembro**.",
+  "proximos": [
+    {
+      "title": "Criativo de dezembro",
+      "text": "A Black de Novembro segue no ar em dezembro: atualizar criativo e chamada para as últimas vagas do mês."
+    },
+    {
+      "title": "Mais Reels de dúvidas",
+      "text": "O formato de perguntas e respostas foi o de maior alcance. Gravar mais 2 ou 3, sobre cuidados e cicatrização."
+    },
+    {
+      "title": "Constância no feed",
+      "text": "Manter pelo menos 3 publicações por semana para sustentar o alcance do Instagram."
+    }
+  ]
+}

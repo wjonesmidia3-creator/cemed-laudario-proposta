@@ -12,19 +12,214 @@
       "2026-11-28"
     ]
   },
-  "meta_ads": [],
-  "google_ads": [],
-  "instagram": [],
-  "facebook_page": [],
-  "other": [],
-  "errors": [
-    "Projeto sem integrações ativas no Reportei: compare_periods retornou \"No active integrations found for this project.\" (todas as integrações inativadas em 05/12/2026)",
-    "Meta Ads LA Tattoo desconectada no Reportei (integração inativa): métricas das duas semanas retornaram \"Some error occurred while getting your data. Please contact support or try again.\" (2 tentativas, inclusive só a semana anterior); tabelas diária e de campanhas vieram vazias (0 linhas)",
-    "Meta Ads 487998908345819 desconectada no Reportei (integração inativa): \"Some error occurred while getting your data. Please contact support or try again.\"",
-    "Página do Facebook _luisaaalves desconectada no Reportei (integração inativa): \"This integration has expired. Please reintegrate this network and then click in 'Try again'\" (integration_expired, 2 tentativas)",
-    "Instagram luisaalvestattoo desconectado no Reportei (integração inativa): \"This integration has expired. Please reintegrate this network and then click in 'Try again'\" em alcance, visualizações e seguidores; tabelas de reels e posts vieram vazias"
+  "meta_ads": [
+    {
+      "account_name": "LA Tattoo",
+      "integration_id": 3884284,
+      "cur": {
+        "spend": 349.58,
+        "reach": 12655,
+        "impressions": 18479,
+        "link_clicks": 247,
+        "conversations": 102,
+        "leads": 1
+      },
+      "prev": {
+        "spend": 349.05,
+        "reach": 11156,
+        "impressions": 16069,
+        "link_clicks": 200,
+        "conversations": 72,
+        "leads": 1
+      },
+      "daily": [
+        [
+          "2026-11-22",
+          36.98,
+          4,
+          0,
+          21
+        ],
+        [
+          "2026-11-23",
+          64.09,
+          11,
+          0,
+          37
+        ],
+        [
+          "2026-11-24",
+          70.64,
+          10,
+          1,
+          41
+        ],
+        [
+          "2026-11-25",
+          52.88,
+          9,
+          0,
+          25
+        ],
+        [
+          "2026-11-26",
+          41.98,
+          14,
+          0,
+          26
+        ],
+        [
+          "2026-11-27",
+          41.72,
+          12,
+          0,
+          23
+        ],
+        [
+          "2026-11-28",
+          40.76,
+          12,
+          0,
+          27
+        ],
+        [
+          "2026-11-29",
+          47.15,
+          24,
+          1,
+          41
+        ],
+        [
+          "2026-11-30",
+          67.77,
+          12,
+          0,
+          44
+        ],
+        [
+          "2026-12-01",
+          60.51,
+          13,
+          0,
+          39
+        ],
+        [
+          "2026-12-02",
+          41.03,
+          16,
+          0,
+          33
+        ],
+        [
+          "2026-12-03",
+          30.93,
+          10,
+          0,
+          24
+        ],
+        [
+          "2026-12-04",
+          41.86,
+          11,
+          0,
+          31
+        ],
+        [
+          "2026-12-05",
+          60.33,
+          16,
+          0,
+          35
+        ]
+      ],
+      "campaigns": [
+        [
+          "GO_BLACK_NOVEMBRO",
+          349.58,
+          102,
+          1,
+          247,
+          18479
+        ]
+      ]
+    }
   ],
+  "google_ads": [],
+  "instagram": [
+    {
+      "account_name": "luisaalvestattoo",
+      "integration_id": 3884277,
+      "cur": {
+        "reach": 13746,
+        "views": 20526
+      },
+      "prev": {
+        "reach": 9017,
+        "views": 13743
+      },
+      "followers_current": 547,
+      "followers_delta": null,
+      "extra": [
+        {
+          "label_pt": "Visitas ao perfil",
+          "cur": 372,
+          "prev": 299
+        }
+      ],
+      "reels": [
+        {
+          "title": "Respondendo perguntas sobre tatuagem que você nunca teve coragem de fazer",
+          "date": "2026-11-30",
+          "reach": 2195,
+          "views": 2639,
+          "interactions": 146,
+          "eng_rate": 0.0665,
+          "likes": 137,
+          "comments": 2,
+          "shares": 0,
+          "saved": 6,
+          "url": "https://www.instagram.com/reel/DgYBRYwNi7Q/"
+        }
+      ],
+      "posts": [
+        {
+          "title": "Floral, mandala e muitos detalhes em uma composição",
+          "date": "2026-11-30",
+          "reach": 182,
+          "views": 494,
+          "interactions": 36,
+          "eng_rate": 0.1978,
+          "likes": 33,
+          "comments": 1,
+          "shares": 1,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/DgX8eS1mMf7/"
+        }
+      ]
+    }
+  ],
+  "facebook_page": [
+    {
+      "account_name": "_luisaaalves",
+      "integration_id": 3884283,
+      "cur": {
+        "page_reach": 5848,
+        "media_views": 6794,
+        "posts": 0
+      },
+      "prev": {
+        "page_reach": 6155,
+        "media_views": 7015,
+        "posts": 0
+      }
+    }
+  ],
+  "other": [],
+  "errors": [],
   "notes": [
-    "Nenhum número da semana 29/11–05/12 nem da semana anterior (22–28/11) pôde ser obtido no Reportei; o projeto também não tem relatórios salvos (list_reports vazio). É preciso reconectar as integrações para recuperar os dados."
+    "Integrações reconectadas em 07/12/2026 (novos IDs: Meta Ads 3884284, página 3884283, Instagram 3884277).",
+    "A segunda conta de anúncios (487998908345819) não foi reconectada; não teve veiculação nas semanas anteriores.",
+    "Instagram não retorna histórico de novos seguidores para integrações recém-conectadas; seguidores atuais: 547.",
+    "Soma do investimento diário confere com o total das duas semanas (R$ 349,58 e R$ 349,05)."
   ]
 }

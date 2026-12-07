@@ -315,6 +315,7 @@
         </div>
       </div>
       {% endfor %}
+      {% if b.c.total.count >= 3 %}
       <div class="item total">
         <div class="side"><div class="play"></div><b>{{ b.c.total.count }}</b><span>{{ 'REELS' if b.c.total.count == b.c.total.n_reels else 'POSTS' }}</span></div>
         <div class="bd">
@@ -323,6 +324,7 @@
           <div class="st"><b>{{ b.c.total.interactions }}</b> interações<b>{{ b.c.total.reach_s }}</b> alcance{% if b.c.hidden %}<b>+{{ b.c.hidden }}</b> não exibidos{% endif %}</div>
         </div>
       </div>
+      {% endif %}
     </div>
 
     {% elif b.type == 'leitura' %}
