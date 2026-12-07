@@ -229,6 +229,9 @@ def build_metrics(data):
             M[f"{p}.reach"] = Metric("Alcance", ig["cur"].get("reach"), ig["prev"].get("reach"), "num", "up")
             M[f"{p}.views"] = Metric("Visualizações", ig["cur"].get("views"), ig["prev"].get("views"), "num", "up")
             g += [f"{p}.reach", f"{p}.views"]
+        for j, x in enumerate(ig.get("extra") or []):  # métricas extras do Instagram com comparação
+            M[f"{p}.x{j}"] = Metric(x["label_pt"], x.get("cur"), x.get("prev"), "num", "up")
+            g.append(f"{p}.x{j}")
         content = (ig.get("reels") or []) + (ig.get("posts") or [])
         M[f"{p}.published"] = Metric("Publicações no feed/Reels", len(content), None, "num", "up")
         if ig.get("followers_current") is not None:
@@ -548,6 +551,8 @@ def comparison_height(groups):
 def build_client(week_dir: Path, slug: str, env):
     data = json.loads((week_dir / "data" / f"{slug}.json").read_text())
     nar = json.loads((week_dir / "narrativas" / f"{slug}.json").read_text())
+    for key in nar.get("hide_data", []):  # blocos que o cliente não quer no report (ex.: só social)
+        data[key] = []
     if nar.get("hide_other"):  # plataformas com dados incompletos na semana
         data["other"] = [o for o in data.get("other", []) if o.get("platform") not in nar["hide_other"]]
     M, groups = build_metrics(data)

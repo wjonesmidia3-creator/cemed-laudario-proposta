@@ -269,7 +269,24 @@
           "url": "https://www.instagram.com/reel/DgkOqPth7wl/"
         }
       ],
-      "posts": []
+      "posts": [],
+      "extra": [
+        {
+          "label_pt": "Visitas ao perfil",
+          "cur": 469,
+          "prev": 225
+        },
+        {
+          "label_pt": "Novos seguidores",
+          "cur": 38,
+          "prev": 10
+        },
+        {
+          "label_pt": "Reels publicados",
+          "cur": 7,
+          "prev": 5
+        }
+      ]
     }
   ],
   "facebook_page": [],
@@ -320,6 +337,7 @@
     "Google Meu Negócio: 4 avaliações novas com nota média 5,0 (semana anterior: 2, média 5,0); as 4 aguardando resposta (taxa de resposta 0%).",
     "Instagram: 7 reels e nenhum post de feed na semana; followers_delta = novos seguidores no período (38).",
     "Instagram: o reel de 03/12 aparece com 37.693 visualizações para 1.531 de alcance, acima do total de visualizações da conta na semana (31.299); valor conforme a API (provável contagem acumulada/replays).",
-    "Legendas dos posts em inglês/espanhol; títulos traduzidos para português. Projeto se chama \"All Start Concept\" no Reportei."
+    "Legendas dos posts em inglês/espanhol; títulos traduzidos para português. Projeto se chama \"All Start Concept\" no Reportei.",
+    "Instagram: visitas ao perfil (ig:profile_views), novos seguidores e número de Reels com comparação buscados em 07/12."
   ]
 }
