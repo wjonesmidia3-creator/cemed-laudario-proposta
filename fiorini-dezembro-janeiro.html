@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fiorini · Dezembro e Janeiro</title>
+<meta name="claude:search" content="Pauta de reunião do Grupo Opera para uma clínica de odontologia e harmonização orofacial: roteiros de Reels para dezembro, campanha de janeiro para a mudança de endereço com um tema por procedimento, e plano de criação de um canal no YouTube. Página única em azul-marinho e laranja, com prévias de vídeo vertical na capa, cartões de roteiro e lista de decisões.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@800&family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE   trabalho: pauta de reunião com o cliente, no padrão do report Grupo Opera (mesmo template do All Star)
+   IDEA    o update da agência: capa navy com destaque e faixa de números, seções numeradas
+   PICTURE três telas de Reel com os ganchos de dezembro, da campanha e do YouTube
+   COLOUR  navy #00247D dominante, branco, laranja #E85D1B como batuta; HOF em navy, Odonto em laranja
+   TYPE    Sora no logo, Poppins nos títulos, Inter no texto
+   LAYOUT  capa: texto à esquerda e telas à direita, destaque e números embaixo; no celular tudo empilha */
+:root{color-scheme:light;--navy:#00247D;--navy-deep:#001A5C;--navy-line:#22409A;--orange:#E85D1B;--orange-ink:#C4460C;--orange-2:#F6A24E;--orange-soft:#FDEEE5;--sky:#A9C3E6;--on-navy:#C9D6EE;--ink:#111C3D;--ink-soft:#47547A;--ink-mute:#677190;--bg:#FFFFFF;--bg-soft:#F4F7FC;--line:#E2E8F2;--f-brand:'Sora','Poppins',system-ui,sans-serif;--f-disp:'Poppins',system-ui,-apple-system,'Segoe UI',sans-serif;--f-sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--f-sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,h4{font-family:var(--f-disp);margin:0;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+p,ul{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1180px;margin-inline:auto;padding-inline:max(16px,4vw)}
+.o{color:var(--orange)}
+.s{color:var(--sky)}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.lock{display:flex;align-items:center;gap:12px;text-decoration:none}
+.gp{font:800 22px/1 var(--f-brand);letter-spacing:-.035em;color:var(--navy)}
+.gp .d{color:var(--orange)}
+.tag{font:700 11px/1.2 var(--f-sans);letter-spacing:.24em;text-transform:uppercase;color:var(--ink-mute);border-left:1px solid var(--line);padding-left:12px}
+.nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+.nav a{font:600 14px/1 var(--f-sans);color:var(--ink-soft);text-decoration:none;padding:10px 12px;border-radius:999px}
+.nav a:hover{background:var(--bg-soft);color:var(--navy)}
+
+/* capa */
+.hero{color:#fff;background:radial-gradient(60vw 40vw at 96% -12%,rgba(246,162,78,.22),transparent 62%),radial-gradient(56vw 44vw at -12% 115%,rgba(169,195,230,.16),transparent 60%),var(--navy);padding-top:clamp(40px,6vw,72px)}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(24px,4vw,48px);align-items:center}
+.kicker{display:flex;align-items:center;gap:10px;font:700 12px/1.3 var(--f-sans);letter-spacing:.2em;text-transform:uppercase;color:var(--orange-2)}
+.kicker::before{content:"";width:26px;height:2px;background:currentColor;flex:none}
+h1{font-size:clamp(34px,5vw,58px);font-weight:800;letter-spacing:-.04em;line-height:1.03;margin-top:18px}
+.sub{color:var(--on-navy);font-size:17px;max-width:52ch;margin-top:20px}
+.sub strong{color:#fff;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.chip{font:700 13px/1 var(--f-sans);padding:10px 16px;border-radius:999px;border:1.5px solid var(--navy-line);background:rgba(255,255,255,.06);color:#fff;white-space:nowrap}
+.chip.on{background:var(--orange);border-color:var(--orange)}
+.phones{position:relative;height:440px}
+.ph{position:absolute;left:50%;top:50%;width:190px;aspect-ratio:9/16;border-radius:26px;border:6px solid #0B1433;overflow:hidden;box-shadow:0 30px 60px -28px rgba(0,10,40,.8);display:flex;flex-direction:column;padding:14px;color:#fff;background:linear-gradient(170deg,#3756C9 0%,#00247D 55%,#001A5C 100%)}
+.ph.warm{background:linear-gradient(170deg,#F6A24E 0%,#E85D1B 50%,#B23E0B 100%)}
+.ph.a{transform:translate(-128%,-46%) rotate(-7deg)}
+.ph.a .ph-hook{padding-right:34px}
+.ph.c .ph-top,.ph.c .ph-hook,.ph.c .ph-lbl{padding-left:34px}
+.ph.b{transform:translate(-50%,-52%);z-index:2}
+.ph.c{transform:translate(28%,-46%) rotate(7deg)}
+.ph-top{display:flex;align-items:center;gap:8px;font:700 11px/1.2 var(--f-sans)}
+.ph-top i{width:24px;height:24px;border-radius:50%;background:linear-gradient(135deg,var(--orange-2),var(--orange));border:2px solid #fff;flex:none}
+.ph-top small{display:block;font-weight:500;opacity:.8}
+.ph-hook{margin-top:auto;font:800 18px/1.15 var(--f-disp);letter-spacing:-.02em}
+.ph-cta{margin-top:12px;align-self:flex-start;font:700 11px/1 var(--f-sans);background:#fff;color:var(--navy);padding:8px 12px;border-radius:999px}
+.ph-lbl{font:700 10px/1 var(--f-sans);letter-spacing:.14em;text-transform:uppercase;opacity:.85;margin-top:12px}
+.cap{text-align:center;font-size:13px;color:var(--sky);margin-top:4px}
+.hl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;margin-top:clamp(32px,5vw,56px);padding:24px 28px;border:1px solid var(--navy-line);border-radius:18px;background:rgba(255,255,255,.05)}
+.hl .hl-n{font:800 64px/1 var(--f-disp);color:var(--orange-2);text-align:center}
+.hl-n small{display:block;font:700 11px/1.2 var(--f-sans);letter-spacing:.2em;color:var(--orange-2);margin-top:6px}
+.hl .hl-k{font:700 12px/1.2 var(--f-sans);letter-spacing:.2em;text-transform:uppercase;color:var(--orange-2)}
+.hl h3{font-size:clamp(20px,2.2vw,26px);font-weight:700;margin:8px 0 6px}
+.hl p{color:var(--on-navy);font-size:15px;max-width:72ch}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px;border-top:1px solid var(--navy-line)}
+.kpi{padding:22px 20px 26px;border-left:1px solid var(--navy-line)}
+.kpi:first-child{border-left:0;padding-left:0}
+.kpi b{display:block;font:800 30px/1 var(--f-disp);letter-spacing:-.03em;white-space:nowrap}
+.kpi b em{font-style:normal;color:var(--orange-2)}
+.kpi span{display:block;font-size:14px;color:var(--on-navy);margin-top:8px}
+
+/* seções */
+.sec{padding-block:clamp(48px,7vw,80px)}
+.sec.soft{background:var(--bg-soft)}
+.eyebrow{display:flex;gap:10px;font:700 12px/1.2 var(--f-sans);letter-spacing:.2em;text-transform:uppercase;color:var(--orange-ink)}
+.eyebrow b{color:var(--ink-mute)}
+h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top:12px}
+.lead{color:var(--ink-soft);font-size:17px;max-width:64ch;margin-top:12px}
+.lead strong{color:var(--ink);font-weight:600}
+.head{margin-bottom:32px}
+.fine{font-size:13px;color:var(--ink-mute);margin-top:16px}
+.sub-h{font:700 20px/1.2 var(--f-disp);color:var(--navy);margin:40px 0 14px;letter-spacing:-.02em}
+.read{margin-top:20px;padding:18px 22px;border-radius:14px;background:var(--orange-soft);font-size:15px;color:var(--ink-soft)}
+.read b{color:var(--orange-ink);letter-spacing:.16em;font-size:12px;text-transform:uppercase;margin-right:10px}
+.read strong{color:var(--ink);font-weight:600}
+
+/* roteiros */
+.rts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.rt{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.rt-h{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding:12px 20px;background:var(--navy);color:#fff;font:600 13px/1.2 var(--f-sans)}
+.rt-h.or{background:var(--orange-ink)}
+.rt-h b{font:700 12px/1 var(--f-sans);letter-spacing:.14em;text-transform:uppercase}
+.rt-h span{opacity:.9}
+.rt-b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.rt h3{font-size:clamp(19px,1.9vw,22px);font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.2}
+.lab{font:700 11px/1.2 var(--f-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:6px}
+.flow{display:flex;flex-wrap:wrap;gap:8px}
+.flow li{font:600 13px/1.25 var(--f-sans);padding:8px 12px;border-radius:999px;background:var(--bg-soft);color:var(--ink)}
+.flow li+li::before{content:"→ ";color:var(--orange)}
+.fala{font-size:15px;color:var(--ink-soft);padding:12px 14px;border-radius:12px;background:var(--orange-soft)}
+.rt-f{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.rt-f div{font-size:13px;color:var(--ink-mute)}
+.rt-f b{display:block;font:700 14px/1.3 var(--f-disp);color:var(--ink)}
+
+/* campanha */
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.st{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.st i{font:800 15px/1 var(--f-disp);font-style:normal;width:34px;height:34px;border-radius:50%;display:grid;place-content:center;background:var(--navy);color:#fff}
+.st.hot i{background:var(--orange)}
+.st h4{font-size:17px;font-weight:700;color:var(--navy)}
+.st p{font-size:14px;color:var(--ink-soft)}
+.st small{margin-top:auto;padding-top:8px;font-size:13px;font-weight:600;color:var(--ink-mute)}
+.idea{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-bottom:32px}
+.fc{border-radius:16px;padding:24px;color:#fff;background:radial-gradient(40vw 30vw at 100% -20%,rgba(246,162,78,.18),transparent 60%),var(--navy);display:flex;flex-direction:column;gap:10px}
+.fc-k{font:700 12px/1.2 var(--f-sans);letter-spacing:.18em;text-transform:uppercase;color:var(--orange-2)}
+.fc h3{font-size:clamp(20px,2vw,26px);font-weight:700}
+.fc p{color:var(--on-navy);font-size:15px}
+.fc p strong{color:#fff;font-weight:600}
+.box{border-radius:16px;padding:24px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
+.box h3{font-size:clamp(20px,2vw,24px);font-weight:700;color:var(--navy)}
+.box li{font-size:15px;color:var(--ink-soft);padding-left:22px;position:relative}
+.box li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--orange)}
+.box li strong{color:var(--ink);font-weight:600}
+.box ul{display:grid;gap:10px}
+.pcs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.pc-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;background:var(--navy);color:#fff}
+.pc-h.or{background:var(--orange-ink)}
+.pc-h h4{font-size:17px;font-weight:700;letter-spacing:-.015em}
+.pc-h span{font:700 11px/1 var(--f-sans);letter-spacing:.14em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:rgba(255,255,255,.16);white-space:nowrap}
+.pc-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:12px;flex:1}
+.pc-b h5{font:700 19px/1.2 var(--f-disp);letter-spacing:-.02em;color:var(--navy);margin:0;text-wrap:balance}
+.pc-b .g{font-size:15px;color:var(--ink-soft);font-style:italic}
+.pc-f{display:grid;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
+.pc-f div{font-size:14px;color:var(--ink-soft)}
+.pc-f b{display:block;font:700 11px/1.2 var(--f-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:2px}
+.meas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.m{padding:18px 20px;border-left:1px solid var(--line)}
+.m:first-child{border-left:0}
+.m b{display:block;font:700 18px/1.2 var(--f-disp);color:var(--navy)}
+.m span{display:block;font-size:14px;color:var(--ink-soft);margin-top:6px}
+
+/* youtube */
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.lc{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.lc-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;background:var(--navy);color:#fff}
+.lc-h.or{background:var(--orange-ink)}
+.lc-h h3{font-size:20px;font-weight:700}
+.lc-h span{font:600 13px/1.2 var(--f-sans);opacity:.9}
+.lc-s{padding:10px 20px;background:var(--bg-soft);font-size:14px;color:var(--ink-soft)}
+.lc-s b{color:var(--ink)}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:12px;align-items:center;padding:13px 20px;border-top:1px solid var(--line)}
+.row.th{font:700 11px/1.2 var(--f-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);padding-block:10px}
+.row strong{font-weight:600;display:block}
+.row em{display:block;font-style:normal;font-size:13px;color:var(--ink-mute)}
+.row .fmt{text-align:right;font-size:14px;color:var(--ink-mute);white-space:nowrap}
+
+/* decisões */
+.nxs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.nx{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+.nx .nx-k{font:700 11px/1.2 var(--f-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-ink)}
+.nx h4{font-size:17px;font-weight:700;color:var(--navy);margin:8px 0 4px;letter-spacing:-.015em;line-height:1.25}
+.nx p{font-size:14px;color:var(--ink-soft)}
+.foot{border-top:1px solid var(--line);padding-block:22px}
+.foot .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--ink-mute)}
+
+@keyframes rise{from{opacity:0;translate:0 24px}to{opacity:1;translate:0 0}}
+.ph{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.ph.b{animation-delay:.12s}
+.ph.c{animation-delay:.24s}
+@media (prefers-reduced-motion:reduce){.ph{animation:none}html{scroll-behavior:auto}}
+
+@media (max-width:1000px){.four,.meas{grid-template-columns:repeat(2,minmax(0,1fr))}.m:nth-child(3){border-left:0}.m:nth-child(n+3){border-top:1px solid var(--line)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(3){border-left:0;padding-left:0}.kpi:nth-child(n+3){border-top:1px solid var(--navy-line)}.pcs,.nxs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.hero-grid,.duo,.rts,.idea{grid-template-columns:minmax(0,1fr)}.phones{height:380px}.tag{display:none}}
+@media (max-width:600px){.nav{display:none}.phones{height:300px}.ph.a{transform:translate(-118%,-46%) rotate(-7deg)}.ph.c{transform:translate(18%,-46%) rotate(7deg)}.ph{width:150px;border-radius:20px;border-width:5px;padding:10px}.ph-hook{font-size:14px}.ph-top{font-size:10px}.hl{grid-template-columns:minmax(0,1fr);gap:12px;padding:20px}.hl-n{text-align:left}.kpi b{font-size:26px}.four,.meas,.pcs,.nxs{grid-template-columns:minmax(0,1fr)}.m{border-left:0;border-top:1px solid var(--line)}.m:first-child{border-top:0}.row{grid-template-columns:minmax(0,1fr) auto}}
+</style>
+</head>
+<body>
+<header class="top">
+<div class="wrap">
+<a class="lock" href="#topo"><span class="gp">Grupo Opera<span class="d">.</span></span><span class="tag">Fiorini Odonto &amp; Estética</span></a>
+<nav class="nav" aria-label="Seções"><a href="#dezembro">Dezembro</a><a href="#janeiro">Janeiro</a><a href="#youtube">YouTube</a><a href="#decisoes">Decisões</a></nav>
+</div>
+</header>
+
+<main id="topo">
+<section class="hero">
+<div class="wrap">
+<div class="hero-grid">
+<div>
+<p class="kicker">Reunião Fiorini · 08 de dezembro de 2026</p>
+<h1>Dezembro <span class="o">grava.</span> Janeiro <span class="s">muda de casa.</span></h1>
+<p class="sub">Pauta de hoje: os <strong>roteiros de dezembro</strong>, a <strong>campanha de janeiro</strong> para a mudança de endereço, com um tema por procedimento, e a criação do <strong>canal no YouTube</strong> de HOF e odonto.</p>
+<div class="chips"><span class="chip">Dezembro · 8 roteiros</span><span class="chip">Janeiro · Fiorini de Casa Nova</span><span class="chip on">YouTube · HOF + Odonto</span></div>
+</div>
+<div>
+<div class="phones" role="img" aria-label="Três prévias de Reel com os ganchos de tela: dezembro, campanha de janeiro e YouTube">
+<div class="ph a"><p class="ph-top"><i></i><span>Fiorini<small>Vargem Grande do Sul</small></span></p><p class="ph-hook">Réveillon com o olhar descansado? O prazo é até 15/12</p><p class="ph-lbl">Roteiro 01</p></div>
+<div class="ph b warm"><p class="ph-top"><i></i><span>Fiorini<small>Vargem Grande do Sul</small></span></p><p class="ph-hook">A Fiorini vai mudar de casa. E quem chegar antes tem condições especiais.</p><p class="ph-cta">Entre na lista VIP</p></div>
+<div class="ph c"><p class="ph-top"><i></i><span>Fiorini<small>Vargem Grande do Sul</small></span></p><p class="ph-hook">Implante dói? A resposta sincera de quem faz</p><p class="ph-lbl">YouTube · Odonto</p></div>
+</div>
+<p class="cap">Prévia dos ganchos de tela</p>
+</div>
+</div>
+
+<div class="hl">
+<p class="hl-n">3<small>FRENTES</small></p>
+<div>
+<p class="hl-k">Objetivo da reunião</p>
+<h3>Sair com <span class="o">dezembro aprovado</span> e janeiro encaminhado.</h3>
+<p>Aprovar os roteiros e marcar as gravações, alinhar a mecânica da campanha de mudança (data, estoque e condições) e dar o sinal verde para o canal no YouTube.</p>
+</div>
+</div>
+
+<div class="kpis">
+<div class="kpi"><b>8</b><span>Roteiros de Reels para dezembro, que também viram Shorts</span></div>
+<div class="kpi"><b>6</b><span>Procedimentos com tema próprio na campanha de casa nova</span></div>
+<div class="kpi"><b>1 <em>canal</em></b><span>No YouTube, com duas séries: HOF e Odonto</span></div>
+<div class="kpi"><b>+R$ 19,3K</b><span>Valor do YouTube indo de 0 a 6 no Diagnóstico de Pontos</span></div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="dezembro">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow"><b>01</b>Dezembro</p>
+<h2>Os roteiros de dezembro, <span class="o">semana a semana</span></h2>
+<p class="lead">Dois Reels por semana. As duas primeiras semanas usam o prazo das festas; a partir do Natal, os roteiros já preparam a mudança. <strong>Todo Reel sobe também como Short no YouTube</strong>, sem gravação extra.</p>
+</div>
+<div class="rts">
+<article class="rt">
+<div class="rt-h"><b>Roteiro 01 · HOF</b><span>Semana 1 · 08 a 13/12</span></div>
+<div class="rt-b">
+<h3>“Réveillon com o olhar descansado? O prazo é até 15/12”</h3>
+<div><p class="lab">Cenas</p><ul class="flow"><li>Pergunta na tela</li><li>Dentista explica o prazo</li><li>Bastidor da aplicação</li><li>Calendário marcando 15/12</li></ul></div>
+<p class="fala">“A toxina leva cerca de 15 dias para mostrar o resultado completo. Quem quer chegar no Réveillon com ele precisa aplicar até a metade de dezembro.”</p>
+<div class="rt-f"><div>Procedimento<b>Toxina botulínica</b></div><div>CTA<b>Garanta o horário no WhatsApp</b></div></div>
+</div>
+</article>
+<article class="rt">
+<div class="rt-h or"><b>Roteiro 02 · Odonto</b><span>Semana 1 · 08 a 13/12</span></div>
+<div class="rt-b">
+<h3>“As fotos de fim de ano vão durar. O seu sorriso nelas também.”</h3>
+<div><p class="lab">Cenas</p><ul class="flow"><li>Foto de família na ceia</li><li>Escala de cor do dente</li><li>Clareamento no consultório</li><li>Sorriso final</li></ul></div>
+<p class="fala">“Cada tipo de clareamento tem um tempo. Na avaliação a gente diz qual dá tempo de fazer antes das festas.”</p>
+<div class="rt-f"><div>Procedimento<b>Clareamento</b></div><div>CTA<b>Agende sua avaliação</b></div></div>
+</div>
+</article>
+<article class="rt">
+<div class="rt-h or"><b>Roteiro 03 · Odonto</b><span>Semana 2 · 14 a 20/12</span></div>
+<div class="rt-b">
+<h3>“Comece 2027 com o sorriso que você adia há anos”</h3>
+<div><p class="lab">Cenas</p><ul class="flow"><li>Paciente no espelho</li><li>Planejamento digital do sorriso</li><li>Dentista mostra a lente</li><li>Convite para a avaliação</li></ul></div>
+<p class="fala">“A lente começa no planejamento: antes de tocar no dente, você já vê como o sorriso vai ficar.”</p>
+<div class="rt-f"><div>Procedimento<b>Lentes em porcelana</b></div><div>CTA<b>Agende o planejamento</b></div></div>
+</div>
+</article>
+<article class="rt">
+<div class="rt-h or"><b>Roteiro 04 · Odonto</b><span>Semana 2 · 14 a 20/12</span></div>
+<div class="rt-b">
+<h3>“A resolução de Ano Novo que dá para cumprir sem ninguém ver”</h3>
+<div><p class="lab">Cenas</p><ul class="flow"><li>Lista de resoluções riscadas</li><li>Alinhador na mão</li><li>Escaneamento 3D</li><li>Sorriso com o alinhador</li></ul></div>
+<p class="fala">“O Invisalign é transparente e removível. Você começa o ano alinhando os dentes sem mudar a rotina.”</p>
+<div class="rt-f"><div>Procedimento<b>Invisalign</b></div><div>CTA<b>Agende o escaneamento</b></div></div>
+</div>
+</article>
+<article class="rt">
+<div class="rt-h"><b>Roteiro 05 · Bastidores</b><span>Semana 3 · 21 a 27/12</span></div>
+<div class="rt-b">
+<h3>“O último Natal da Fiorini neste endereço”</h3>
+<div><p class="lab">Cenas</p><ul class="flow"><li>Equipe na recepção decorada</li><li>Caixas de mudança no canto</li><li>Olhares cúmplices</li><li>“Em janeiro tem novidade”</li></ul></div>
+<p class="fala">Sem fala: trilha natalina, legenda curta e as caixas aparecendo aos poucos. É o primeiro teaser da campanha de janeiro.</p>
+<div class="rt-f"><div>Formato<b>Reel + Stories com enquete</b></div><div>CTA<b>Ative as notificações</b></div></div>
+</div>
+</article>
+<article class="rt">
+<div class="rt-h or"><b>Roteiro 06 · Odonto</b><span>Semana 3 · 21 a 27/12</span></div>
+<div class="rt-b">
+<h3>“Implante dói? A resposta sincera de quem faz”</h3>
+<div><p class="lab">Cenas</p><ul class="flow"><li>A pergunta mais comum</li><li>Dentista responde em 3 frases</li><li>Etapas do tratamento na tela</li><li>Convite para a avaliação</li></ul></div>
+<p class="fala">Vira o primeiro vídeo longo da série Odonto no YouTube: o Reel é o corte de 40 segundos.</p>
+<div class="rt-f"><div>Procedimento<b>Implantes e protocolo</b></div><div>CTA<b>Tire sua dúvida no WhatsApp</b></div></div>
+</div>
+</article>
+<article class="rt">
+<div class="rt-h or"><b>Roteiro 07 · Odonto</b><span>Semana 4 · 28 a 31/12</span></div>
+<div class="rt-b">
+<h3>“Medo de dentista? Comece o ano resolvendo isso”</h3>
+<div><p class="lab">Cenas</p><ul class="flow"><li>Mãos apertando a cadeira</li><li>Dentista explica a sedação</li><li>Ambiente calmo da clínica</li><li>Paciente tranquilo</li></ul></div>
+<p class="fala">“Com a sedação consciente você fica relaxado, acordado e sem aquela tensão. Dá para fazer o tratamento que você vem adiando.”</p>
+<div class="rt-f"><div>Procedimento<b>Sedação consciente</b></div><div>CTA<b>Fale com a equipe</b></div></div>
+</div>
+</article>
+<article class="rt">
+<div class="rt-h"><b>Roteiro 08 · Lançamento</b><span>Semana 4 · 28 a 31/12</span></div>
+<div class="rt-b">
+<h3>“2026 em 30 segundos. E o que vem em 2027.”</h3>
+<div><p class="lab">Cenas</p><ul class="flow"><li>Melhores momentos do ano</li><li>Caixas fechadas</li><li>Chave da casa nova</li><li>Convite para a lista VIP</li></ul></div>
+<p class="fala">“A Fiorini vai mudar de casa. Quem entrar na lista VIP fica sabendo primeiro, e com condições especiais.”</p>
+<div class="rt-f"><div>Formato<b>Reel + Stories com link</b></div><div>CTA<b>Entre na lista VIP</b></div></div>
+</div>
+</article>
+</div>
+<p class="read"><b>Gravação</b>Dá para concentrar tudo em <strong>duas manhãs</strong>: uma na semana 1 (roteiros 01 a 04) e outra na semana 3 (roteiros 05 a 08). Antes e depois só com autorização escrita do paciente.</p>
+</div>
+</section>
+
+<section class="sec soft" id="janeiro">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow"><b>02</b>Janeiro</p>
+<h2>Fiorini de Casa Nova: <span class="o">a mudança vira campanha</span></h2>
+<p class="lead">A clínica vai mudar de endereço e o estoque atual precisa girar antes disso. A campanha junta as duas coisas: <strong>quem agendar antes da mudança tem condições especiais</strong>, procedimento por procedimento.</p>
+</div>
+<div class="idea">
+<article class="fc">
+<p class="fc-k">A ideia</p>
+<h3>“Vamos renovar tudo para a casa nova. Quem chegar antes, aproveita.”</h3>
+<p>A mudança é o motivo real da condição especial, e o estoque é a escassez real: <strong>as vagas de cada procedimento são o estoque que existe hoje</strong>. Não precisa inventar urgência.</p>
+</article>
+<article class="box">
+<h3>Como falar</h3>
+<ul>
+<li>Para o paciente a mensagem é <strong>“casa nova”</strong>. “Estoque” é a lógica de dentro. Em saúde, “queima de estoque” soa como produto vencendo.</li>
+<li><strong>Sem preço, desconto ou “grátis”</strong> em post e anúncio: o Código de Ética do CFO não permite. A condição é passada na avaliação ou no WhatsApp.</li>
+<li>No anúncio: <strong>“condições especiais de pré-mudança, vagas limitadas”</strong>.</li>
+</ul>
+</article>
+</div>
+
+<p class="sub-h">Um tema para cada procedimento que depende de estoque</p>
+<div class="pcs">
+<article class="pc">
+<div class="pc-h"><h4>Toxina botulínica</h4><span>HOF</span></div>
+<div class="pc-b">
+<h5>Casa nova, olhar descansado</h5>
+<p class="g">“Antes da mudança a gente renova tudo. Até o seu olhar.”</p>
+<div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição de pré-mudança com a revisão já agendada na casa nova</div><div><b>Estoque</b>Frascos de toxina</div></div>
+</div>
+</article>
+<article class="pc">
+<div class="pc-h"><h4>Preenchimento</h4><span>HOF</span></div>
+<div class="pc-b">
+<h5>Contorno novo para a casa nova</h5>
+<p class="g">“Lábios, olheiras ou mandíbula: o que você muda antes da gente mudar?”</p>
+<div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição especial por seringa, apresentada na avaliação</div><div><b>Estoque</b>Seringas de ácido hialurônico</div></div>
+</div>
+</article>
+<article class="pc">
+<div class="pc-h"><h4>Bioestimulador</h4><span>HOF</span></div>
+<div class="pc-b">
+<h5>Comece aqui, estreie a pele na casa nova</h5>
+<p class="g">“O colágeno leva semanas para aparecer. Começando agora, você estreia junto com a gente.”</p>
+<div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição no protocolo de sessões fechado antes da mudança</div><div><b>Estoque</b>Frascos de bioestimulador</div></div>
+</div>
+</article>
+<article class="pc">
+<div class="pc-h or"><h4>Clareamento</h4><span>Odonto</span></div>
+<div class="pc-b">
+<h5>Tudo novo, até o tom do sorriso</h5>
+<p class="g">“A Fiorini vai mudar de casa. O seu sorriso pode mudar de cor.”</p>
+<div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição no clareamento de consultório ou no kit caseiro</div><div><b>Estoque</b>Géis e kits de clareamento</div></div>
+</div>
+</article>
+<article class="pc">
+<div class="pc-h or"><h4>Implantes e protocolo</h4><span>Odonto</span></div>
+<div class="pc-b">
+<h5>Comece aqui, termine na casa nova</h5>
+<p class="g">“Implante é feito em etapas. A primeira pode ser agora, com condição de pré-mudança.”</p>
+<div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição na fase cirúrgica para quem iniciar antes da mudança</div><div><b>Estoque</b>Implantes e componentes</div></div>
+</div>
+</article>
+<article class="pc">
+<div class="pc-h or"><h4>Facetas em resina</h4><span>Odonto</span></div>
+<div class="pc-b">
+<h5>Sorriso renovado antes da mudança</h5>
+<p class="g">“Dá para mudar o sorriso antes de a gente mudar de endereço? Com resina, dá.”</p>
+<div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição para quem fechar o planejamento em janeiro</div><div><b>Estoque</b>Resinas compostas</div></div>
+</div>
+</article>
+</div>
+<p class="fine">Lentes em porcelana e Invisalign entram na comunicação de casa nova, mas sem condição de estoque: são feitos sob medida, por laboratório e fabricante. A lista de procedimentos e a condição de cada um fecham com a lista de estoque da clínica.</p>
+
+<p class="sub-h">Como a campanha roda</p>
+<div class="four">
+<article class="st"><i>1</i><h4>Teaser</h4><p>“O último Natal neste endereço” e as caixas de mudança. Abre a lista VIP no WhatsApp.</p><small>21 a 31/12</small></article>
+<article class="st"><i>2</i><h4>Lista VIP</h4><p>Quem entrou na lista recebe primeiro as condições de cada procedimento, pelo SDR.</p><small>1ª semana de janeiro</small></article>
+<article class="st"><i>3</i><h4>Agenda de pré-mudança</h4><p>Anúncio por procedimento no Meta, um tema em destaque por semana. Acabou o estoque, fecha a vaga.</p><small>Janeiro até a mudança</small></article>
+<article class="st hot"><i>4</i><h4>Evento na casa nova</h4><p>Inauguração com os pacientes da lista. Tudo gravado para Reels e YouTube.</p><small>Data da mudança</small></article>
+</div>
+
+<p class="sub-h">Como medimos</p>
+<div class="meas">
+<div class="m"><b>Leads por procedimento</b><span>Cada anúncio com sua etiqueta no WhatsApp.</span></div>
+<div class="m"><b>Avaliações</b><span>Agendadas e comparecidas, por procedimento.</span></div>
+<div class="m"><b>Fechamentos</b><span>Quantos viraram tratamento iniciado antes da mudança.</span></div>
+<div class="m"><b>Giro de estoque</b><span>Unidades usadas sobre o estoque disponível de cada item.</span></div>
+</div>
+</div>
+</section>
+
+<section class="sec" id="youtube">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow"><b>03</b>YouTube</p>
+<h2>O canal que <span class="o">a concorrência não tem</span></h2>
+<p class="lead">No Diagnóstico de Pontos o YouTube está em <strong>0 de 10</strong>. Levar a 6 vale <strong>+R$ 19,3K</strong> no modelo do diagnóstico. E a concorrência local não está lá: quem chegar primeiro ocupa a busca da região.</p>
+</div>
+<div class="meas">
+<div class="m"><b>É busca</b><span>Implante, protocolo e lentes são decisões caras. A pessoa pesquisa antes de agendar.</span></div>
+<div class="m"><b>Dura anos</b><span>Um Reel some em dias. Um vídeo que responde dúvida continua vendendo.</span></div>
+<div class="m"><b>Ticket alto</b><span>Vídeo longo responde as objeções antes da avaliação. O SDR recebe o lead mais pronto.</span></div>
+<div class="m"><b>Sozinho na região</b><span>Títulos com “Vargem Grande do Sul” chegam primeiro, sem concorrente local disputando.</span></div>
+</div>
+
+<p class="sub-h">Um canal, duas séries</p>
+<div class="duo">
+<article class="lc">
+<div class="lc-h"><h3>Série HOF</h3><span>Harmonização orofacial</span></div>
+<p class="lc-s"><b>Primeiros vídeos:</b> as dúvidas que a equipe mais ouve no WhatsApp</p>
+<div class="row th"><span>Vídeo</span><span class="fmt">Formato</span></div>
+<div class="row"><p><strong>Quanto tempo dura a toxina botulínica?</strong><em>E quando refazer</em></p><p class="fmt">Longo · 6 min</p></div>
+<div class="row"><p><strong>Preenchimento labial natural</strong><em>Como a gente planeja o volume</em></p><p class="fmt">Longo · 6 min</p></div>
+<div class="row"><p><strong>Bioestimulador de colágeno</strong><em>O que esperar mês a mês</em></p><p class="fmt">Longo · 6 min</p></div>
+<div class="row"><p><strong>5 perguntas antes de fazer HOF</strong><em>Para escolher com segurança</em></p><p class="fmt">Longo · 8 min</p></div>
+<div class="row"><p><strong>Roteiro 01 e temas da campanha</strong><em>Cortes dos Reels</em></p><p class="fmt">Shorts</p></div>
+</article>
+<article class="lc">
+<div class="lc-h or"><h3>Série Odonto</h3><span>Implantes, lentes, alinhadores</span></div>
+<p class="lc-s"><b>Primeiros vídeos:</b> os tratamentos de maior valor</p>
+<div class="row th"><span>Vídeo</span><span class="fmt">Formato</span></div>
+<div class="row"><p><strong>Implante dói?</strong><em>Como é o dia da cirurgia</em></p><p class="fmt">Longo · 8 min</p></div>
+<div class="row"><p><strong>Protocolo: do planejamento aos dentes fixos</strong><em>Etapa por etapa</em></p><p class="fmt">Longo · 10 min</p></div>
+<div class="row"><p><strong>Lente de contato dental estraga o dente?</strong><em>Tudo sobre o desgaste</em></p><p class="fmt">Longo · 8 min</p></div>
+<div class="row"><p><strong>Invisalign ou aparelho fixo?</strong><em>Para quem serve cada um</em></p><p class="fmt">Longo · 6 min</p></div>
+<div class="row"><p><strong>Sedação consciente</strong><em>Para quem tem medo de dentista</em></p><p class="fmt">Longo · 6 min</p></div>
+</article>
+</div>
+<p class="fine">Um canal só, “Fiorini Odonto &amp; Estética”, com uma playlist por série: a audiência e a autoridade somam num lugar, e quem faz lente também é público de HOF.</p>
+
+<p class="sub-h">Como o canal nasce</p>
+<div class="four">
+<article class="st"><i>1</i><h4>Criar o canal</h4><p>Nome, capa, descrição já com o endereço novo, link do WhatsApp e do Google Meu Negócio.</p><small>Dezembro</small></article>
+<article class="st"><i>2</i><h4>Shorts</h4><p>Os 8 roteiros de dezembro sobem como Shorts. O canal estreia com conteúdo, sem gravação extra.</p><small>Dezembro</small></article>
+<article class="st"><i>3</i><h4>Vídeo longo</h4><p>Um por semana. Uma manhã de gravação por mês rende os 4 vídeos do mês.</p><small>A partir de janeiro</small></article>
+<article class="st hot"><i>4</i><h4>Anúncio</h4><p>Os vídeos que mais performam viram anúncio no YouTube via Google Ads, outra frente hoje em 0.</p><small>Fevereiro</small></article>
+</div>
+</div>
+</section>
+
+<section class="sec soft" id="decisoes">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow"><b>04</b>Decisões</p>
+<h2>Para sair daqui andando, <span class="o">seis definições</span></h2>
+</div>
+<div class="nxs">
+<article class="nx"><p class="nx-k">Dezembro</p><h4>Aprovar os 8 roteiros</h4><p>E marcar as duas manhãs de gravação: semana 1 e semana 3.</p></article>
+<article class="nx"><p class="nx-k">Janeiro</p><h4>Data da mudança e endereço novo</h4><p>É a data-chave da campanha, do evento e da descrição do canal.</p></article>
+<article class="nx"><p class="nx-k">Janeiro</p><h4>Lista de estoque</h4><p>Item, quantidade e validade. É o que define as vagas de cada procedimento.</p></article>
+<article class="nx"><p class="nx-k">Janeiro</p><h4>A condição de cada procedimento</h4><p>A clínica escolhe a oportunidade; a gente comunica, sem preço no anúncio.</p></article>
+<article class="nx"><p class="nx-k">YouTube</p><h4>Sinal verde para o canal</h4><p>E quem aparece nos vídeos: dentista de HOF e dentista de odonto.</p></article>
+<article class="nx"><p class="nx-k">Evento</p><h4>Inauguração da casa nova</h4><p>Data, quantos convidados e o que acontece no dia. Grupo Opera cuida da cobertura.</p></article>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="foot">
+<div class="wrap"><span class="gp">Grupo Opera<span class="d">.</span></span><span>Fiorini Odonto &amp; Estética · Roteiros de dezembro e campanha de janeiro · Dezembro 2026</span></div>
+</footer>
+</body>
+</html>
