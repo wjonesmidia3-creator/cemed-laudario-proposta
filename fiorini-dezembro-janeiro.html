@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Fiorini · Dezembro e Janeiro</title>
-<meta name="claude:search" content="Pauta de reunião do Grupo Opera para uma clínica odontológica: roteiros de Reels para dezembro, campanha de janeiro para a mudança de endereço com um tema por procedimento, e plano de criação de um canal no YouTube. Página única em azul-marinho e laranja, com prévias de vídeo vertical na capa, cartões de roteiro e lista de decisões.">
+<meta name="claude:search" content="Pauta de reunião do Grupo Opera para uma clínica odontológica que vai mudar de endereço, em duas abas. A proposta traz oito roteiros de vídeos de transição sobre o espaço novo, a campanha de janeiro com condições de pré-mudança pela lista no WhatsApp e o tour longo de estreia no YouTube; a outra aba reúne os cinco roteiros de lançamento escritos pela dentista, com direção criativa e cronograma até a inauguração. Página única em azul-marinho e laranja, com prévias de vídeo vertical na capa.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@800&family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap">
 <style>
 /* VOICE   trabalho: pauta de reunião com o cliente, no padrão do report Grupo Opera (mesmo template do All Star)
    IDEA    o update da agência: capa navy com destaque e faixa de números, seções numeradas
-   PICTURE três telas de Reel com os ganchos de dezembro, da campanha e do YouTube
+   PICTURE três telas de Reel com os ganchos dos vídeos de transição
    COLOUR  navy #00247D dominante, branco, laranja #E85D1B como batuta
    TYPE    Sora no logo, Poppins nos títulos, Inter no texto
    LAYOUT  capa: texto à esquerda e telas à direita, destaque e números embaixo; no celular tudo empilha */
@@ -20,8 +20,8 @@
 html{scroll-behavior:smooth;scroll-padding-top:72px;overflow-x:clip}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 var(--f-sans);-webkit-font-smoothing:antialiased;overflow-x:clip}
 h1,h2,h3,h4{font-family:var(--f-disp);margin:0;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
-p,ul{margin:0}
-ul{padding:0;list-style:none}
+p,ul,ol{margin:0}
+ul,ol{padding:0;list-style:none}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1180px;margin-inline:auto;padding-inline:max(16px,4vw)}
@@ -89,6 +89,8 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 .head{margin-bottom:32px}
 .fine{font-size:13px;color:var(--ink-mute);margin-top:16px}
 .sub-h{font:700 20px/1.2 var(--f-disp);color:var(--navy);margin:40px 0 14px;letter-spacing:-.02em}
+.sub-h small{font:600 14px/1.2 var(--f-sans);color:var(--ink-mute);letter-spacing:0;margin-left:8px}
+.sub-h:first-of-type{margin-top:0}
 .read{margin-top:20px;padding:18px 22px;border-radius:14px;background:var(--orange-soft);font-size:15px;color:var(--ink-soft)}
 .read b{color:var(--orange-ink);letter-spacing:.16em;font-size:12px;text-transform:uppercase;margin-right:10px}
 .read strong{color:var(--ink);font-weight:600}
@@ -100,13 +102,16 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 .rt-h.or{background:var(--orange-ink)}
 .rt-h b{font:700 12px/1 var(--f-sans);letter-spacing:.14em;text-transform:uppercase}
 .rt-h span{opacity:.9}
-.rt-b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.rt-b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:14px;flex:1}
 .rt h3{font-size:clamp(19px,1.9vw,22px);font-weight:700;color:var(--navy);letter-spacing:-.02em;line-height:1.2}
 .lab{font:700 11px/1.2 var(--f-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:6px}
-.flow{display:flex;flex-wrap:wrap;gap:8px}
-.flow li{font:600 13px/1.25 var(--f-sans);padding:8px 12px;border-radius:999px;background:var(--bg-soft);color:var(--ink)}
-.flow li+li::before{content:"→ ";color:var(--orange)}
+.beats{border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.beats li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;padding:9px 14px;font-size:14px;color:var(--ink-soft);border-top:1px solid var(--line)}
+.beats li:first-child{border-top:0}
+.beats b{font:700 13px/1.5 var(--f-sans);color:var(--orange-ink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.beats em{font-style:normal;font-weight:600;color:var(--ink)}
 .fala{font-size:15px;color:var(--ink-soft);padding:12px 14px;border-radius:12px;background:var(--orange-soft)}
+.fala strong{display:block;font:700 11px/1.2 var(--f-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-ink);margin-bottom:4px}
 .rt-f{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
 .rt-f div{font-size:13px;color:var(--ink-mute)}
 .rt-f b{display:block;font:700 14px/1.3 var(--f-disp);color:var(--ink)}
@@ -125,6 +130,9 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 .fc h3{font-size:clamp(20px,2vw,26px);font-weight:700}
 .fc p{color:var(--on-navy);font-size:15px}
 .fc p strong{color:#fff;font-weight:600}
+.fc-f{display:grid;gap:12px;margin-top:6px;padding-top:14px;border-top:1px solid var(--navy-line)}
+.fc-f div{font-size:14px;color:var(--on-navy)}
+.fc-f b{display:block;font:700 11px/1.2 var(--f-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--orange-2);margin-bottom:4px}
 .box{border-radius:16px;padding:24px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;gap:10px}
 .box h3{font-size:clamp(20px,2vw,24px);font-weight:700;color:var(--navy)}
 .box li{font-size:15px;color:var(--ink-soft);padding-left:22px;position:relative}
@@ -133,13 +141,12 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 .box ul{display:grid;gap:10px}
 .pcs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .pc{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
-.pc-h{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:14px 18px;background:var(--navy);color:#fff}
+.pc-h{padding:14px 18px;background:var(--navy);color:#fff}
 .pc-h.or{background:var(--orange-ink)}
 .pc-h h4{font-size:17px;font-weight:700;letter-spacing:-.015em}
-.pc-h span{font:700 11px/1 var(--f-sans);letter-spacing:.14em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:rgba(255,255,255,.16);white-space:nowrap}
 .pc-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:12px;flex:1}
-.pc-b h5{font:700 19px/1.2 var(--f-disp);letter-spacing:-.02em;color:var(--navy);margin:0;text-wrap:balance}
-.pc-b .g{font-size:15px;color:var(--ink-soft);font-style:italic}
+.pc-b .g{font-size:15px;color:var(--ink-soft);padding:12px 14px;border-radius:12px;background:var(--bg-soft)}
+.pc-b .g b{display:block;font:700 11px/1.2 var(--f-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:4px}
 .pc-f{display:grid;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid var(--line)}
 .pc-f div{font-size:14px;color:var(--ink-soft)}
 .pc-f b{display:block;font:700 11px/1.2 var(--f-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:2px}
@@ -150,19 +157,18 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 .m span{display:block;font-size:14px;color:var(--ink-soft);margin-top:6px}
 
 /* youtube */
-.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;align-items:start}
+.yt{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px;align-items:start}
 .lc{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
 .lc-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 20px;background:var(--navy);color:#fff}
-.lc-h.or{background:var(--orange-ink)}
 .lc-h h3{font-size:20px;font-weight:700}
 .lc-h span{font:600 13px/1.2 var(--f-sans);opacity:.9}
-.lc-s{padding:10px 20px;background:var(--bg-soft);font-size:14px;color:var(--ink-soft)}
-.lc-s b{color:var(--ink)}
-.row{display:grid;grid-template-columns:minmax(0,1fr) 112px;gap:12px;align-items:center;padding:13px 20px;border-top:1px solid var(--line)}
-.row.th{font:700 11px/1.2 var(--f-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);padding-block:10px}
-.row strong{font-weight:600;display:block}
-.row em{display:block;font-style:normal;font-size:13px;color:var(--ink-mute)}
-.row .fmt{text-align:right;font-size:14px;color:var(--ink-mute);white-space:nowrap}
+.ch{display:grid;grid-template-columns:58px minmax(0,1fr);gap:14px;padding:13px 20px;border-top:1px solid var(--line)}
+.ch:first-of-type{border-top:0}
+.ch b{font:700 14px/1.45 var(--f-sans);color:var(--orange-ink);font-variant-numeric:tabular-nums}
+.ch strong{display:block;font-weight:600;color:var(--ink)}
+.ch p{font-size:14px;color:var(--ink-soft)}
+.ch p+p{margin-top:4px}
+.ch q{font-style:italic}
 
 /* decisões */
 .nxs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
@@ -179,16 +185,86 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 .ph.c{animation-delay:.24s}
 @media (prefers-reduced-motion:reduce){.ph{animation:none}html{scroll-behavior:auto}}
 
-@media (max-width:1000px){.four,.meas{grid-template-columns:repeat(2,minmax(0,1fr))}.m:nth-child(3){border-left:0}.m:nth-child(n+3){border-top:1px solid var(--line)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(3){border-left:0;padding-left:0}.kpi:nth-child(n+3){border-top:1px solid var(--navy-line)}.pcs,.nxs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:900px){.hero-grid,.duo,.rts,.idea{grid-template-columns:minmax(0,1fr)}.phones{height:380px}.tag{display:none}}
-@media (max-width:600px){.nav{display:none}.phones{height:300px}.ph.a{transform:translate(-118%,-46%) rotate(-7deg)}.ph.c{transform:translate(18%,-46%) rotate(7deg)}.ph{width:150px;border-radius:20px;border-width:5px;padding:10px}.ph-hook{font-size:14px}.ph-top{font-size:10px}.hl{grid-template-columns:minmax(0,1fr);gap:12px;padding:20px}.hl-n{text-align:left}.kpi b{font-size:26px}.four,.meas,.pcs,.nxs{grid-template-columns:minmax(0,1fr)}.m{border-left:0;border-top:1px solid var(--line)}.m:first-child{border-top:0}.row{grid-template-columns:minmax(0,1fr) auto}}
+@media (max-width:1000px){.four,.meas{grid-template-columns:repeat(2,minmax(0,1fr))}.m:nth-child(3){border-left:0}.m:nth-child(n+3){border-top:1px solid var(--line)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(3){border-left:0;padding-left:0}.kpi:nth-child(n+3){border-top:1px solid var(--navy-line)}.nxs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:900px){.hero-grid,.rts,.idea,.yt{grid-template-columns:minmax(0,1fr)}.phones{height:380px}.tag{display:none}}
+@media (max-width:600px){.nav{display:none}.phones{height:300px}.ph.a{transform:translate(-118%,-46%) rotate(-7deg)}.ph.c{transform:translate(18%,-46%) rotate(7deg)}.ph{width:150px;border-radius:20px;border-width:5px;padding:10px}.ph-hook{font-size:14px}.ph-top{font-size:10px}.hl{grid-template-columns:minmax(0,1fr);gap:12px;padding:20px}.hl-n{text-align:left}.kpi b{font-size:26px}.four,.meas,.pcs,.nxs{grid-template-columns:minmax(0,1fr)}.m{border-left:0;border-top:1px solid var(--line)}.m:first-child{border-top:0}.beats li{grid-template-columns:52px minmax(0,1fr);padding:9px 12px}.ch{grid-template-columns:50px minmax(0,1fr);padding:12px 16px}}
+/* abas */
+.tabs{display:flex;gap:4px;padding:4px;border-radius:999px;background:var(--bg-soft);border:1px solid var(--line)}
+.tabs a{font:700 14px/1 var(--f-sans);padding:10px 14px;border-radius:999px;text-decoration:none;color:var(--ink-soft);white-space:nowrap}
+.tabs a:hover{color:var(--navy)}
+.tabs a[aria-current=page]{background:var(--navy);color:#fff}
+body.dra .nav{display:none}
+
+/* roteiros da dra */
+.dra-hero{padding-bottom:clamp(36px,5vw,56px)}
+.dra-hero h1{max-width:18ch}
+.seq{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin-top:36px;border-top:1px solid var(--navy-line)}
+.seq li{padding:18px 16px 4px;border-left:1px solid var(--navy-line);display:flex;flex-direction:column;gap:6px}
+.seq li:first-child{border-left:0;padding-left:0}
+.seq b{font:800 26px/1 var(--f-disp);letter-spacing:-.03em}
+.seq li.on b{color:var(--orange-2)}
+.seq span{font-size:14px;color:#fff;font-weight:600}
+.seq em{font-style:normal;font-size:13px;color:var(--on-navy)}
+.dir{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:20px;align-items:start}
+.dir .box h3+p,.dir .box h3+ul{margin-bottom:10px}
+.pt{font-size:16px;color:var(--ink-soft)}
+.dv{display:grid;grid-template-columns:120px minmax(0,1fr);gap:4px 16px;padding:10px 0;border-top:1px solid var(--line);font-size:15px;color:var(--ink-soft)}
+.dv:first-of-type{border-top:0;padding-top:0}
+.dv b{font:700 14px/1.5 var(--f-disp);color:var(--navy)}
+.sw{grid-column:2;display:flex;gap:6px;margin-top:6px}
+.sw i{width:34px;height:34px;border-radius:50%;border:1px solid var(--line)}
+.films{display:grid;gap:20px}
+.film{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.film-h{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:16px 22px;background:var(--navy);color:#fff}
+.film-h.on{background:var(--orange-ink)}
+.film-h h3{font-size:clamp(19px,2vw,22px);font-weight:700}
+.film-h span{font:700 14px/1 var(--f-sans);letter-spacing:.04em;white-space:nowrap}
+.film-b{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:24px;padding:20px 22px 22px}
+.film-b>div{display:flex;flex-direction:column;gap:10px}
+.meta{font:600 13px/1.4 var(--f-sans);color:var(--ink-mute)}
+.cc{font:700 18px/1.3 var(--f-disp);color:var(--navy);letter-spacing:-.015em;margin-bottom:4px}
+.cenas{counter-reset:c;display:grid;gap:6px}
+.cenas li{counter-increment:c;display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;font-size:15px;color:var(--ink-soft)}
+.cenas li::before{content:counter(c);font:700 12px/22px var(--f-sans);width:22px;height:22px;border-radius:50%;text-align:center;background:var(--bg-soft);color:var(--navy)}
+.voz{padding:14px 16px;border-radius:12px;background:var(--orange-soft);display:grid;gap:6px}
+.voz p{font-size:15px;color:var(--ink)}
+.voz .lab{margin:0}
+.tf{font-size:15px;color:var(--ink-soft);padding-top:10px;border-top:1px solid var(--line)}
+.tf b{display:block;font:700 11px/1.2 var(--f-sans);letter-spacing:.16em;text-transform:uppercase;color:var(--ink-mute);margin-bottom:4px}
+.tb{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px}
+.tb th,.tb td{padding:12px 18px;text-align:left;border-top:1px solid var(--line);vertical-align:top}
+.tb th{font:700 11px/1.2 var(--f-sans);letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute);background:var(--bg-soft);border-top:0}
+.tb td:first-child{font-weight:600;color:var(--navy);white-space:nowrap;width:160px}
+.tb td{color:var(--ink-soft)}
+.scroll{overflow-x:auto}
+.crono{display:grid;gap:0;border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+.crono li{display:grid;grid-template-columns:72px minmax(0,1fr);gap:16px;padding:14px 20px;border-top:1px solid var(--line)}
+.crono li:first-child{border-top:0}
+.crono b{font:800 18px/1.3 var(--f-disp);color:var(--navy);font-variant-numeric:tabular-nums}
+.crono li.on{background:var(--orange-soft)}
+.crono li.on b{color:var(--orange-ink)}
+.crono strong{font-weight:600;color:var(--ink)}
+.crono p{font-size:14px;color:var(--ink-soft)}
+.pil{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.prose{display:grid;gap:12px;max-width:72ch;font-size:16px;color:var(--ink-soft)}
+.sig{font:700 clamp(20px,2.2vw,26px)/1.3 var(--f-disp);color:var(--navy);letter-spacing:-.02em;padding:22px 24px;border-radius:16px;background:var(--bg-soft);border:1px solid var(--line);max-width:none}
+.sig b{display:block;font:800 15px/1 var(--f-brand);letter-spacing:.2em;color:var(--orange-ink);margin-bottom:10px}
+.sig small{display:block;font:700 12px/1 var(--f-sans);letter-spacing:.2em;color:var(--ink-mute);margin-top:12px}
+.nota{margin-top:40px;border-radius:16px;padding:24px;color:#fff;background:var(--navy)}
+.nota ul{display:grid;gap:10px;margin-top:12px}
+.nota li{font-size:15px;color:var(--on-navy);padding-left:22px;position:relative}
+.nota li::before{content:"";position:absolute;left:0;top:.55em;width:10px;height:10px;border-radius:50%;background:var(--orange)}
+.nota strong{color:#fff;font-weight:600}
+@media (max-width:900px){.dir,.film-b{grid-template-columns:minmax(0,1fr)}.seq{grid-template-columns:repeat(3,minmax(0,1fr))}.seq li:nth-child(4){border-left:0;padding-left:0}.pil{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){.top .wrap{padding-block:8px}.tabs a{padding:9px 11px;font-size:13px}.seq{grid-template-columns:repeat(2,minmax(0,1fr))}.seq li:nth-child(n){border-left:0;padding-left:0}.seq li:nth-child(2n){border-left:1px solid var(--navy-line);padding-left:14px}.dv{grid-template-columns:minmax(0,1fr)}.sw{grid-column:1}.crono li{grid-template-columns:58px minmax(0,1fr);padding:12px 16px}.tb td:first-child{width:auto}.film-b{padding:16px}}
 </style>
 </head>
 <body>
 <header class="top">
 <div class="wrap">
 <a class="lock" href="#topo"><span class="gp">Grupo Opera<span class="d">.</span></span><span class="tag">Fiorini Odonto &amp; Estética</span></a>
-<nav class="nav" aria-label="Seções"><a href="#dezembro">Dezembro</a><a href="#janeiro">Janeiro</a><a href="#youtube">YouTube</a><a href="#decisoes">Decisões</a></nav>
+<nav class="tabs" aria-label="Abas"><a href="#topo" data-tab="p" aria-current="page">Proposta</a><a href="#roteiros-da-dra" data-tab="d">Roteiros da Dra.</a></nav>
+<nav class="nav" aria-label="Seções"><a href="#transicao">Transição</a><a href="#janeiro">Janeiro</a><a href="#youtube">YouTube</a><a href="#decisoes">Decisões</a></nav>
 </div>
 </header>
 
@@ -199,14 +275,14 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 <div>
 <p class="kicker">Reunião Fiorini · 08 de dezembro de 2026</p>
 <h1>Dezembro <span class="o">grava.</span> Janeiro <span class="s">muda de casa.</span></h1>
-<p class="sub">Pauta de hoje: os <strong>roteiros de dezembro</strong>, a <strong>campanha de janeiro</strong> para a mudança de endereço, com um tema por procedimento, e a criação do <strong>canal da Fiorini no YouTube</strong>.</p>
-<div class="chips"><span class="chip">Dezembro · 8 roteiros</span><span class="chip">Janeiro · Fiorini de Casa Nova</span><span class="chip on">YouTube · canal novo</span></div>
+<p class="sub">Pauta de hoje: os <strong>vídeos da transição</strong> para o espaço novo, sem nenhuma propaganda; a <strong>campanha de janeiro</strong> com as condições de pré-mudança; e o <strong>vídeo de estreia no YouTube</strong>, um tour completo pela casa nova.</p>
+<div class="chips"><span class="chip">8 vídeos de transição</span><span class="chip">Janeiro · Fiorini de Casa Nova</span><span class="chip on">YouTube · tour da casa nova</span></div>
 </div>
 <div>
-<div class="phones" role="img" aria-label="Três prévias de Reel com os ganchos de tela: dezembro, campanha de janeiro e YouTube">
-<div class="ph a"><p class="ph-top"><i></i><span>Fiorini<small>Vargem Grande do Sul</small></span></p><p class="ph-hook">Dentadura solta na ceia? Existe solução fixa.</p><p class="ph-lbl">Roteiro 01</p></div>
-<div class="ph b warm"><p class="ph-top"><i></i><span>Fiorini<small>Vargem Grande do Sul</small></span></p><p class="ph-hook">A Fiorini vai mudar de casa. E quem chegar antes tem condições especiais.</p><p class="ph-cta">Entre na lista VIP</p></div>
-<div class="ph c"><p class="ph-top"><i></i><span>Fiorini<small>Vargem Grande do Sul</small></span></p><p class="ph-hook">Implante dói? A resposta sincera de quem faz</p><p class="ph-lbl">YouTube · Odonto</p></div>
+<div class="phones" role="img" aria-label="Três prévias de Reel com os ganchos de tela dos vídeos de transição">
+<div class="ph a"><p class="ph-top"><i></i><span>Fiorini<small>Vargem Grande do Sul</small></span></p><p class="ph-hook">A Fiorini vai mudar de casa.</p><p class="ph-lbl">Vídeo 01 · O anúncio</p></div>
+<div class="ph b warm"><p class="ph-top"><i></i><span>Fiorini<small>Vargem Grande do Sul</small></span></p><p class="ph-hook">Dia 1 na casa nova.</p><p class="ph-cta">Tour completo no YouTube</p></div>
+<div class="ph c"><p class="ph-top"><i></i><span>Fiorini<small>Vargem Grande do Sul</small></span></p><p class="ph-hook">Muda o endereço. O resto continua igual.</p><p class="ph-lbl">Vídeo 03</p></div>
 </div>
 <p class="cap">Prévia dos ganchos de tela</p>
 </div>
@@ -216,102 +292,153 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 <p class="hl-n">3<small>FRENTES</small></p>
 <div>
 <p class="hl-k">Objetivo da reunião</p>
-<h3>Sair com <span class="o">dezembro aprovado</span> e janeiro encaminhado.</h3>
-<p>Aprovar os roteiros e marcar as gravações, alinhar a mecânica da campanha de mudança (data, estoque e condições) e dar o sinal verde para o canal no YouTube.</p>
+<h3>Contar a mudança como uma <span class="o">história</span>, não como anúncio.</h3>
+<p>Aprovar os vídeos de transição e as datas de gravação, alinhar a campanha de pré-mudança (data, estoque e condições) e aprovar o vídeo de estreia do canal no YouTube.</p>
 </div>
 </div>
 
 <div class="kpis">
-<div class="kpi"><b>8</b><span>Roteiros de Reels para dezembro, que também viram Shorts</span></div>
-<div class="kpi"><b>4</b><span>Procedimentos com tema próprio na campanha de casa nova</span></div>
-<div class="kpi"><b>1 <em>canal</em></b><span>No YouTube, com duas séries: Reabilitação e Estética</span></div>
+<div class="kpi"><b>8</b><span>Vídeos de transição, todos sobre a mudança e o espaço novo</span></div>
+<div class="kpi"><b>0</b><span>Vídeo de propaganda durante a transição</span></div>
+<div class="kpi"><b>1 <em>tour</em></b><span>Vídeo longo de estreia no YouTube, pelo espaço novo</span></div>
 <div class="kpi"><b>+R$ 19,3K</b><span>Valor do YouTube indo de 0 a 6 no Diagnóstico de Pontos</span></div>
 </div>
 </div>
 </section>
 
-<section class="sec" id="dezembro">
+<section class="sec" id="transicao">
 <div class="wrap">
 <div class="head">
-<p class="eyebrow"><b>01</b>Dezembro</p>
-<h2>Os roteiros de dezembro, <span class="o">semana a semana</span></h2>
-<p class="lead">Dois Reels por semana. As duas primeiras semanas usam o prazo das festas; a partir do Natal, os roteiros já preparam a mudança. <strong>Todo Reel sobe também como Short no YouTube</strong>, sem gravação extra.</p>
+<p class="eyebrow"><b>01</b>Transição</p>
+<h2>A mudança contada <span class="o">em 8 vídeos</span></h2>
+<p class="lead">Uma série com começo, meio e fim: o anúncio, a casa nova sendo preparada, a despedida do endereço atual e a chegada. <strong>Nenhum vídeo fala de procedimento ou de condição especial.</strong> O assunto é só a casa nova.</p>
 </div>
+
+<p class="sub-h">Antes da mudança <small>dezembro</small></p>
 <div class="rts">
 <article class="rt">
-<div class="rt-h or"><b>Roteiro 01 · Odonto</b><span>Semana 1 · 08 a 13/12</span></div>
+<div class="rt-h"><b>Vídeo 01 · O anúncio</b><span>Semana de 08/12</span></div>
 <div class="rt-b">
-<h3>“Dentadura solta na ceia? Existe solução fixa.”</h3>
-<div><p class="lab">Cenas</p><ul class="flow"><li>Mesa de ceia</li><li>Pergunta na tela</li><li>Dentista mostra o protocolo</li><li>Etapas do tratamento</li></ul></div>
-<p class="fala">“O protocolo é uma prótese fixa sobre implantes. Na avaliação a gente mostra se é o seu caso e como são as etapas.”</p>
-<div class="rt-f"><div>Procedimento<b>Protocolo</b></div><div>CTA<b>Agende sua avaliação</b></div></div>
+<h3>“A Fiorini vai mudar de casa.”</h3>
+<div><p class="lab">Roteiro</p><ol class="beats">
+<li><b>0–3s</b><span>Close da fita fechando uma caixa com o logo da Fiorini. Tela: <em>“Temos uma novidade.”</em></span></li>
+<li><b>3–15s</b><span>Dentista responsável na recepção atual, olhando para a câmera, dá a notícia.</span></li>
+<li><b>15–25s</b><span>Cortes rápidos: cada pessoa da equipe aparece segurando uma caixa.</span></li>
+<li><b>25–30s</b><span>Tela final: <em>“Fiorini de Casa Nova · janeiro de 2027.”</em></span></li>
+</ol></div>
+<p class="fala"><strong>Fala</strong>“A Fiorini vai mudar de casa. Em janeiro a gente começa a atender num espaço novo, preparado do zero para receber você. Nas próximas semanas a gente mostra cada passo aqui.”</p>
+<div class="rt-f"><div>Aparecem<b>Dentista e equipe</b></div><div>Duração<b>30s</b></div><div>Fecha com<b>Acompanhe a mudança</b></div></div>
 </div>
 </article>
 <article class="rt">
-<div class="rt-h or"><b>Roteiro 02 · Odonto</b><span>Semana 1 · 08 a 13/12</span></div>
+<div class="rt-h"><b>Vídeo 02 · Bastidores</b><span>Semana de 15/12</span></div>
 <div class="rt-b">
-<h3>“As fotos de fim de ano vão durar. O seu sorriso nelas também.”</h3>
-<div><p class="lab">Cenas</p><ul class="flow"><li>Foto de família na ceia</li><li>Escala de cor do dente</li><li>Clareamento no consultório</li><li>Sorriso final</li></ul></div>
-<p class="fala">“Cada tipo de clareamento tem um tempo. Na avaliação a gente diz qual dá tempo de fazer antes das festas.”</p>
-<div class="rt-f"><div>Procedimento<b>Clareamento</b></div><div>CTA<b>Agende sua avaliação</b></div></div>
+<h3>“Fomos ver como está a casa nova.”</h3>
+<div><p class="lab">Roteiro</p><ol class="beats">
+<li><b>0–3s</b><span>Câmera na mão atravessando a porta do espaço novo. Tela: <em>“Fomos ver como está a casa nova.”</em></span></li>
+<li><b>3–20s</b><span>A dentista caminha pelos ambientes ainda em preparação e diz o que cada um vai ser.</span></li>
+<li><b>20–30s</b><span>Um detalhe que já está pronto, mostrado de perto.</span></li>
+<li><b>30–35s</b><span>A porta se fecha. Tela: <em>“O resto, só na estreia.”</em></span></li>
+</ol></div>
+<p class="fala"><strong>Fala</strong>“Ainda está em preparação, mas já dá para sentir. Aqui vai ser a recepção… aqui, os consultórios. Não vou mostrar tudo agora.”</p>
+<div class="rt-f"><div>Aparecem<b>Dentista</b></div><div>Duração<b>35s</b></div><div>Fecha com<b>Ative as notificações</b></div></div>
 </div>
 </article>
 <article class="rt">
-<div class="rt-h or"><b>Roteiro 03 · Odonto</b><span>Semana 2 · 14 a 20/12</span></div>
+<div class="rt-h"><b>Vídeo 03 · Para o paciente</b><span>Semana de 15/12</span></div>
 <div class="rt-b">
-<h3>“Comece 2027 com o sorriso que você adia há anos”</h3>
-<div><p class="lab">Cenas</p><ul class="flow"><li>Paciente no espelho</li><li>Planejamento digital do sorriso</li><li>Dentista mostra a lente</li><li>Convite para a avaliação</li></ul></div>
-<p class="fala">“A lente começa no planejamento: antes de tocar no dente, você já vê como o sorriso vai ficar.”</p>
-<div class="rt-f"><div>Procedimento<b>Lentes em porcelana</b></div><div>CTA<b>Agende o planejamento</b></div></div>
+<h3>“Muda o endereço. O resto continua igual.”</h3>
+<div><p class="lab">Roteiro</p><ol class="beats">
+<li><b>0–3s</b><span>Dentista na porta atual. Tela: <em>“O que muda para você?”</em></span></li>
+<li><b>3–15s</b><span>Mapa animado do endereço atual até o novo, com o tempo de trajeto.</span></li>
+<li><b>15–25s</b><span>A rua e a fachada do novo endereço. Como chegar, onde estacionar e como é o acesso.</span></li>
+<li><b>25–35s</b><span>Dentista confirma o que não muda: a equipe, os tratamentos em andamento e o WhatsApp.</span></li>
+</ol></div>
+<p class="fala"><strong>Fala</strong>“Seu tratamento continua do mesmo jeito, com a mesma equipe e o mesmo WhatsApp. Só muda o endereço, e a gente te lembra antes de cada consulta.”</p>
+<div class="rt-f"><div>Aparecem<b>Dentista</b></div><div>Duração<b>35s</b></div><div>Fecha com<b>Salve este vídeo</b></div></div>
 </div>
 </article>
 <article class="rt">
-<div class="rt-h or"><b>Roteiro 04 · Odonto</b><span>Semana 2 · 14 a 20/12</span></div>
+<div class="rt-h"><b>Vídeo 04 · Despedida</b><span>Semana de 22/12</span></div>
 <div class="rt-b">
-<h3>“A resolução de Ano Novo que dá para cumprir sem ninguém ver”</h3>
-<div><p class="lab">Cenas</p><ul class="flow"><li>Lista de resoluções riscadas</li><li>Alinhador na mão</li><li>Escaneamento 3D</li><li>Sorriso com o alinhador</li></ul></div>
-<p class="fala">“O Invisalign é transparente e removível. Você começa o ano alinhando os dentes sem mudar a rotina.”</p>
-<div class="rt-f"><div>Procedimento<b>Invisalign</b></div><div>CTA<b>Agende o escaneamento</b></div></div>
+<h3>“O último Natal neste endereço.”</h3>
+<div><p class="lab">Roteiro</p><ol class="beats">
+<li><b>0–3s</b><span>A árvore de Natal da recepção com as caixas empilhadas ao lado. Tela: <em>“O último Natal neste endereço.”</em></span></li>
+<li><b>3–20s</b><span>Cada pessoa da equipe conta, em uma frase, uma lembrança deste lugar.</span></li>
+<li><b>20–30s</b><span>Uma foto antiga da clínica se transforma na imagem de hoje.</span></li>
+<li><b>30–35s</b><span>Equipe reunida na recepção, acenando para a câmera.</span></li>
+</ol></div>
+<p class="fala"><strong>Fala</strong>“Obrigado por tudo o que vivemos aqui. Boas festas, e em janeiro a gente se vê na casa nova.”</p>
+<div class="rt-f"><div>Aparecem<b>Toda a equipe</b></div><div>Duração<b>35s</b></div><div>Fecha com<b>Boas festas</b></div></div>
+</div>
+</article>
+</div>
+
+<p class="sub-h">A mudança <small>semana da mudança</small></p>
+<div class="rts">
+<article class="rt">
+<div class="rt-h or"><b>Vídeo 05 · Bastidores</b><span>Dias da mudança</span></div>
+<div class="rt-b">
+<h3>“Como se muda uma clínica?”</h3>
+<div><p class="lab">Roteiro</p><ol class="beats">
+<li><b>0–3s</b><span>Timelapse de uma sala sendo esvaziada. Tela: <em>“Como se muda uma clínica?”</em></span></li>
+<li><b>3–20s</b><span>O cuidado com cada coisa: equipamentos sendo embalados e caixas etiquetadas por sala.</span></li>
+<li><b>20–30s</b><span>Dentista mostra como o material esterilizado é transportado lacrado.</span></li>
+<li><b>30–35s</b><span>O carro da mudança saindo. Tela: <em>“Próxima parada: casa nova.”</em></span></li>
+</ol></div>
+<p class="fala"><strong>Fala</strong>“Numa mudança de clínica, o mais importante não é a caixa: é a biossegurança do começo ao fim.”</p>
+<div class="rt-f"><div>Aparecem<b>Equipe</b></div><div>Duração<b>35s</b></div><div>Fecha com<b>Acompanhe nos Stories</b></div></div>
 </div>
 </article>
 <article class="rt">
-<div class="rt-h"><b>Roteiro 05 · Bastidores</b><span>Semana 3 · 21 a 27/12</span></div>
+<div class="rt-h or"><b>Vídeo 06 · Despedida</b><span>Último dia no endereço atual</span></div>
 <div class="rt-b">
-<h3>“O último Natal da Fiorini neste endereço”</h3>
-<div><p class="lab">Cenas</p><ul class="flow"><li>Equipe na recepção decorada</li><li>Caixas de mudança no canto</li><li>Olhares cúmplices</li><li>“Em janeiro tem novidade”</li></ul></div>
-<p class="fala">Sem fala: trilha natalina, legenda curta e as caixas aparecendo aos poucos. É o primeiro teaser da campanha de janeiro.</p>
-<div class="rt-f"><div>Formato<b>Reel + Stories com enquete</b></div><div>CTA<b>Ative as notificações</b></div></div>
+<h3>“Última vez abrindo esta porta.”</h3>
+<div><p class="lab">Roteiro</p><ol class="beats">
+<li><b>0–3s</b><span>Mão girando a chave da porta atual. Tela: <em>“Última vez.”</em></span></li>
+<li><b>3–15s</b><span>Plano lento pelos ambientes vazios, só com a trilha.</span></li>
+<li><b>15–25s</b><span>Foto da equipe na porta, do lado de fora.</span></li>
+<li><b>25–30s</b><span>A chave antiga na mão vira a chave nova. Tela: <em>“Amanhã, outra porta.”</em></span></li>
+</ol></div>
+<p class="fala"><strong>Sem fala</strong>Só trilha e texto na tela. É o vídeo mais emocional da série e prepara a chegada.</p>
+<div class="rt-f"><div>Aparecem<b>Equipe</b></div><div>Duração<b>30s</b></div><div>Fecha com<b>Até amanhã</b></div></div>
+</div>
+</article>
+</div>
+
+<p class="sub-h">Casa nova <small>janeiro</small></p>
+<div class="rts">
+<article class="rt">
+<div class="rt-h"><b>Vídeo 07 · A chegada</b><span>Primeiro dia na casa nova</span></div>
+<div class="rt-b">
+<h3>“Dia 1 na casa nova.”</h3>
+<div><p class="lab">Roteiro</p><ol class="beats">
+<li><b>0–3s</b><span>A chave nova abrindo a porta. Tela: <em>“Dia 1.”</em></span></li>
+<li><b>3–15s</b><span>A equipe entra: reações de verdade, a primeira luz acesa, o primeiro café.</span></li>
+<li><b>15–25s</b><span>O primeiro paciente sendo recebido na recepção nova.</span></li>
+<li><b>25–30s</b><span>Dentista para a câmera, de braços abertos.</span></li>
+</ol></div>
+<p class="fala"><strong>Fala</strong>“Bem-vindo à casa nova da Fiorini. A porta está aberta para você.”</p>
+<div class="rt-f"><div>Aparecem<b>Dentista e equipe</b></div><div>Duração<b>30s</b></div><div>Fecha com<b>Venha conhecer</b></div></div>
 </div>
 </article>
 <article class="rt">
-<div class="rt-h or"><b>Roteiro 06 · Odonto</b><span>Semana 3 · 21 a 27/12</span></div>
+<div class="rt-h"><b>Vídeo 08 · Tour</b><span>Primeira semana na casa nova</span></div>
 <div class="rt-b">
-<h3>“Implante dói? A resposta sincera de quem faz”</h3>
-<div><p class="lab">Cenas</p><ul class="flow"><li>A pergunta mais comum</li><li>Dentista responde em 3 frases</li><li>Etapas do tratamento na tela</li><li>Convite para a avaliação</li></ul></div>
-<p class="fala">Vira o primeiro vídeo longo da série Reabilitação no YouTube: o Reel é o corte de 40 segundos.</p>
-<div class="rt-f"><div>Procedimento<b>Implantes</b></div><div>CTA<b>Tire sua dúvida no WhatsApp</b></div></div>
-</div>
-</article>
-<article class="rt">
-<div class="rt-h or"><b>Roteiro 07 · Odonto</b><span>Semana 4 · 28 a 31/12</span></div>
-<div class="rt-b">
-<h3>“Medo de dentista? Comece o ano resolvendo isso”</h3>
-<div><p class="lab">Cenas</p><ul class="flow"><li>Mãos apertando a cadeira</li><li>Dentista explica a sedação</li><li>Ambiente calmo da clínica</li><li>Paciente tranquilo</li></ul></div>
-<p class="fala">“Com a sedação consciente você fica relaxado, acordado e sem aquela tensão. Dá para fazer o tratamento que você vem adiando.”</p>
-<div class="rt-f"><div>Procedimento<b>Sedação consciente</b></div><div>CTA<b>Fale com a equipe</b></div></div>
-</div>
-</article>
-<article class="rt">
-<div class="rt-h"><b>Roteiro 08 · Lançamento</b><span>Semana 4 · 28 a 31/12</span></div>
-<div class="rt-b">
-<h3>“2026 em 30 segundos. E o que vem em 2027.”</h3>
-<div><p class="lab">Cenas</p><ul class="flow"><li>Melhores momentos do ano</li><li>Caixas fechadas</li><li>Chave da casa nova</li><li>Convite para a lista VIP</li></ul></div>
-<p class="fala">“A Fiorini vai mudar de casa. Quem entrar na lista VIP fica sabendo primeiro, e com condições especiais.”</p>
-<div class="rt-f"><div>Formato<b>Reel + Stories com link</b></div><div>CTA<b>Entre na lista VIP</b></div></div>
+<h3>“A casa nova em 60 segundos.”</h3>
+<div><p class="lab">Roteiro</p><ol class="beats">
+<li><b>0–3s</b><span>Câmera avançando da calçada até a porta. Tela: <em>“Vem conhecer a casa nova.”</em></span></li>
+<li><b>3–45s</b><span>Um plano por ambiente, na ordem em que o paciente vive a consulta: chegada, recepção, consultório e saída.</span></li>
+<li><b>45–55s</b><span>Equipe na recepção, convidando para a visita.</span></li>
+<li><b>55–60s</b><span>Tela: <em>“Tour completo no YouTube.”</em></span></li>
+</ol></div>
+<p class="fala"><strong>Fala</strong>“Esse foi o resumo. O tour completo, com cada detalhe, está no nosso canal do YouTube.”</p>
+<div class="rt-f"><div>Aparecem<b>Equipe</b></div><div>Duração<b>60s</b></div><div>Fecha com<b>Assista ao tour no YouTube</b></div></div>
 </div>
 </article>
 </div>
-<p class="read"><b>Gravação</b>Dá para concentrar tudo em <strong>duas manhãs</strong>: uma na semana 1 (roteiros 01 a 04) e outra na semana 3 (roteiros 05 a 08). Antes e depois só com autorização escrita do paciente.</p>
+
+<p class="read"><b>Antes de gravar</b>Precisamos da clínica: <strong>data da mudança, endereço novo, como chegar e estacionar</strong>, o que pode aparecer do espaço em preparação e a autorização por escrito de qualquer paciente que apareça. Os vídeos 05 a 07 podem ser gravados no celular pela equipe: na transição, o real vale mais que o produzido.</p>
 </div>
 </section>
 
@@ -319,8 +446,8 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 <div class="wrap">
 <div class="head">
 <p class="eyebrow"><b>02</b>Janeiro</p>
-<h2>Fiorini de Casa Nova: <span class="o">a mudança vira campanha</span></h2>
-<p class="lead">A clínica vai mudar de endereço e o estoque atual precisa girar antes disso. A campanha junta as duas coisas: <strong>quem agendar antes da mudança tem condições especiais</strong>, procedimento por procedimento.</p>
+<h2>Fiorini de Casa Nova: <span class="o">as condições vão na conversa</span></h2>
+<p class="lead">O estoque atual precisa girar antes da mudança, e quem agendar antes tem condições especiais. Como os vídeos falam só da casa nova, <strong>a condição de cada procedimento vai direto para a lista VIP e para a base de pacientes, pelo WhatsApp</strong>.</p>
 </div>
 <div class="idea">
 <article class="fc">
@@ -331,63 +458,59 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 <article class="box">
 <h3>Como falar</h3>
 <ul>
-<li>Para o paciente a mensagem é <strong>“casa nova”</strong>. “Estoque” é a lógica de dentro. Em saúde, “queima de estoque” soa como produto vencendo.</li>
-<li><strong>Sem preço, desconto ou “grátis”</strong> em post e anúncio: o Código de Ética do CFO não permite. A condição é passada na avaliação ou no WhatsApp.</li>
-<li>No anúncio: <strong>“condições especiais de pré-mudança, vagas limitadas”</strong>.</li>
+<li><strong>Nos vídeos, só a casa nova.</strong> Procedimento e condição ficam na conversa com a equipe.</li>
+<li>Para o paciente a mensagem é <strong>“casa nova”</strong>. “Estoque” é a lógica de dentro: em saúde, “queima de estoque” soa como produto vencendo.</li>
+<li><strong>Sem preço, desconto ou “grátis”</strong> em nenhuma peça pública: o Código de Ética do CFO não permite. A condição é passada na conversa.</li>
 </ul>
 </article>
 </div>
 
-<p class="sub-h">Um tema para cada procedimento que depende de estoque</p>
+<p class="sub-h">Uma mensagem para cada procedimento que depende de estoque</p>
 <div class="pcs">
 <article class="pc">
 <div class="pc-h"><h4>Clareamento</h4></div>
 <div class="pc-b">
-<h5>Tudo novo, até o tom do sorriso</h5>
-<p class="g">“A Fiorini vai mudar de casa. O seu sorriso pode mudar de cor.”</p>
+<p class="g"><b>Mensagem para a lista</b>“Antes da mudança, separamos condições especiais de clareamento para quem está na nossa lista. Posso te contar como funciona?”</p>
 <div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição no clareamento de consultório ou no kit caseiro</div><div><b>Estoque</b>Géis e kits de clareamento</div></div>
 </div>
 </article>
 <article class="pc">
 <div class="pc-h or"><h4>Implantes</h4></div>
 <div class="pc-b">
-<h5>Comece aqui, termine na casa nova</h5>
-<p class="g">“Implante é feito em etapas. A primeira pode ser agora, com condição de pré-mudança.”</p>
+<p class="g"><b>Mensagem para a lista</b>“Implante é feito em etapas. Quem começar antes da mudança tem uma condição especial na primeira fase. Quer agendar a avaliação?”</p>
 <div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição na fase cirúrgica para quem iniciar antes da mudança</div><div><b>Estoque</b>Implantes e componentes</div></div>
 </div>
 </article>
 <article class="pc">
 <div class="pc-h or"><h4>Protocolo</h4></div>
 <div class="pc-b">
-<h5>Sorriso fixo para estrear na casa nova</h5>
-<p class="g">“Do planejamento aos dentes fixos: quem começa antes da mudança garante a condição de pré-mudança.”</p>
+<p class="g"><b>Mensagem para a lista</b>“Quem fechar o protocolo antes da mudança garante uma condição especial. Posso te explicar as etapas?”</p>
 <div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição no protocolo fechado antes da mudança</div><div><b>Estoque</b>Implantes e componentes do protocolo</div></div>
 </div>
 </article>
 <article class="pc">
 <div class="pc-h"><h4>Facetas em resina</h4></div>
 <div class="pc-b">
-<h5>Sorriso renovado antes da mudança</h5>
-<p class="g">“Dá para mudar o sorriso antes de a gente mudar de endereço? Com resina, dá.”</p>
+<p class="g"><b>Mensagem para a lista</b>“Antes da mudança, temos condições especiais para facetas em resina. Quer ver se é o seu caso?”</p>
 <div class="pc-f"><div><b>Oportunidade (sugestão)</b>Condição para quem fechar o planejamento em janeiro</div><div><b>Estoque</b>Resinas compostas</div></div>
 </div>
 </article>
 </div>
-<p class="fine">Lentes em porcelana e Invisalign entram na comunicação de casa nova, mas sem condição de estoque: são feitos sob medida, por laboratório e fabricante. A lista de procedimentos e a condição de cada um fecham com a lista de estoque da clínica.</p>
+<p class="fine">Lentes em porcelana e Invisalign não entram: são feitos sob medida, por laboratório e fabricante, e não dependem de estoque. A lista de procedimentos e a condição de cada um fecham com a lista de estoque da clínica.</p>
 
 <p class="sub-h">Como a campanha roda</p>
 <div class="four">
-<article class="st"><i>1</i><h4>Teaser</h4><p>“O último Natal neste endereço” e as caixas de mudança. Abre a lista VIP no WhatsApp.</p><small>21 a 31/12</small></article>
-<article class="st"><i>2</i><h4>Lista VIP</h4><p>Quem entrou na lista recebe primeiro as condições de cada procedimento, pelo SDR.</p><small>1ª semana de janeiro</small></article>
-<article class="st"><i>3</i><h4>Agenda de pré-mudança</h4><p>Anúncio por procedimento no Meta, um tema em destaque por semana. Acabou o estoque, fecha a vaga.</p><small>Janeiro até a mudança</small></article>
-<article class="st hot"><i>4</i><h4>Evento na casa nova</h4><p>Inauguração com os pacientes da lista. Tudo gravado para Reels e YouTube.</p><small>Data da mudança</small></article>
+<article class="st"><i>1</i><h4>Vídeos de transição</h4><p>Só a casa nova. Nos Stories, a caixinha “quero receber o convite da inauguração” monta a lista VIP.</p><small>Dezembro</small></article>
+<article class="st"><i>2</i><h4>Mensagem para a lista</h4><p>O SDR manda a mensagem de cada procedimento para a lista VIP e para a base de pacientes.</p><small>1ª semana de janeiro</small></article>
+<article class="st"><i>3</i><h4>Agenda de pré-mudança</h4><p>As vagas de cada procedimento são o estoque. Acabou o item, fecha a vaga.</p><small>Janeiro até a mudança</small></article>
+<article class="st hot"><i>4</i><h4>Evento na casa nova</h4><p>Inauguração com os pacientes da lista, gravada para os vídeos 07 e 08 e para o YouTube.</p><small>Data da mudança</small></article>
 </div>
 
 <p class="sub-h">Como medimos</p>
 <div class="meas">
-<div class="m"><b>Leads por procedimento</b><span>Cada anúncio com sua etiqueta no WhatsApp.</span></div>
-<div class="m"><b>Avaliações</b><span>Agendadas e comparecidas, por procedimento.</span></div>
-<div class="m"><b>Fechamentos</b><span>Quantos viraram tratamento iniciado antes da mudança.</span></div>
+<div class="m"><b>Lista VIP</b><span>Quantas pessoas pediram o convite pelos Stories.</span></div>
+<div class="m"><b>Respostas</b><span>Quem respondeu a mensagem de cada procedimento.</span></div>
+<div class="m"><b>Avaliações e fechamentos</b><span>Por procedimento, antes da mudança.</span></div>
 <div class="m"><b>Giro de estoque</b><span>Unidades usadas sobre o estoque disponível de cada item.</span></div>
 </div>
 </div>
@@ -397,47 +520,49 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 <div class="wrap">
 <div class="head">
 <p class="eyebrow"><b>03</b>YouTube</p>
-<h2>O canal que <span class="o">a concorrência não tem</span></h2>
-<p class="lead">No Diagnóstico de Pontos o YouTube está em <strong>0 de 10</strong>. Levar a 6 vale <strong>+R$ 19,3K</strong> no modelo do diagnóstico. E a concorrência local não está lá: quem chegar primeiro ocupa a busca da região.</p>
+<h2>O canal estreia com <span class="o">o tour da casa nova</span></h2>
+<p class="lead">No Diagnóstico de Pontos o YouTube está em <strong>0 de 10</strong>, e levar a 6 vale <strong>+R$ 19,3K</strong> no modelo do diagnóstico. A concorrência local não está lá. O primeiro vídeo do canal é um só: <strong>um tour longo pelo espaço novo</strong>.</p>
 </div>
 <div class="meas">
-<div class="m"><b>É busca</b><span>Implante, protocolo e lentes são decisões caras. A pessoa pesquisa antes de agendar.</span></div>
-<div class="m"><b>Dura anos</b><span>Um Reel some em dias. Um vídeo que responde dúvida continua vendendo.</span></div>
-<div class="m"><b>Ticket alto</b><span>Vídeo longo responde as objeções antes da avaliação. O SDR recebe o lead mais pronto.</span></div>
-<div class="m"><b>Sozinho na região</b><span>Títulos com “Vargem Grande do Sul” chegam primeiro, sem concorrente local disputando.</span></div>
+<div class="m"><b>Endereço novo</b><span>Quem pesquisar a clínica vê o lugar novo antes de ir pela primeira vez.</span></div>
+<div class="m"><b>Dura anos</b><span>Um Reel some em dias. O tour continua apresentando a clínica a quem pesquisa.</span></div>
+<div class="m"><b>Um link para tudo</b><span>No Google Meu Negócio, no WhatsApp e na bio do Instagram.</span></div>
+<div class="m"><b>Sozinho na região</b><span>Sem concorrente local no YouTube, quem busca pela clínica encontra a Fiorini primeiro.</span></div>
 </div>
 
-<p class="sub-h">Um canal, duas séries</p>
-<div class="duo">
-<article class="lc">
-<div class="lc-h"><h3>Série Reabilitação</h3><span>Implantes, protocolo, sedação</span></div>
-<p class="lc-s"><b>Primeiros vídeos:</b> os tratamentos de maior valor</p>
-<div class="row th"><span>Vídeo</span><span class="fmt">Formato</span></div>
-<div class="row"><p><strong>Implante dói?</strong><em>Como é o dia da cirurgia</em></p><p class="fmt">Longo · 8 min</p></div>
-<div class="row"><p><strong>Protocolo: do planejamento aos dentes fixos</strong><em>Etapa por etapa</em></p><p class="fmt">Longo · 10 min</p></div>
-<div class="row"><p><strong>Dentadura ou protocolo?</strong><em>O que muda no dia a dia</em></p><p class="fmt">Longo · 6 min</p></div>
-<div class="row"><p><strong>Sedação consciente</strong><em>Para quem tem medo de dentista</em></p><p class="fmt">Longo · 6 min</p></div>
-<div class="row"><p><strong>Roteiros 01, 06 e 07</strong><em>Cortes dos Reels de dezembro</em></p><p class="fmt">Shorts</p></div>
+<p class="sub-h">O vídeo de estreia</p>
+<div class="yt">
+<article class="fc">
+<p class="fc-k">Vídeo longo · 8 a 10 min</p>
+<h3>“Conheça a casa nova da Fiorini: tour completo”</h3>
+<p>A dentista conduz, como se recebesse a pessoa na porta, e percorre o espaço na ordem em que o paciente vive a consulta. <strong>Nada de preço, promoção ou procedimento à venda:</strong> é uma visita guiada.</p>
+<div class="fc-f">
+<div><b>Título</b>Conheça a nova Fiorini Odonto &amp; Estética | Tour pelo novo espaço em Vargem Grande do Sul</div>
+<div><b>Capa</b>A dentista na porta nova, sorrindo, com o texto “Casa nova”</div>
+<div><b>Descrição</b>Endereço novo, link de rota no mapa, WhatsApp, horário de atendimento e os capítulos</div>
+<div><b>Gravação</b>Com o espaço pronto, antes da inauguração. Um período, estabilizador e microfone de lapela</div>
+</div>
 </article>
 <article class="lc">
-<div class="lc-h or"><h3>Série Estética</h3><span>Lentes, clareamento, alinhadores</span></div>
-<p class="lc-s"><b>Primeiros vídeos:</b> as dúvidas que a equipe mais ouve no WhatsApp</p>
-<div class="row th"><span>Vídeo</span><span class="fmt">Formato</span></div>
-<div class="row"><p><strong>Lente de contato dental estraga o dente?</strong><em>Tudo sobre o desgaste</em></p><p class="fmt">Longo · 8 min</p></div>
-<div class="row"><p><strong>Lente em porcelana ou faceta em resina?</strong><em>Como escolher</em></p><p class="fmt">Longo · 6 min</p></div>
-<div class="row"><p><strong>Clareamento: consultório ou caseiro?</strong><em>Tempo e cuidados de cada um</em></p><p class="fmt">Longo · 6 min</p></div>
-<div class="row"><p><strong>Invisalign ou aparelho fixo?</strong><em>Para quem serve cada um</em></p><p class="fmt">Longo · 6 min</p></div>
-<div class="row"><p><strong>Roteiros 02, 03 e 04</strong><em>Cortes dos Reels de dezembro</em></p><p class="fmt">Shorts</p></div>
+<div class="lc-h"><h3>Roteiro por capítulo</h3><span>Viram os capítulos do YouTube</span></div>
+<div class="ch"><b>00:00</b><div><strong>Abertura na porta</strong><p>A dentista recebe quem assiste e diz por que a clínica mudou.</p><p><q>Bem-vindo à casa nova da Fiorini. Hoje eu te mostro cada canto.</q></p></div></div>
+<div class="ch"><b>00:40</b><div><strong>Como chegar</strong><p>A rua, a fachada, onde estacionar e o acesso. Mapa na tela.</p></div></div>
+<div class="ch"><b>01:30</b><div><strong>A recepção</strong><p>Onde o paciente é recebido e espera. Conforto e atendimento.</p></div></div>
+<div class="ch"><b>03:00</b><div><strong>Os consultórios</strong><p>Cada sala e para que ela serve, mostrada com calma.</p></div></div>
+<div class="ch"><b>05:00</b><div><strong>A estrutura</strong><p>Os equipamentos e espaços que a casa nova ganhou.</p></div></div>
+<div class="ch"><b>06:30</b><div><strong>Biossegurança</strong><p>O caminho do instrumental, da esterilização até a cadeira.</p></div></div>
+<div class="ch"><b>07:30</b><div><strong>A equipe</strong><p>Cada pessoa se apresenta em uma frase, no lugar onde trabalha.</p></div></div>
+<div class="ch"><b>08:30</b><div><strong>Encerramento</strong><p>Convite para conhecer pessoalmente. Endereço e WhatsApp na descrição.</p></div></div>
 </article>
 </div>
-<p class="fine">Um canal só, “Fiorini Odonto &amp; Estética”, com uma playlist por série: a audiência e a autoridade somam num lugar, e quem chega pesquisando implante descobre as lentes e o clareamento.</p>
+<p class="fine">Os tempos são uma referência: o tamanho de cada capítulo acompanha o que o espaço novo tiver para mostrar.</p>
 
 <p class="sub-h">Como o canal nasce</p>
 <div class="four">
-<article class="st"><i>1</i><h4>Criar o canal</h4><p>Nome, capa, descrição já com o endereço novo, link do WhatsApp e do Google Meu Negócio.</p><small>Dezembro</small></article>
-<article class="st"><i>2</i><h4>Shorts</h4><p>Os 8 roteiros de dezembro sobem como Shorts. O canal estreia com conteúdo, sem gravação extra.</p><small>Dezembro</small></article>
-<article class="st"><i>3</i><h4>Vídeo longo</h4><p>Um por semana. Uma manhã de gravação por mês rende os 4 vídeos do mês.</p><small>A partir de janeiro</small></article>
-<article class="st hot"><i>4</i><h4>Anúncio</h4><p>Os vídeos que mais performam viram anúncio no YouTube via Google Ads, outra frente hoje em 0.</p><small>Fevereiro</small></article>
+<article class="st"><i>1</i><h4>Criar o canal</h4><p>Nome, foto, capa e descrição já com o endereço novo e o link do WhatsApp.</p><small>Dezembro</small></article>
+<article class="st"><i>2</i><h4>Gravar o tour</h4><p>Com o espaço pronto e antes da inauguração, para a estreia sair junto com a casa nova.</p><small>Semana da mudança</small></article>
+<article class="st"><i>3</i><h4>Publicar e conectar</h4><p>Google Meu Negócio com o endereço novo e o vídeo, link na bio e nos Stories.</p><small>Primeira semana na casa nova</small></article>
+<article class="st hot"><i>4</i><h4>Cortes</h4><p>Um Short por ambiente do tour. O vídeo 08 é o trailer que leva para o vídeo longo.</p><small>Janeiro</small></article>
 </div>
 </div>
 </section>
@@ -449,19 +574,282 @@ h2{font-size:clamp(28px,3.4vw,42px);font-weight:800;color:var(--navy);margin-top
 <h2>Para sair daqui andando, <span class="o">seis definições</span></h2>
 </div>
 <div class="nxs">
-<article class="nx"><p class="nx-k">Dezembro</p><h4>Aprovar os 8 roteiros</h4><p>E marcar as duas manhãs de gravação: semana 1 e semana 3.</p></article>
-<article class="nx"><p class="nx-k">Janeiro</p><h4>Data da mudança e endereço novo</h4><p>É a data-chave da campanha, do evento e da descrição do canal.</p></article>
+<article class="nx"><p class="nx-k">Transição</p><h4>Aprovar os 8 vídeos</h4><p>E marcar as gravações: vídeos 01 e 03 no endereço atual, vídeo 02 no espaço novo, vídeo 04 antes do Natal.</p></article>
+<article class="nx"><p class="nx-k">Transição</p><h4>Data da mudança e endereço novo</h4><p>Com como chegar e onde estacionar. Sem isso o vídeo 03 não sai.</p></article>
 <article class="nx"><p class="nx-k">Janeiro</p><h4>Lista de estoque</h4><p>Item, quantidade e validade. É o que define as vagas de cada procedimento.</p></article>
-<article class="nx"><p class="nx-k">Janeiro</p><h4>A condição de cada procedimento</h4><p>A clínica escolhe a oportunidade; a gente comunica, sem preço no anúncio.</p></article>
-<article class="nx"><p class="nx-k">YouTube</p><h4>Sinal verde para o canal</h4><p>E quais dentistas aparecem nos vídeos de cada série.</p></article>
+<article class="nx"><p class="nx-k">Janeiro</p><h4>A condição de cada procedimento</h4><p>A clínica escolhe a oportunidade; o SDR leva na conversa, nunca em vídeo ou anúncio.</p></article>
+<article class="nx"><p class="nx-k">YouTube</p><h4>Data de gravação do tour</h4><p>Com o espaço pronto. E quem conduz o vídeo.</p></article>
 <article class="nx"><p class="nx-k">Evento</p><h4>Inauguração da casa nova</h4><p>Data, quantos convidados e o que acontece no dia. Grupo Opera cuida da cobertura.</p></article>
 </div>
 </div>
 </section>
 </main>
 
+<main id="roteiros-da-dra" hidden>
+<section class="hero dra-hero">
+<div class="wrap">
+<p class="kicker">Roteiros da Dra. · Campanha oficial de lançamento · Janeiro de 2027</p>
+<h1>A beleza está nos detalhes. <span class="s">O cuidado está em cada escolha.</span></h1>
+<p class="sub"><strong>Direção criativa:</strong> posicionamento premium, alto padrão e sofisticação.</p>
+<p class="sub">A Fiorini não deve parecer apenas uma clínica bonita que está inaugurando. Ela precisa chegar ao mercado com a percepção de uma marca desejada, exclusiva, segura e com identidade própria.</p>
+<ol class="seq">
+<li><b>03/01</b><span>Vídeo 01 · O mistério</span><em>Primeiro impacto</em></li>
+<li><b>05/01</b><span>Vídeo 02 · A essência</span><em>Conexão</em></li>
+<li><b>06/01</b><span>Vídeo 03 · O universo Fiorini</span><em>Desejo</em></li>
+<li><b>08/01</b><span>Vídeo 04 · A excelência</span><em>Confiança</em></li>
+<li class="on"><b>09/01</b><span>Vídeo 05 · O grande dia</span><em>Inauguração</em></li>
+</ol>
+</div>
+</section>
+
+<section class="sec">
+<div class="wrap">
+<div class="head">
+<p class="eyebrow">A linha da campanha</p>
+<h2>Experiência, excelência e <span class="o">confiança</span></h2>
+<p class="lead">A comunicação não será apelativa, não utilizará promoções como argumento principal e não ficará insistindo em procedimentos. O foco será experiência, excelência profissional, individualidade, beleza e confiança.</p>
+</div>
+
+<p class="sub-h">1. Direção criativa da marca</p>
+<div class="dir">
+<article class="box">
+<h3>Personalidade</h3>
+<p class="pt">Elegante, contemporânea, segura, acolhedora e sofisticada.</p>
+<h3>Tom de voz</h3>
+<ul>
+<li>Frases curtas e marcantes.</li>
+<li>Linguagem refinada, mas natural.</li>
+<li>Poucos adjetivos e nenhuma promessa exagerada.</li>
+<li>Comunicação que transmite confiança sem precisar dizer que é a melhor.</li>
+</ul>
+</article>
+<article class="box">
+<h3>Direção visual</h3>
+<div class="dv"><b>Cores</b><p>Off-white, areia, nude, champagne e detalhes dourados discretos.</p>
+<div class="sw" aria-hidden="true"><i style="background:#F6F2EA"></i><i style="background:#DCCBB0"></i><i style="background:#D9B8A3"></i><i style="background:#E8D6B0"></i><i style="background:#B99556"></i></div></div>
+<div class="dv"><b>Tipografia</b><p>Serifada elegante nos títulos e fonte limpa e contemporânea nos textos.</p></div>
+<div class="dv"><b>Fotografia</b><p>Luz suave, enquadramentos fechados, movimentos lentos e retratos naturais.</p></div>
+<div class="dv"><b>Cenografia</b><p>Ambientes organizados, flores naturais, materiais nobres e poucos elementos em cena.</p></div>
+<div class="dv"><b>Trilha sonora</b><p>Instrumental contemporâneo, piano delicado, ambient e sonoridades cinematográficas.</p></div>
+<div class="dv"><b>Formato</b><p>Vídeos verticais 9:16, com versões para Reels, Stories e anúncios.</p></div>
+</article>
+</div>
+
+<p class="sub-h">2. Os cinco roteiros finais</p>
+<div class="films">
+
+<article class="film">
+<div class="film-h"><h3>Vídeo 01 — O mistério</h3><span>03/01/2027</span></div>
+<div class="film-b">
+<div>
+<p class="meta">Teaser | 15–20 segundos | Sem revelar toda a clínica</p>
+<p class="lab">Conceito</p><p class="cc">Algumas experiências merecem ser descobertas.</p>
+<p class="lab">Cenas</p>
+<ol class="cenas">
+<li>Close na textura de uma parede, iluminação e detalhes arquitetônicos.</li>
+<li>Mãos ajustando um objeto decorativo.</li>
+<li>Uma profissional caminhando pelo corredor, sem mostrar seu rosto completamente.</li>
+<li>Close na maçaneta de uma porta.</li>
+<li>Logo da Fiorini.</li>
+</ol>
+</div>
+<div>
+<div class="voz"><p class="lab">Texto / narração</p>
+<p>“Toda grande experiência começa com uma escolha.”</p>
+<p>“A escolha de fazer diferente. De olhar para cada detalhe. De valorizar o cuidado em sua essência.”</p>
+<p>“Uma nova forma de cuidar de você está chegando.”</p>
+<p>“Fiorini. Em breve.”</p></div>
+<p class="tf"><b>Texto final</b>A beleza está nos detalhes. Em breve.</p>
+</div>
+</div>
+</article>
+
+<article class="film">
+<div class="film-h"><h3>Vídeo 02 — A essência</h3><span>05/01/2027</span></div>
+<div class="film-b">
+<div>
+<p class="meta">Filme institucional | 40–50 segundos | Protagonismo da proprietária</p>
+<p class="lab">Conceito</p><p class="cc">Uma marca nasce de um propósito.</p>
+<p class="lab">Cenas</p>
+<ol class="cenas">
+<li>Proprietária entrando na clínica.</li>
+<li>Ela observando os ambientes.</li>
+<li>Detalhes da preparação.</li>
+<li>Retrato da proprietária falando diretamente com a câmera.</li>
+</ol>
+</div>
+<div>
+<div class="voz"><p class="lab">Texto / narração</p>
+<p>“A Fiorini nasceu de um desejo muito especial: criar um espaço onde o cuidado fosse percebido em cada detalhe.”</p>
+<p>“Um lugar que unisse odontologia, estética, conhecimento e sensibilidade.”</p>
+<p>“Acreditamos que cada pessoa é única e merece ser recebida com atenção, respeito e um olhar individualizado.”</p>
+<p>“Por isso, cada escolha, cada ambiente e cada detalhe foram pensados para proporcionar uma experiência que vai além do atendimento.”</p>
+<p>“A Fiorini é a realização de um propósito. E estamos muito felizes em compartilhar esse momento com vocês.”</p></div>
+<p class="tf"><b>Texto final</b>Fiorini Odonto &amp; Estética. Uma nova experiência de cuidado.</p>
+</div>
+</div>
+</article>
+
+<article class="film">
+<div class="film-h"><h3>Vídeo 03 — O universo Fiorini</h3><span>06/01/2027</span></div>
+<div class="film-b">
+<div>
+<p class="meta">Filme de revelação | 30–40 segundos | Apresentação da estrutura</p>
+<p class="lab">Conceito</p><p class="cc">Um espaço onde cada detalhe foi pensado para você.</p>
+<p class="lab">Cenas</p>
+<ol class="cenas">
+<li>Fachada e identificação visual.</li>
+<li>Porta abrindo e câmera entrando.</li>
+<li>Recepção em plano aberto.</li>
+<li>Consultórios.</li>
+<li>Equipamentos e detalhes de acabamento.</li>
+<li>Profissionais em seus ambientes.</li>
+<li>Plano final da clínica.</li>
+</ol>
+</div>
+<div>
+<div class="voz"><p class="lab">Texto / narração</p>
+<p>“Sofisticação não está apenas naquilo que se vê. Está naquilo que se sente.”</p>
+<p>“Na escolha de cada detalhe. No conforto de cada ambiente. Na atenção dedicada a cada pessoa.”</p>
+<p>“Apresentamos a Fiorini Odonto &amp; Estética.”</p>
+<p>“Um espaço concebido para unir cuidado, conhecimento e uma experiência especial.”</p>
+<p>“Um novo endereço para quem valoriza cuidar de si.”</p></div>
+<p class="tf"><b>Texto final</b>Conheça a Fiorini. Em breve, de portas abertas.</p>
+</div>
+</div>
+</article>
+
+<article class="film">
+<div class="film-h"><h3>Vídeo 04 — A excelência</h3><span>08/01/2027</span></div>
+<div class="film-b">
+<div>
+<p class="meta">Filme de autoridade | 40–50 segundos | Proprietária e profissionais</p>
+<p class="lab">Conceito</p><p class="cc">A confiança está em quem cuida.</p>
+<p class="lab">Cenas</p>
+<ol class="cenas">
+<li>Proprietária apresentando a equipe.</li>
+<li>Retratos individuais dos profissionais.</li>
+<li>Cada profissional em seu ambiente de trabalho.</li>
+<li>Detalhes de preparação dos consultórios.</li>
+<li>Equipe reunida.</li>
+</ol>
+</div>
+<div>
+<div class="voz"><p class="lab">Texto / narração</p>
+<p>“Uma experiência de excelência começa pelas pessoas.”</p>
+<p>“Por trás da Fiorini, existe uma equipe de profissionais que compartilha o compromisso com o conhecimento, a responsabilidade e o cuidado individualizado.”</p></div>
+<div class="voz"><p class="lab">Cortes com os profissionais</p><p>“Cuidado começa com escuta.”</p><p>“Excelência está nos detalhes.”</p><p>“Cada pessoa merece um olhar individualizado.”</p></div>
+<div class="voz"><p class="lab">Encerramento da proprietária</p><p>“Estamos prontos para receber você. Amanhã, nossas portas se abrem para uma nova história.”</p></div>
+<p class="tf"><b>Texto final</b>Amanhã. 09 de janeiro de 2027.</p>
+</div>
+</div>
+</article>
+
+<article class="film">
+<div class="film-h on"><h3>Vídeo 05 — O grande dia</h3><span>09/01/2027</span></div>
+<div class="film-b">
+<div>
+<p class="meta">Filme de inauguração | 30–40 segundos | Convite e celebração</p>
+<p class="lab">Conceito</p><p class="cc">Hoje começa uma nova história.</p>
+<p class="lab">Cenas</p>
+<ol class="cenas">
+<li>Fachada da clínica.</li>
+<li>Proprietária abrindo as portas.</li>
+<li>Equipe recebendo os primeiros convidados.</li>
+<li>Detalhes da recepção e dos ambientes.</li>
+<li>Sorrisos, abraços e registros espontâneos.</li>
+<li>Proprietária ao lado da equipe.</li>
+</ol>
+</div>
+<div>
+<div class="voz"><p class="lab">Texto / narração</p>
+<p>“Hoje é um dia muito especial para nós.”</p>
+<p>“Depois de tantos sonhos, planejamento e dedicação, chegou o momento de apresentar a Fiorini Odonto &amp; Estética.”</p>
+<p>“Criamos esse espaço com muito carinho, pensando em cada detalhe e, principalmente, nas pessoas que farão parte dessa história.”</p>
+<p>“Sejam muito bem-vindos à Fiorini. Será um prazer receber vocês.”</p></div>
+<p class="tf"><b>Texto final</b>FIORINI ODONTO &amp; ESTÉTICA — A beleza está nos detalhes. O cuidado está em cada escolha.<br>Inauguração | 09.01.2027 | [Endereço e contato para agendamentos]</p>
+</div>
+</div>
+</article>
+</div>
+
+<p class="sub-h">3. Orientações de gravação para a equipe audiovisual</p>
+<p class="lead" style="margin:-4px 0 16px">Para que os vídeos tenham aparência de campanha de marca premium, a recomendação é realizar uma única diária de gravação, captando material suficiente para os cinco filmes.</p>
+<div class="scroll">
+<table class="tb">
+<thead><tr><th>Elemento</th><th>Direção</th></tr></thead>
+<tbody>
+<tr><td>Câmera</td><td>4K, preferencialmente 24 fps nos planos cinematográficos</td></tr>
+<tr><td>Movimentos</td><td>Travellings lentos, aproximações e planos estáveis</td></tr>
+<tr><td>Iluminação</td><td>Luz natural difusa e luz complementar suave</td></tr>
+<tr><td>Figurino</td><td>Alfaiataria, branco, bege, nude e tons neutros</td></tr>
+<tr><td>Proprietária</td><td>Aparência elegante, postura segura e fala natural</td></tr>
+<tr><td>Profissionais</td><td>Jalecos bem apresentados e ambiente organizado</td></tr>
+<tr><td>Edição</td><td>Cortes delicados, transições discretas e color grading quente</td></tr>
+</tbody>
+</table>
+</div>
+<p class="read"><b>Orientação de interpretação</b>Não pedir que a proprietária decore os textos palavra por palavra. Gravar as falas em blocos, com direção de interpretação, para que ela transmita verdade e segurança.</p>
+
+<p class="sub-h">4. Cronograma estratégico até a inauguração</p>
+<ol class="crono">
+<li><b>03/01</b><div><strong>Primeiro impacto</strong><p>Publicação do teaser. Iniciar a contagem regressiva.</p></div></li>
+<li><b>04/01</b><div><strong>Bastidores</strong><p>Stories com detalhes da preparação, sem revelar tudo.</p></div></li>
+<li><b>05/01</b><div><strong>Conexão</strong><p>Apresentação da proprietária e do propósito.</p></div></li>
+<li><b>06/01</b><div><strong>Desejo</strong><p>Revelação cinematográfica da clínica.</p></div></li>
+<li><b>07/01</b><div><strong>Relacionamento</strong><p>Stories com apresentação dos profissionais e detalhes da estrutura.</p></div></li>
+<li><b>08/01</b><div><strong>Confiança</strong><p>Apresentação da equipe e convite para o dia seguinte.</p></div></li>
+<li class="on"><b>09/01</b><div><strong>Inauguração</strong><p>Publicação do filme oficial, cobertura em Stories e registros do evento.</p></div></li>
+</ol>
+
+<p class="sub-h">5. O que vai diferenciar a Fiorini das outras clínicas</p>
+<p class="lead" style="margin:-4px 0 16px">A recomendação de branding é não utilizar a palavra “luxo” o tempo inteiro. Uma marca sofisticada não precisa anunciar que é sofisticada. Ela demonstra isso na maneira como se apresenta.</p>
+<div class="pil">
+<article class="nx"><p class="nx-k">Pilar 1</p><h4>Sofisticação percebida</h4><p>A estética visual, a linguagem e a experiência devem transmitir qualidade sem exageros.</p></article>
+<article class="nx"><p class="nx-k">Pilar 2</p><h4>Autoridade humanizada</h4><p>A proprietária e os profissionais serão os rostos da confiança e do conhecimento.</p></article>
+<article class="nx"><p class="nx-k">Pilar 3</p><h4>Experiência exclusiva</h4><p>Cada ponto de contato deve reforçar a sensação de acolhimento, atenção e cuidado individualizado.</p></article>
+</div>
+
+
+<p class="sub-h">6. Recomendação final</p>
+<div class="prose">
+<p>A inauguração da Fiorini deve ser o início de uma construção de marca, e não uma campanha que termina no dia 9 de janeiro.</p>
+<p>O público precisa continuar reconhecendo a mesma identidade nos próximos meses. Os vídeos de inauguração devem estabelecer um padrão visual e verbal que será mantido nos conteúdos de apresentação de procedimentos, profissionais, experiências e relacionamento.</p>
+<p class="sig"><b>FIORINI</b>A beleza está nos detalhes.<br>O cuidado está em cada escolha.<small>ODONTO &amp; ESTÉTICA</small></p>
+</div>
+<p class="read"><b>Observação</b>Observação sobre publicidade profissional: antes da publicação, validar as peças com o responsável técnico e as regras vigentes do CFO/CRO para odontologia e dos respectivos conselhos para outras especialidades. Autorizar o uso de imagem de todos os participantes e evitar promessas de resultados ou garantias.</p>
+
+<aside class="nota">
+<p class="fc-k">Nota Grupo Opera · Como encaixa com a proposta</p>
+<ul>
+<li><strong>Dezembro:</strong> os vídeos de transição 01 a 06 contam a mudança e se despedem do endereço atual.</li>
+<li><strong>03 a 09/01:</strong> os cinco filmes da Dra. lançam a casa nova, até a inauguração no dia 09.</li>
+<li><strong>Depois do dia 09:</strong> o tour longo estreia o canal no YouTube.</li>
+<li><strong>Para alinhar:</strong> os nossos vídeos 07 (Dia 1) e 08 (tour de 60 segundos) caem no mesmo momento dos filmes 03 e 05 da Dra. A sugestão é manter os filmes dela nessas datas e levar os nossos 07 e 08 para os Stories ou para depois da inauguração.</li>
+<li><strong>Uma campanha só:</strong> os vídeos de dezembro podem seguir a direção visual dela (luz suave, tons neutros, piano), para a série inteira parecer uma campanha só.</li>
+</ul>
+</aside>
+</div>
+</section>
+</main>
+
 <footer class="foot">
-<div class="wrap"><span class="gp">Grupo Opera<span class="d">.</span></span><span>Fiorini Odonto &amp; Estética · Roteiros de dezembro e campanha de janeiro · Dezembro 2026</span></div>
+<div class="wrap"><span class="gp">Grupo Opera<span class="d">.</span></span><span>Fiorini Odonto &amp; Estética · Transição para a casa nova e campanha de janeiro · Dezembro 2026</span></div>
 </footer>
+<script>
+{
+const P=document.getElementById('topo'),D=document.getElementById('roteiros-da-dra');
+const tabs=[...document.querySelectorAll('.tabs a')];
+function route(){
+  const dra=location.hash==='#roteiros-da-dra';
+  P.hidden=dra;D.hidden=!dra;document.body.classList.toggle('dra',dra);
+  tabs.forEach(a=>{if((a.dataset.tab==='d')===dra)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(dra||location.hash==='#topo'||!location.hash){window.scrollTo(0,0)}
+  else{const el=document.getElementById(location.hash.slice(1));if(el)el.scrollIntoView()}
+}
+window.addEventListener('hashchange',route);
+route();
+}
+</script>
 </body>
 </html>
