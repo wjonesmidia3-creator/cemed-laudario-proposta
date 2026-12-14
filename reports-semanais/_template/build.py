@@ -219,6 +219,9 @@ def build_metrics(data):
             M["google.conversions"] = Metric("Conversões", conv_c, conv_p, "dec" if (conv_c or 0) % 1 or (conv_p or 0) % 1 else "num", "up")
             M["google.cpa"] = Metric("Custo por conversão", ratio(cost_c, conv_c), ratio(cost_p, conv_p), "brl", "down")
             g += ["google.conversions", "google.cpa"]
+        for j, x in enumerate(gads[0].get("extra") or []):
+            M[f"google.x{j}"] = Metric(x["label_pt"], x.get("cur"), x.get("prev"), x.get("fmt", "num"), x.get("good", "up"))
+            g.append(f"google.x{j}")
         groups.append(("Google Ads" + (f" ({len(gads)} contas)" if len(gads) > 1 else ""), g))
 
     # ---------------- Pixel de reservas (eventos do site atribuídos aos anúncios da Meta)
@@ -607,6 +610,13 @@ def build_client(week_dir: Path, slug: str, env):
     kpis = [kpi_from_spec(k, M) for k in nar["kpis"]]
 
     # tabela comparativa
+    if nar.get("group_first"):  # ex.: "Google" primeiro quando o foco do cliente é Google
+        groups.sort(key=lambda gk: 0 if gk[0].startswith(nar["group_first"]) else 1)
+    if nar.get("table_exclude"):
+        groups = [(t, [k for k in ks if k not in nar["table_exclude"]]) for t, ks in groups]
+        groups = [(t, ks) for t, ks in groups if ks]
+    if nar.get("group_titles"):
+        groups = [(next((v for k2, v in nar["group_titles"].items() if t.startswith(k2)), t), ks) for t, ks in groups]
     key_rows = set(nar.get("key_rows", []))
     table = []
     for title, keys in groups:
@@ -625,8 +635,22 @@ def build_client(week_dir: Path, slug: str, env):
     elif nar.get("footnote1"):
         cmp_block["note"] = nar["footnote1"]
 
+    for xb in nar.get("extra_blocks", []):
+        if xb["type"] == "section":
+            blocks.append({"type": "section", "h": 132, "num": xb.get("num", ""), "eyebrow": xb.get("eyebrow", ""),
+                           "title": xb.get("title", ""), "intro": xb.get("intro", "")})
+        elif xb["type"] == "table":
+            tb = data["tables"][xb["table"]]
+            blocks.append({"type": "table", "h": 90 + 36 * len(tb["rows"]), "t": tb})
+        elif xb["type"] == "subhead":
+            blocks.append({"type": "subhead", "h": 60, "title": xb["title"], "text": xb.get("text", "")})
+        elif xb["type"] == "kpis":
+            blocks.append({"type": "kpis", "h": 150, "kpis": [kpi_from_spec(k, M) for k in xb["kpis"]]})
+        elif xb["type"] == "chart" and chart:
+            pass
     s2_has = campaigns or content
-    blocks.append({"type": "section", "h": 132, "num": "02", "eyebrow": nar.get("s2_eyebrow", "CAMPANHAS E CONTEÚDO"),
+    if not nar.get("skip_s2"):
+      blocks.append({"type": "section", "h": 132, "num": "02", "eyebrow": nar.get("s2_eyebrow", "CAMPANHAS E CONTEÚDO"),
                    "title": nar.get("s2_title", "O que *puxou* a semana"), "intro": nar.get("s2_intro", "")})
     if campaigns:
         blocks.append({"type": "campaigns", "h": 96 + 38 * len(campaigns["rows"]) + (26 if campaigns["hidden"] else 0), "c": campaigns})

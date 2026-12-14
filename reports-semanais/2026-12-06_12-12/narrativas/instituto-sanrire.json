@@ -1,36 +1,55 @@
 {
   "client_short": "Instituto Sanrire",
   "hide_other": ["youtube"],
+  "hide_campaigns": true,
+  "group_first": "Google",
+  "group_titles": {"Anúncios · Meta Ads": "Meta Ads · visão geral"},
+  "table_exclude": ["meta.link_clicks", "meta.cpc", "meta.reach", "meta.impressions"],
   "headline_1": "Semana *mais fraca* no Google.",
-  "headline_2": "Oro-facial reagiu na Meta.",
-  "intro": "Resumo da semana de **06 a 12/12** do Instituto Sanrire em **Meta Ads e Google Ads**, comparando com a semana anterior (29/11 a 05/12).",
+  "headline_2": "Mas dezembro segue à frente de novembro.",
+  "intro": "Análise do **Google Ads** do Instituto Sanrire na semana de **06 a 12/12**, comparando com a semana anterior (29/11 a 05/12), com resumo do mês e visão geral da **Meta**.",
   "highlight": {
-    "number": "14",
-    "label": "CONVERSAS",
-    "title": "*Estética Oro-facial* trouxe *14 das 17 conversas* da Meta.",
-    "text": "Na semana anterior, foram 9. O custo por conversa da campanha caiu para R$ 99,95 (era R$ 155,51), enquanto Facetas ficou com 3 conversas."
+    "number": "19",
+    "label": "CONTATOS",
+    "title": "*19 contatos pelo WhatsApp* em dezembro, contra 9 no mesmo período de novembro.",
+    "text": "No mês (01 a 12/12), o Google Ads gastou 8% menos e trouxe mais que o dobro de contatos. Na semana, foram 8 contatos, contra 14 na anterior."
   },
   "strip": [
-    {"value": "47", "desc": "resultados pagos: 18 na Meta e 29 no Google (antes: 55)"},
-    {"key": "google.conversions", "desc": "conversões no Google Ads (antes: 37)"},
-    {"key": "google.cpa", "desc": "custo por conversão no Google (antes: R$ 43,22)"},
-    {"value": "R$ 99,95", "desc": "custo por conversa em Oro-facial, 36% menor"}
+    {"value": "8", "desc": "contatos pelo WhatsApp no Google na semana (antes: 14)"},
+    {"value": "25 de 29", "desc": "conversões do Google vieram da campanha PMax"},
+    {"value": "R$ 837", "desc": "em campanhas do Google sem conversão na semana"},
+    {"value": "17 conversas", "desc": "na Meta, puxadas por Estética Oro-facial"}
   ],
-  "s1_intro": "Com investimento estável (R$ 3,7 mil em Meta e Google), os resultados pagos caíram de 55 para **47**. O Google Ads teve **29 conversões** (37 na semana anterior), com custo por conversão de **R$ 54,93**. Na Meta, as conversas se mantiveram em 17, agora puxadas por Estética Oro-facial.",
+  "s1_intro": "No Google Ads, a semana teve investimento estável (R$ 1.593) e **29 conversões**, mas só **8 são contatos pelo WhatsApp** (14 na semana anterior); as outras 21 são visitas às páginas de procedimento. Na Meta, foram 17 conversas, no mesmo nível da semana anterior.",
   "kpis": [
-    {"value": "47", "suffix": "/55", "label": "Resultados pagos (Meta + Google): esta semana / anterior", "delta": "▼ 15% vs. semana anterior", "tone": "bad"},
-    {"key": "google.conversions", "suffix": "/37", "label": "Conversões no Google Ads"},
-    {"key": "google.cpa", "label": "Custo por conversão no Google"},
-    {"key": "meta.cpconv", "label": "Custo por conversa na Meta"}
+    {"key": "google.x0", "suffix": "/14", "label": "Contatos pelo WhatsApp (Google): esta semana / anterior"},
+    {"key": "google.conversions", "suffix": "/37", "label": "Conversões no Google (WhatsApp + visitas)"},
+    {"key": "google.x2", "label": "Custo por contato no WhatsApp"},
+    {"key": "google.cost", "label": "Investimento no Google Ads"}
   ],
-  "key_rows": ["google.conversions", "google.cpa", "meta.conversations", "meta.cpconv"],
-  "chart": {"source": "google", "metric": "conversions", "subtitle": "Conversões registradas pelo Google Ads de 29/11 a 12/12"},
-  "footnote1": "Fonte: Reportei (Meta Ads e Google Ads). Custos = investimento ÷ resultado. Fora desta semana: YouTube (dados de 12/12 ainda não chegaram) e as páginas do Facebook, que expiraram no Reportei e precisam ser reconectadas. O Instagram segue desconectado (7.405 seguidores).",
-  "s2_intro": "Duas campanhas na Meta. **Estética Oro-facial** levou 67% da verba e trouxe 14 conversas; **Facetas** trouxe 3.",
-  "leitura": "As duas campanhas inverteram de posição: na semana anterior **Facetas** era a mais eficiente; agora **Estética Oro-facial** converteu melhor (R$ 99,95 contra R$ 224,65 por conversa). No Google, cliques e conversões caíram, e o custo por conversão subiu 27%.",
+  "key_rows": ["google.x0", "google.x2", "google.conversions"],
+  "chart": {"source": "google", "metric": "conversions", "title": "Conversões no Google Ads por dia", "subtitle": "Contatos pelo WhatsApp + visitas às páginas, de 29/11 a 12/12"},
+  "footnote1": "Fonte: Reportei (Google Ads e Meta Ads). No Google, “conversões” somam contatos pelo WhatsApp e visitas às páginas de procedimento. Custos = investimento ÷ resultado. Fora desta semana: YouTube (dados incompletos) e Facebook/Instagram (desconectados no Reportei).",
+  "extra_blocks": [
+    {"type": "section", "num": "02", "eyebrow": "GOOGLE ADS · SEMANA", "title": "Campanhas e *conversões*",
+     "intro": "**PMax** trouxe 25 das 29 conversões com 22% da verba. As campanhas de pesquisa de **Termos Gerais**, **Endodontia**, **Lente de Contato** e **BM**, mais a **Demand Gen**, somaram R$ 837 sem nenhuma conversão."},
+    {"type": "table", "table": "campaigns"},
+    {"type": "table", "table": "procedures"},
+    {"type": "table", "table": "keywords"},
+    {"type": "section", "num": "03", "eyebrow": "RESUMO DO MÊS", "title": "Dezembro *até agora*",
+     "intro": "De **01 a 12/12**, comparado com o mesmo período de novembro (01 a 12/11). O Google gastou **8% menos** e trouxe **58 conversões** (48 em novembro), com os contatos pelo WhatsApp passando de 9 para **19**."},
+    {"type": "kpis", "kpis": [
+      {"value": "19", "suffix": "/9", "label": "Contatos pelo WhatsApp no mês: dezembro / novembro", "delta": "▲ 111% vs. novembro", "tone": "good"},
+      {"value": "R$ 144,68", "label": "Custo por contato no WhatsApp (novembro: R$ 330,51)", "delta": "▼ 56% vs. novembro", "tone": "good"},
+      {"value": "58", "suffix": "/48", "label": "Conversões no mês (WhatsApp + visitas)", "delta": "▲ 21% vs. novembro", "tone": "good"},
+      {"value": "R$ 2.748,88", "label": "Investimento no Google no mês (novembro: R$ 2.974,59)", "delta": "▼ 8% vs. novembro", "tone": "neutral"}
+    ]}
+  ],
+  "skip_s2": true,
+  "leitura": "O resultado do Google está concentrado na **PMax** (R$ 13,94 por conversão). As campanhas de pesquisa têm clique caro (R$ 17 a R$ 18 em Endodontia e Lente de Contato) e quase não convertem. Vale também separar contato real de visita à página: o custo por contato no **WhatsApp** foi de **R$ 199** na semana e de **R$ 145** no acumulado do mês.",
   "proximos": [
-    {"title": "Reconectar o orgânico", "text": "As páginas do Facebook expiraram no Reportei e o Instagram segue desconectado. Reconectar para voltar a medir."},
-    {"title": "Rever Facetas", "text": "3 conversas a R$ 224,65 cada. Trocar o criativo ou levar parte da verba para Oro-facial."},
-    {"title": "Revisar o Google Ads", "text": "Analisar termos e campanhas da semana para voltar ao custo por conversão de cerca de R$ 43."}
+    {"title": "Mais verba na PMax", "text": "Levar parte do orçamento das campanhas de pesquisa sem conversão para a PMax, que converte a R$ 13,94."},
+    {"title": "Revisar a pesquisa", "text": "Rever palavras-chave e lances de Endodontia, Lente de Contato e Termos Gerais, com clique caro e sem conversão."},
+    {"title": "Medir o que importa", "text": "Usar o contato pelo WhatsApp como conversão principal e deixar as visitas às páginas como secundárias."}
   ]
 }

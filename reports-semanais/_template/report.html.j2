@@ -140,6 +140,19 @@
   .camp .cnw { display: flex; align-items: center; gap: 8px; }
   .camp .topb { flex: none; font-style: normal; font-size: 8px; font-weight: 800; letter-spacing: 0.12em; color: #fff; background: var(--orange); border-radius: 4px; padding: 2px 5px; }
   .camp td.o { color: var(--orange); }
+  .tbl-h { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 13px 20px 11px; border-bottom: 1px solid var(--line-2); }
+  .tbl-h b { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 13.5px; color: var(--ink); }
+  .tbl-h span { font-size: 10px; color: var(--muted); text-align: right; }
+  .camp td.m { color: #A3ABBD; }
+  .tbl td, .tbl th { padding-left: 9px; padding-right: 9px; }
+  .tbl td.n { font-size: 11px; }
+  .camp td.r { color: var(--bad); }
+  .camp tr.tot td { background: #F6F8FC; font-weight: 700; }
+  .camp tr.tot td:first-child { color: var(--ink); }
+  .subh { margin: 2px 0 12px; display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .subh b { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 15px; color: var(--ink); }
+  .subh b .accent { color: var(--orange); }
+  .subh span { font-size: 11px; color: var(--muted); }
   .camp .more { padding: 8px 20px 10px; font-size: 10px; color: var(--muted); border-top: 1px solid var(--line-2); }
 
   .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 18px; }
@@ -325,6 +338,30 @@
         </div>
       </div>
       {% endif %}
+    </div>
+
+    {% elif b.type == 'subhead' %}
+    <div class="subh"><b>{{ b.title | markup }}</b>{% if b.text %}<span>{{ b.text | markup }}</span>{% endif %}</div>
+
+    {% elif b.type == 'table' %}
+    <div class="camp tbl">
+      {% if b.t.title %}<div class="tbl-h"><b>{{ b.t.title }}</b>{% if b.t.subtitle %}<span>{{ b.t.subtitle }}</span>{% endif %}</div>{% endif %}
+      <table>
+        {% if b.t.col_widths %}<colgroup>{% for w in b.t.col_widths %}<col style="width: {{ w }}">{% endfor %}</colgroup>
+        {% elif b.t.first_col_width %}<colgroup><col style="width: {{ b.t.first_col_width }}"></colgroup>{% endif %}
+        <thead><tr>{% for c in b.t.columns %}<th>{{ c }}</th>{% endfor %}</tr></thead>
+        <tbody>
+        {% for r in b.t.rows %}
+          <tr{% if r.cls %} class="{{ r.cls }}"{% endif %}>
+            {% for c in r.cells %}
+              {% if loop.first %}<td><span class="cn">{{ c.v if c is mapping else c }}</span></td>
+              {% else %}<td class="n{% if c is mapping and c.cls %} {{ c.cls }}{% endif %}">{{ c.v if c is mapping else c }}</td>{% endif %}
+            {% endfor %}
+          </tr>
+        {% endfor %}
+        </tbody>
+      </table>
+      {% if b.t.note %}<div class="more">{{ b.t.note | markup }}</div>{% endif %}
     </div>
 
     {% elif b.type == 'leitura' %}

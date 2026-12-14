@@ -266,6 +266,25 @@
         "date",
         "clicks",
         "conversions"
+      ],
+      "extra": [
+        {
+          "label_pt": "Contatos pelo WhatsApp",
+          "cur": 8,
+          "prev": 14
+        },
+        {
+          "label_pt": "Visitas às páginas (conversão)",
+          "cur": 21,
+          "prev": 23
+        },
+        {
+          "label_pt": "Custo por contato",
+          "cur": 199.13,
+          "prev": 114.24,
+          "fmt": "brl",
+          "good": "down"
+        }
       ]
     }
   ],
@@ -317,6 +336,421 @@
     "Google Ads: conversões arredondadas para 2 casas (28,9985 e 37,0002); todas as conversões (all_conversions) 89,0 vs 102,0; 7 campanhas nas duas semanas e 12 anúncios vs 11. Custo da semana anterior atualizado pelo Google para R$ 1.599,31 (era R$ 1.599,07 no report passado).",
     "YouTube: na semana atual o Reportei só tem dados de 06/12 a 11/12 (6 de 7 dias; 12/12 ainda sem dados, defasagem do YouTube Analytics), enquanto a semana anterior está completa (7 dias). Média diária de visualizações: 782 (atual) vs 1.031 (anterior). Visualizações diárias da semana atual: 262, 271, 286, 1.129, 1.649 e 1.095 (alta a partir de 09/12).",
     "YouTube: a semana anterior (29/11 a 05/12) agora tem 7.217 visualizações e 2.075 min assistidos, pois os dias 04 e 05/12, que faltavam no report passado, foram preenchidos.",
-    "Instagram instituto.sanrire (integração inativa): o Reportei ainda retornou seguidores atuais 7.405 (7.367 no report passado); novos seguidores da semana não vieram desta vez. Plataforma deixada vazia por falta de alcance/visualizações."
-  ]
+    "Instagram instituto.sanrire (integração inativa): o Reportei ainda retornou seguidores atuais 7.405 (7.367 no report passado); novos seguidores da semana não vieram desta vez. Plataforma deixada vazia por falta de alcance/visualizações.",
+    "Google Ads: detalhamento por campanha, ação de conversão, palavra-chave e dispositivo, e resumo do mês (01–12/12 × 01–12/11), coletados em 14/12."
+  ],
+  "tables": {
+    "campaigns": {
+      "title": "Campanhas do Google Ads na semana",
+      "subtitle": "Ordenadas por investimento · conversões da semana anterior na última coluna",
+      "columns": [
+        "Campanha",
+        "Tipo",
+        "Investimento",
+        "Cliques",
+        "Conversões",
+        "Custo/conv.",
+        "Sem. ant."
+      ],
+      "first_col_width": "33%",
+      "rows": [
+        {
+          "cells": [
+            "IMPLANTE/ PRÓTESE - LP + LIGAÇÃO",
+            "Pesquisa",
+            "R$ 408,10",
+            "41",
+            {
+              "v": "4",
+              "cls": "o"
+            },
+            {
+              "v": "R$ 102,02",
+              "cls": ""
+            },
+            {
+              "v": "6",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "INSTITUTO SANRIRE - LEADS",
+            "PMax",
+            "R$ 348,38",
+            "2.123",
+            {
+              "v": "25",
+              "cls": "o"
+            },
+            {
+              "v": "R$ 13,94",
+              "cls": ""
+            },
+            {
+              "v": "26",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "[TERMOS GERAIS] CLÍNICA ODONTO",
+            "Pesquisa",
+            "R$ 220,64",
+            "53",
+            {
+              "v": "0",
+              "cls": "m"
+            },
+            {
+              "v": "—",
+              "cls": "m"
+            },
+            {
+              "v": "0",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "ENDODONTIA - LP e LIGAÇÃO",
+            "Pesquisa",
+            "R$ 197,97",
+            "11",
+            {
+              "v": "0",
+              "cls": "m"
+            },
+            {
+              "v": "—",
+              "cls": "m"
+            },
+            {
+              "v": "0",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "LENTE DE CONTATO - LP + LIGAÇÃO",
+            "Pesquisa",
+            "R$ 193,00",
+            "11",
+            {
+              "v": "0",
+              "cls": "m"
+            },
+            {
+              "v": "—",
+              "cls": "m"
+            },
+            {
+              "v": "2",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "INSTITUTO SANRIRE - IMPLANTES",
+            "Demand Gen",
+            "R$ 180,35",
+            "2.140",
+            {
+              "v": "0",
+              "cls": "m"
+            },
+            {
+              "v": "—",
+              "cls": "m"
+            },
+            {
+              "v": "3",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "BM | Search | Instituto Sanrire",
+            "Pesquisa",
+            "R$ 44,62",
+            "5",
+            {
+              "v": "0",
+              "cls": "m"
+            },
+            {
+              "v": "—",
+              "cls": "m"
+            },
+            {
+              "v": "0",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cls": "tot",
+          "cells": [
+            "Total",
+            "",
+            "R$ 1.593,06",
+            "4.384",
+            {
+              "v": "29",
+              "cls": "o"
+            },
+            "R$ 54,93",
+            "37"
+          ]
+        }
+      ],
+      "note": "Campanhas sem conversão na semana somaram R$ 836,58 (53% do investimento).",
+      "col_widths": [
+        "30%",
+        "12%",
+        "13%",
+        "9%",
+        "11%",
+        "13%",
+        "12%"
+      ]
+    },
+    "procedures": {
+      "title": "Conversões por procedimento",
+      "subtitle": "Contatos pelo WhatsApp e visitas às páginas · semana e semana anterior",
+      "columns": [
+        "Procedimento",
+        "WhatsApp",
+        "Sem. ant.",
+        "Visitas à página",
+        "Sem. ant."
+      ],
+      "first_col_width": "36%",
+      "rows": [
+        {
+          "cells": [
+            "Implante",
+            {
+              "v": "5",
+              "cls": "o"
+            },
+            {
+              "v": "6",
+              "cls": "m"
+            },
+            "6",
+            {
+              "v": "4",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "Endodontia microscópica",
+            {
+              "v": "2",
+              "cls": "o"
+            },
+            {
+              "v": "2",
+              "cls": "m"
+            },
+            "6",
+            {
+              "v": "4",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "Lentes de contato",
+            {
+              "v": "0",
+              "cls": "m"
+            },
+            {
+              "v": "5",
+              "cls": "m"
+            },
+            "5",
+            {
+              "v": "8",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "Harmonização facial",
+            {
+              "v": "1",
+              "cls": "o"
+            },
+            {
+              "v": "0",
+              "cls": "m"
+            },
+            "3",
+            {
+              "v": "3",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "Sorriso gengival",
+            {
+              "v": "0",
+              "cls": "m"
+            },
+            {
+              "v": "1",
+              "cls": "m"
+            },
+            "1",
+            {
+              "v": "4",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cls": "tot",
+          "cells": [
+            "Total",
+            {
+              "v": "8",
+              "cls": "o"
+            },
+            "14",
+            "21",
+            "23"
+          ]
+        }
+      ],
+      "note": "Das 29 conversões da semana, 8 são contatos pelo WhatsApp e 21 são visitas às páginas de procedimento."
+    },
+    "keywords": {
+      "title": "Palavras-chave com mais investimento",
+      "subtitle": "Top 6 da semana nas campanhas de pesquisa",
+      "columns": [
+        "Palavra-chave",
+        "Cliques",
+        "Investimento",
+        "Custo/clique",
+        "Conversões"
+      ],
+      "first_col_width": "38%",
+      "rows": [
+        {
+          "cells": [
+            "protese dentaria de silicone",
+            "20",
+            "R$ 169,63",
+            "R$ 8,48",
+            {
+              "v": "1",
+              "cls": "o"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "endodontista",
+            "5",
+            "R$ 137,16",
+            "R$ 27,43",
+            {
+              "v": "0",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "implante dental",
+            "10",
+            "R$ 94,35",
+            "R$ 9,43",
+            {
+              "v": "1",
+              "cls": "o"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "clínica odontológica brasília",
+            "16",
+            "R$ 68,51",
+            "R$ 4,28",
+            {
+              "v": "0",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "faceta de porcelana",
+            "4",
+            "R$ 60,78",
+            "R$ 15,20",
+            {
+              "v": "0",
+              "cls": "m"
+            }
+          ]
+        },
+        {
+          "cells": [
+            "clinica de protese dentaria",
+            "4",
+            "R$ 59,52",
+            "R$ 14,88",
+            {
+              "v": "1",
+              "cls": "o"
+            }
+          ]
+        }
+      ],
+      "note": "Por dispositivo: celular ficou com 88% da verba e 28 das 29 conversões; computador gastou R$ 175,76 para 1 conversão."
+    }
+  },
+  "google_month": {
+    "cur_period": [
+      "2026-12-01",
+      "2026-12-12"
+    ],
+    "prev_period": [
+      "2026-11-01",
+      "2026-11-12"
+    ],
+    "cur": {
+      "cost": 2748.879491,
+      "clicks": 8312,
+      "impressions": 330458,
+      "conversions": 58,
+      "whatsapp": 19,
+      "page_views": 39
+    },
+    "prev": {
+      "cost": 2974.589031,
+      "clicks": 8976,
+      "impressions": 338492,
+      "conversions": 48,
+      "whatsapp": 9,
+      "page_views": 39
+    }
+  }
 }
