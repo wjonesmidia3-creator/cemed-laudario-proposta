@@ -1,0 +1,35 @@
+{
+  "client_short": "EGO Odontologia",
+  "hide_data": ["google_ads"],
+  "headline_1": "Semana de *ajuste* nos anúncios.",
+  "headline_2": "Instagram com alcance 58% maior.",
+  "intro": "Resumo da semana de **06 a 12/12** da EGO Odontologia nos **anúncios Meta, Instagram e Facebook**, comparando com a semana anterior (29/11 a 05/12).",
+  "highlight": {
+    "number": "24",
+    "label": "CONVERSAS",
+    "title": "*24 conversas* na semana, contra 44, a *R$ 35,13* cada.",
+    "text": "O investimento subiu 11% (R$ 843), mas as conversas caíram. Implantes segue como a campanha mais eficiente (R$ 20,88 por conversa); Protocolo trouxe 1 conversa com R$ 104,22."
+  },
+  "strip": [
+    {"key": "meta.conversations", "desc": "conversas iniciadas pelos anúncios (semana anterior: 44)"},
+    {"value": "R$ 20,88", "desc": "custo por conversa em Implantes, a melhor campanha"},
+    {"value": "15,5 mil", "desc": "contas alcançadas no Instagram, 58% a mais"},
+    {"value": "101", "desc": "visitas ao perfil do Instagram, 44% a mais"}
+  ],
+  "s1_intro": "Com investimento **11% maior** (R$ 843), os anúncios alcançaram mais pessoas, mas as conversas caíram de 44 para **24** e o custo por conversa dobrou (**R$ 35,13**). No orgânico, a semana foi forte: alcance do Instagram **58% maior** e 44% mais visitas ao perfil.",
+  "kpis": [
+    {"key": "meta.conversations", "suffix": "/44", "label": "Conversas iniciadas: esta semana / anterior"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
+    {"key": "ig.reach", "label": "Alcance do Instagram na semana"},
+    {"key": "ig.x0", "label": "Visitas ao perfil no Instagram"}
+  ],
+  "key_rows": ["meta.conversations", "meta.cpconv", "ig.reach"],
+  "footnote1": "Fonte: Reportei (Meta Ads, Instagram Business e Página do Facebook). Custos calculados como investimento ÷ resultado. O Google Ads não teve veiculação na semana e ficou fora da tabela.",
+  "s2_intro": "**Oldads TesteA** e **Dark Promo** concentraram 63% da verba e trouxeram 8 conversas cada. **Implantes** teve o menor custo por conversa.",
+  "leitura": "A verba da semana foi para **Oldads TesteA** e **Dark Promo** (R$ 530 juntas, 16 conversas), enquanto **Implantes** seguiu convertendo melhor (R$ 20,88). **Protocolo** (R$ 104,22) e **Depoimento** (R$ 52,41) ficaram caros. No Instagram, a semana teve 1 Reels e 2 posts com tema de fim de ano, e alcance e visitas ao perfil subiram.",
+  "proximos": [
+    {"title": "Rever Protocolo e Depoimento", "text": "Pausar ou trocar os criativos das campanhas de maior custo por conversa e levar a verba para Implantes."},
+    {"title": "Acompanhar o Dark Promo", "text": "A campanha ganhou verba (R$ 253) e trouxe 8 conversas. Acompanhar o custo antes de escalar mais."},
+    {"title": "Fim de ano nos anúncios", "text": "Levar para os anúncios de dezembro o tema de festas que já está no Instagram."}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "client_short": "Luisa Alves Tattoo",
+  "headline_1": "*126 conversas* no WhatsApp.",
+  "headline_2": "Custo de R$ 2,78 por conversa.",
+  "intro": "Resumo da semana de **06 a 12/12** da Luisa Alves Tattoo nos **anúncios Meta, Instagram e Facebook**, comparando com a semana anterior (29/11 a 05/12).",
+  "highlight": {
+    "number": "126",
+    "label": "CONVERSAS",
+    "title": "*126 conversas* com o mesmo investimento, a *R$ 2,78* cada.",
+    "text": "São 24 conversas a mais que na semana anterior, com média de 18 por dia. A campanha de Black de Novembro segue no ar e cada vez mais eficiente."
+  },
+  "strip": [
+    {"key": "meta.conversations", "desc": "conversas iniciadas pelos anúncios (semana anterior: 102)"},
+    {"key": "meta.cpconv", "desc": "custo médio por conversa, 19% menor"},
+    {"value": "10,0 mil", "desc": "pessoas alcançadas pela página do Facebook, 72% a mais"},
+    {"value": "587", "desc": "seguidores no Instagram (547 na semana anterior)"}
+  ],
+  "s1_intro": "Com o **mesmo investimento** (R$ 350), as conversas subiram de 102 para **126** e o custo por conversa caiu para **R$ 2,78**. No orgânico, o Facebook teve alcance **72% maior**; o Instagram ficou sem posts na semana e teve alcance 18% menor.",
+  "kpis": [
+    {"key": "meta.conversations", "suffix": "/102", "label": "Conversas iniciadas: esta semana / anterior"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
+    {"key": "meta.reach", "label": "Pessoas alcançadas pelos anúncios"},
+    {"key": "fb.page_reach", "label": "Alcance da página no Facebook"}
+  ],
+  "key_rows": ["meta.conversations", "meta.cpconv"],
+  "footnote1": "Fonte: Reportei (Meta Ads, Instagram Business e Página do Facebook). Custos = investimento ÷ resultado. O Instagram não teve Reels nem posts de feed na semana.",
+  "s2_intro": "Toda a verba segue na campanha **Black de Novembro**, ainda no ar em dezembro.",
+  "leitura": "A campanha manteve um ritmo forte durante a semana, perto de 20 conversas por dia na maior parte dos dias, e ficou mais barata mesmo com o criativo atual. A nova linha de criativos vai testar formatos para manter esse custo baixo em dezembro.",
+  "proximos": [
+    {"title": "Fotos das tattoos", "text": "Luisa envia as fotos das tattoos recentes para montarmos a nova linha de criativos."},
+    {"title": "Teste A/B de criativos", "text": "Carrossel, estático, vídeo animado e outros formatos, rodando em teste A/B na campanha."},
+    {"title": "Voltar a postar", "text": "A semana ficou sem posts no Instagram. Retomar com pelo menos 3 publicações por semana."}
+  ]
+}

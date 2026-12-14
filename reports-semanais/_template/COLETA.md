@@ -82,6 +82,26 @@ Guardar cada item como `{"title","date","reach","views","interactions","eng_rate
 Reels em `reels`; posts de feed/carrossel em `posts` (sem repetir reels). `followers_delta` nulo → `null`.
 Se `ig:media_datatable` falhar: list_metrics(slug "instagram_business", search "featured posts") e repetir.
 
+Métricas extras com comparação (mesma chamada com comparisonStart/comparisonEnd):
+```json
+[{"id":"ig:profile_views","reference_key":"ig:profile_views","component":"number_v1","metrics":["profile_views"]},
+ {"id":"ig:reels_count","reference_key":"ig:reels_count","component":"number_v1","metrics":["count"],"dimensions":["media","reels"]},
+ {"id":"ig:new_followers_count","reference_key":"ig:new_followers_count","component":"number_v1","metrics":["new_followers"],"type":"new_followers"}]
+```
+→ guardar no item do Instagram como `"extra": [{"label_pt": "Visitas ao perfil", "cur": n, "prev": n},
+{"label_pt": "Novos seguidores", "cur": n, "prev": n}, {"label_pt": "Reels publicados", "cur": n, "prev": n}]`
+(omitir a métrica que não vier com os dois valores).
+
+## 5. Pixel de reservas (All Star Concept)
+O report da All Star é só de social (Instagram) **mais** as evidências do Pixel de reservas; não mostrar
+investimento nem métricas de anúncio. Conta Meta "CTA ALL STAR" (integração 3876438):
+`get_custom_table_data(3876438, start=DAILY0, end=DAILY1, referenceKey="fb_ads:insights_by_campaign",
+metrics=["actions:schedule_website","actions:landing_page_view","actions:offsite_conversion.fb_pixel_lead","inline_link_clicks","spend"],
+dimensions=["date_start"], limit=20)` → no JSON do cliente:
+`"pixel": {"account_name": ..., "cur": {"bookings", "lp_views", "leads"}, "prev": {...}, "daily": [[data, reservas, visitas, leads], ...]}`
+(somas por semana a partir do diário; conferir com `fb_ads:actions_by_type` → "schedule website").
+Na narrativa: `"hide_data": ["meta_ads","google_ads","other","facebook_page"]` e `"chart": {"source": "pixel", "metric": "bookings"}`.
+
 ## Integrações inativas
 Tentar buscar mesmo assim (somente leitura). Se não vier dado, registrar em `errors`, p. ex.
 "Instagram <nome> desconectado no Reportei (integração inativa)", e deixar a plataforma vazia.

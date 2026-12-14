@@ -1,0 +1,322 @@
+{
+  "client": "Instituto Sanrire",
+  "slug": "instituto-sanrire",
+  "project_id": 1292582,
+  "period": {
+    "cur": [
+      "2026-12-06",
+      "2026-12-12"
+    ],
+    "prev": [
+      "2026-11-29",
+      "2026-12-05"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "CA 03 - SANRIRE",
+      "integration_id": 3845075,
+      "cur": {
+        "spend": 2073.3,
+        "reach": 16685,
+        "impressions": 29460,
+        "link_clicks": 232,
+        "conversations": 17,
+        "leads": 1
+      },
+      "prev": {
+        "spend": 2074.3,
+        "reach": 21387,
+        "impressions": 38990,
+        "link_clicks": 300,
+        "conversations": 17,
+        "leads": 1
+      },
+      "daily": [
+        [
+          "2026-11-29",
+          312.25,
+          4,
+          0,
+          36
+        ],
+        [
+          "2026-11-30",
+          351.27,
+          0,
+          1,
+          46
+        ],
+        [
+          "2026-12-01",
+          367.24,
+          3,
+          0,
+          50
+        ],
+        [
+          "2026-12-02",
+          253.73,
+          2,
+          0,
+          40
+        ],
+        [
+          "2026-12-03",
+          295.93,
+          2,
+          0,
+          40
+        ],
+        [
+          "2026-12-04",
+          192.94,
+          1,
+          0,
+          33
+        ],
+        [
+          "2026-12-05",
+          300.94,
+          5,
+          0,
+          55
+        ],
+        [
+          "2026-12-06",
+          265.4,
+          2,
+          0,
+          31
+        ],
+        [
+          "2026-12-07",
+          482.09,
+          5,
+          1,
+          43
+        ],
+        [
+          "2026-12-08",
+          294.12,
+          2,
+          0,
+          35
+        ],
+        [
+          "2026-12-09",
+          295.6,
+          1,
+          0,
+          23
+        ],
+        [
+          "2026-12-10",
+          228.83,
+          1,
+          0,
+          43
+        ],
+        [
+          "2026-12-11",
+          274.32,
+          4,
+          0,
+          30
+        ],
+        [
+          "2026-12-12",
+          232.94,
+          2,
+          0,
+          27
+        ]
+      ],
+      "campaigns": [
+        [
+          "[ESTÉTICA ORO-FACIAL] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+          1399.35,
+          14,
+          1,
+          146,
+          23807
+        ],
+        [
+          "[FACETAS] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+          673.95,
+          3,
+          0,
+          86,
+          5653
+        ]
+      ]
+    },
+    {
+      "account_name": "CONTA DE ANÚNCIO 02 - SANRIRE - 20/10/23",
+      "integration_id": 3845074,
+      "cur": {
+        "spend": 0,
+        "reach": 0,
+        "impressions": 0,
+        "link_clicks": 0,
+        "conversations": 0,
+        "leads": 0
+      },
+      "prev": {
+        "spend": 0,
+        "reach": 0,
+        "impressions": 0,
+        "link_clicks": 0,
+        "conversations": 0,
+        "leads": 0
+      },
+      "daily": [],
+      "campaigns": []
+    }
+  ],
+  "google_ads": [
+    {
+      "account_name": "Dra. Ingrid Aquino",
+      "integration_id": 3672498,
+      "cur": {
+        "cost": 1593.06,
+        "clicks": 4384,
+        "impressions": 174757,
+        "conversions": 29.0
+      },
+      "prev": {
+        "cost": 1599.31,
+        "clicks": 4854,
+        "impressions": 196886,
+        "conversions": 37.0
+      },
+      "daily": [
+        [
+          "2026-11-29",
+          399,
+          2.0
+        ],
+        [
+          "2026-11-30",
+          527,
+          6.0
+        ],
+        [
+          "2026-12-01",
+          672,
+          4.0
+        ],
+        [
+          "2026-12-02",
+          755,
+          5.0
+        ],
+        [
+          "2026-12-03",
+          689,
+          6.0
+        ],
+        [
+          "2026-12-04",
+          934,
+          11.0
+        ],
+        [
+          "2026-12-05",
+          878,
+          3.0
+        ],
+        [
+          "2026-12-06",
+          828,
+          6.0
+        ],
+        [
+          "2026-12-07",
+          675,
+          6.0
+        ],
+        [
+          "2026-12-08",
+          620,
+          2.0
+        ],
+        [
+          "2026-12-09",
+          544,
+          3.0
+        ],
+        [
+          "2026-12-10",
+          532,
+          7.0
+        ],
+        [
+          "2026-12-11",
+          594,
+          3.0
+        ],
+        [
+          "2026-12-12",
+          591,
+          2.0
+        ]
+      ],
+      "daily_columns": [
+        "date",
+        "clicks",
+        "conversions"
+      ]
+    }
+  ],
+  "instagram": [],
+  "facebook_page": [],
+  "other": [
+    {
+      "platform": "youtube",
+      "account_name": "Instituto Sanrire",
+      "metrics": [
+        {
+          "label_pt": "Visualizações",
+          "cur": 4692,
+          "prev": 7217
+        },
+        {
+          "label_pt": "Tempo assistido (min)",
+          "cur": 911,
+          "prev": 2075
+        },
+        {
+          "label_pt": "Inscritos ganhos",
+          "cur": 1,
+          "prev": 1
+        },
+        {
+          "label_pt": "Inscritos perdidos",
+          "cur": 0,
+          "prev": 0
+        },
+        {
+          "label_pt": "Compartilhamentos",
+          "cur": 2,
+          "prev": 1
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "Páginas do Facebook 'Sanrire' (3845078) e 'Instituto Sanrire' (3845077): o Reportei retorna \"integration_expired\" (\"This integration has expired. Please reintegrate this network\"), mesmo após nova tentativa; alcance, visualizações e posts da página indisponíveis nas duas semanas. A lista de integrações ainda mostra as duas como ativas.",
+    "Instagram instituto.sanrire desconectado no Reportei (integração inativa): alcance e visualizações negados (\"Instagram denied access to this account's insights\"); tabelas de reels/posts vazias e novos seguidores indisponíveis (\"Instagram does not return historical follower data\").",
+    "ChatGPT Ads (Instituto Sanrire Odontologia e Health Center): sem dados no Reportei nas duas semanas (no_data)."
+  ],
+  "notes": [
+    "Meta Ads 'CONTA DE ANÚNCIO 02 - SANRIRE - 20/10/23' sem veiculação nas duas semanas (Reportei: sem dados no período); daily e campanhas não consultados.",
+    "Meta Ads CA 03: soma do investimento diário confere com o total das duas semanas (R$ 2.073,30 e R$ 2.074,30); 2 campanhas ativas, ambas presentes nas duas semanas.",
+    "Meta Ads CA 03: 07/12 teve o maior investimento diário do período (R$ 482,09), com 5 conversas e 1 lead.",
+    "Página do Facebook 'Instituto Sanrire' (3845077), zerada nas semanas anteriores, não pôde ser conferida nesta semana (integração expirada).",
+    "Google Ads: conversões arredondadas para 2 casas (28,9985 e 37,0002); todas as conversões (all_conversions) 89,0 vs 102,0; 7 campanhas nas duas semanas e 12 anúncios vs 11. Custo da semana anterior atualizado pelo Google para R$ 1.599,31 (era R$ 1.599,07 no report passado).",
+    "YouTube: na semana atual o Reportei só tem dados de 06/12 a 11/12 (6 de 7 dias; 12/12 ainda sem dados, defasagem do YouTube Analytics), enquanto a semana anterior está completa (7 dias). Média diária de visualizações: 782 (atual) vs 1.031 (anterior). Visualizações diárias da semana atual: 262, 271, 286, 1.129, 1.649 e 1.095 (alta a partir de 09/12).",
+    "YouTube: a semana anterior (29/11 a 05/12) agora tem 7.217 visualizações e 2.075 min assistidos, pois os dias 04 e 05/12, que faltavam no report passado, foram preenchidos.",
+    "Instagram instituto.sanrire (integração inativa): o Reportei ainda retornou seguidores atuais 7.405 (7.367 no report passado); novos seguidores da semana não vieram desta vez. Plataforma deixada vazia por falta de alcance/visualizações."
+  ]
+}

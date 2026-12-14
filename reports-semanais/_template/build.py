@@ -90,7 +90,7 @@ def ratio(a, b):
 
 
 def change(cur, prev):
-    if cur is None or prev in (None, 0):
+    if cur is None or prev in (None, 0) or cur < 0 or prev < 0:  # % sem sentido com valores negativos
         return None
     return (cur - prev) / prev
 
@@ -221,6 +221,20 @@ def build_metrics(data):
             g += ["google.conversions", "google.cpa"]
         groups.append(("Google Ads" + (f" ({len(gads)} contas)" if len(gads) > 1 else ""), g))
 
+    # ---------------- Pixel de reservas (eventos do site atribuídos aos anúncios da Meta)
+    px = data.get("pixel")
+    if px:
+        M["pixel.bookings"] = Metric("Reservas no site", px["cur"].get("bookings"), px["prev"].get("bookings"), "num", "up")
+        M["pixel.lp_views"] = Metric("Visitas à página de reservas", px["cur"].get("lp_views"), px["prev"].get("lp_views"), "num", "up")
+        M["pixel.rate"] = Metric("Taxa de reserva",
+                                 ratio(px["cur"].get("bookings") or 0, px["cur"].get("lp_views")),
+                                 ratio(px["prev"].get("bookings") or 0, px["prev"].get("lp_views")), "pct", "up")
+        g = ["pixel.bookings", "pixel.lp_views", "pixel.rate"]
+        if (px["cur"].get("leads") or 0) + (px["prev"].get("leads") or 0) > 0:
+            M["pixel.leads"] = Metric("Contatos pelo site (lead)", px["cur"].get("leads"), px["prev"].get("leads"), "num", "up")
+            g.append("pixel.leads")
+        groups.append(("Reservas pelo site · Pixel da Meta", g))
+
     # ---------------- Instagram
     for i, ig in enumerate(data.get("instagram", [])):
         p = f"ig{i or ''}"
@@ -304,7 +318,12 @@ def build_chart(data, chart_spec):
     if spec.get("disabled"):
         return None
     days = {}
-    if spec.get("source") == "google":
+    if spec.get("source") == "pixel":
+        idx = {"bookings": 1, "lp_views": 2}
+        for row in (data.get("pixel") or {}).get("daily") or []:
+            days[row[0]] = [float(row[1] or 0), float(row[2] or 0)]
+        order = ("bookings", "lp_views")
+    elif spec.get("source") == "google":
         idx = {"clicks": 1, "conversions": 2}
         for a in data.get("google_ads", []):
             for row in a.get("daily") or []:
@@ -333,7 +352,7 @@ def build_chart(data, chart_spec):
     cur0 = data["period"]["cur"][0]
     is_cur = [x >= cur0 for x in labels]
 
-    W, H = 640, 180
+    W, H = 640, 165
     left, bottom, top = 34, 24, 26
     plot_w, plot_h = W - left - 6, H - bottom - top
     raw = max(vals) if max(vals) > 0 else 1
@@ -383,6 +402,8 @@ def build_chart(data, chart_spec):
         "link_clicks": ("Cliques no link por dia", "Cliques dos anúncios da Meta que levaram ao destino"),
         "spend": ("Investimento por dia", "Valor investido nos anúncios da Meta"),
         "conversions": ("Conversões no Google Ads por dia", "Conversões registradas pelo Google Ads"),
+        "bookings": ("Reservas pelo site por dia", "Reservas registradas pelo Pixel da Meta (evento de agendamento)"),
+        "lp_views": ("Visitas à página de reservas por dia", "Visitas registradas pelo Pixel da Meta"),
         "clicks": ("Cliques no Google Ads por dia", "Cliques nos anúncios do Google"),
     }
     t, sub = titles[metric]
@@ -507,7 +528,7 @@ def split_value(v):
 
 # --------------------------------------------------------------------------- paginação
 
-PAGE_CONTENT_H = 958  # px úteis entre o cabeçalho e o rodapé (medido no A4 a 96 dpi)
+PAGE_CONTENT_H = 965  # px úteis entre o cabeçalho e o rodapé (A4 a 96 dpi: 975 menos folga)
 
 
 def paginate(blocks):

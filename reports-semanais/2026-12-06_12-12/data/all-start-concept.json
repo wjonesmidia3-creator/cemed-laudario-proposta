@@ -1,0 +1,256 @@
+{
+  "client": "All Star Concept",
+  "slug": "all-start-concept",
+  "project_id": 1355919,
+  "period": {
+    "cur": [
+      "2026-12-06",
+      "2026-12-12"
+    ],
+    "prev": [
+      "2026-11-29",
+      "2026-12-05"
+    ]
+  },
+  "meta_ads": [],
+  "google_ads": [],
+  "instagram": [
+    {
+      "account_name": "allstarconcept",
+      "integration_id": 3867761,
+      "cur": {
+        "reach": 11056,
+        "views": 22836
+      },
+      "prev": {
+        "reach": 7733,
+        "views": 31299
+      },
+      "followers_current": 1014,
+      "followers_delta": 28,
+      "reels": [
+        {
+          "title": "Começou aos 17; quase 30 anos depois, sua cadeira está em Miami (Ricardo)",
+          "date": "2026-12-08",
+          "reach": 1122,
+          "views": 1839,
+          "interactions": 270,
+          "eng_rate": 0.2406,
+          "likes": 160,
+          "comments": 87,
+          "shares": 13,
+          "saved": 4,
+          "url": "https://www.instagram.com/reel/DgsHwCmh1xP/"
+        },
+        {
+          "title": "Cabelo bonito começa com cuidado de verdade (tratamento e escova)",
+          "date": "2026-12-09",
+          "reach": 450,
+          "views": 773,
+          "interactions": 36,
+          "eng_rate": 0.08,
+          "likes": 26,
+          "comments": 2,
+          "shares": 6,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgurUwJBoDb/"
+        },
+        {
+          "title": "Todo loiro dos sonhos começa antes da descoloração (desionização)",
+          "date": "2026-12-12",
+          "reach": 262,
+          "views": 352,
+          "interactions": 23,
+          "eng_rate": 0.0878,
+          "likes": 18,
+          "comments": 2,
+          "shares": 3,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/Dg2k2wABXom/"
+        },
+        {
+          "title": "Mais de um ano depois, o brilho continua (alisamento e retoque de raiz)",
+          "date": "2026-12-07",
+          "reach": 258,
+          "views": 367,
+          "interactions": 8,
+          "eng_rate": 0.031,
+          "likes": 8,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgphjfuRMQt/"
+        },
+        {
+          "title": "Nem toda tendência de cabelo é para todo mundo (cor personalizada)",
+          "date": "2026-12-11",
+          "reach": 227,
+          "views": 355,
+          "interactions": 21,
+          "eng_rate": 0.0925,
+          "likes": 15,
+          "comments": 5,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/Dg0CGgIBV_m/"
+        }
+      ],
+      "posts": [
+        {
+          "title": "O formato certo de unha muda tudo",
+          "date": "2026-12-10",
+          "reach": 212,
+          "views": 458,
+          "interactions": 7,
+          "eng_rate": 0.033,
+          "likes": 5,
+          "comments": 0,
+          "shares": 0,
+          "saved": 2,
+          "url": "https://www.instagram.com/p/DgxLtGqBuoh/"
+        },
+        {
+          "title": "Loira ou morena iluminada? De qual time você é? (carrossel)",
+          "date": "2026-12-06",
+          "reach": 164,
+          "views": 409,
+          "interactions": 18,
+          "eng_rate": 0.1098,
+          "likes": 15,
+          "comments": 2,
+          "shares": 0,
+          "saved": 1,
+          "url": "https://www.instagram.com/p/DgmzfxWldSq/"
+        }
+      ],
+      "extra": [
+        {
+          "label_pt": "Visitas ao perfil",
+          "cur": 466,
+          "prev": 469
+        },
+        {
+          "label_pt": "Novos seguidores",
+          "cur": 28,
+          "prev": 38
+        },
+        {
+          "label_pt": "Reels publicados",
+          "cur": 5,
+          "prev": 7
+        }
+      ]
+    }
+  ],
+  "facebook_page": [],
+  "other": [],
+  "errors": [],
+  "notes": [
+    "Report somente de redes sociais: coletado apenas o Instagram allstarconcept. Meta Ads, Google Ads e Google Meu Negócio não foram coletados nesta etapa (dados do pixel de agendamento coletados à parte).",
+    "Instagram: alcance (soma diária) subiu 43% (11.056 × 7.733), mas as visualizações caíram 27% (22.836 × 31.299): a semana anterior foi inflada pelo reel de 03/12 (37.693 visualizações registradas pela API).",
+    "Instagram: 5 reels e 2 posts de feed na semana (semana anterior: 7 reels e nenhum post); followers_delta = novos seguidores no período (28).",
+    "Destaque: reel de apresentação do Ricardo (08/12) com 1.122 de alcance, 270 interações e 87 comentários (taxa de engajamento 24,1%).",
+    "Legendas dos posts em inglês/espanhol; títulos traduzidos para português. Projeto se chama \"All Start Concept\" no Reportei.",
+    "Eventos do Pixel atribuídos à campanha GO_LP_BOOKING (conta CTA ALL STAR): agendamento no site (schedule_website), visualização da página de destino e lead do Pixel. A campanha começou em 04/12."
+  ],
+  "pixel": {
+    "account_name": "CTA ALL STAR (Pixel da Meta)",
+    "integration_id": 3876438,
+    "cur": {
+      "bookings": 37,
+      "lp_views": 290,
+      "leads": 5
+    },
+    "prev": {
+      "bookings": 3,
+      "lp_views": 46,
+      "leads": 0
+    },
+    "daily": [
+      [
+        "2026-11-29",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-11-30",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-01",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-02",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-03",
+        0,
+        0,
+        0
+      ],
+      [
+        "2026-12-04",
+        0,
+        2,
+        0
+      ],
+      [
+        "2026-12-05",
+        3,
+        44,
+        0
+      ],
+      [
+        "2026-12-06",
+        6,
+        45,
+        2
+      ],
+      [
+        "2026-12-07",
+        3,
+        32,
+        0
+      ],
+      [
+        "2026-12-08",
+        4,
+        28,
+        0
+      ],
+      [
+        "2026-12-09",
+        4,
+        28,
+        0
+      ],
+      [
+        "2026-12-10",
+        5,
+        43,
+        1
+      ],
+      [
+        "2026-12-11",
+        6,
+        49,
+        0
+      ],
+      [
+        "2026-12-12",
+        9,
+        65,
+        2
+      ]
+    ]
+  }
+}

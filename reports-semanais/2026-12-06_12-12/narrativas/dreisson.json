@@ -1,0 +1,34 @@
+{
+  "client_short": "Dreisson",
+  "headline_1": "*26 conversas* no WhatsApp.",
+  "headline_2": "62% a mais, com a mesma verba.",
+  "intro": "Resumo da semana de **06 a 12/12** do Dreisson nos **anúncios Meta**, comparando com a semana anterior (29/11 a 05/12).",
+  "highlight": {
+    "number": "15",
+    "label": "CONVERSAS",
+    "title": "O *Reels* assumiu a liderança: *15 conversas* a R$ 13,93 cada.",
+    "text": "Na semana anterior, o Carrossel liderava. Agora o Reels trouxe mais conversas com a mesma verba (R$ 209), e o Carrossel ficou com 11, a R$ 19,05."
+  },
+  "strip": [
+    {"key": "meta.conversations", "desc": "conversas no WhatsApp (semana anterior: 16)"},
+    {"key": "meta.cpconv", "desc": "custo médio por conversa, 39% menor"},
+    {"value": "9,7 mil", "desc": "pessoas alcançadas, 12% a mais"},
+    {"value": "8 conversas", "desc": "na segunda-feira (07/12), o melhor dia"}
+  ],
+  "s1_intro": "Com o **mesmo investimento** (R$ 488), as conversas subiram de 16 para **26** e o custo por conversa caiu para **R$ 18,78**. O gasto diário continua caindo no fim da semana: sexta e sábado somaram 1 conversa.",
+  "kpis": [
+    {"key": "meta.conversations", "suffix": "/16", "label": "Conversas iniciadas: esta semana / anterior"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
+    {"key": "meta.reach", "label": "Pessoas alcançadas pelos anúncios"},
+    {"key": "meta.spend", "label": "Investimento em anúncios Meta"}
+  ],
+  "key_rows": ["meta.conversations", "meta.cpconv"],
+  "footnote1": "Fonte: Reportei (Meta Ads). Custos calculados como investimento ÷ resultado.",
+  "s2_intro": "Três campanhas: **Reels** e **Carrossel** para WhatsApp e uma de **seguidores**, que concentrou 315 dos 496 cliques.",
+  "leitura": "O Reels passou o Carrossel em conversas com a mesma verba. O padrão de fim de semana se repete: o gasto cai, e sexta e sábado (11 e 12/12) trouxeram só 1 conversa. A campanha de seguidores não gera conversa, mas concentra a maior parte dos cliques.",
+  "proximos": [
+    {"title": "Reforçar o Reels", "text": "Levar parte da verba do Carrossel para o Reels, que converteu a R$ 13,93 por conversa."},
+    {"title": "Revisar o orçamento", "text": "Ajustar a configuração de orçamento para manter a entrega no fim de semana, quando as conversas somem."},
+    {"title": "Medir visitas", "text": "Acompanhar quantas das 26 conversas viraram visita agendada."}
+  ]
+}

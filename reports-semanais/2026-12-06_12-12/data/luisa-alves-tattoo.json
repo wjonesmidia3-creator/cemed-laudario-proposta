@@ -1,0 +1,202 @@
+{
+  "client": "Luisa Alves Tattoo",
+  "slug": "luisa-alves-tattoo",
+  "project_id": 1350513,
+  "period": {
+    "cur": [
+      "2026-12-06",
+      "2026-12-12"
+    ],
+    "prev": [
+      "2026-11-29",
+      "2026-12-05"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "LA Tattoo",
+      "integration_id": 3884284,
+      "cur": {
+        "spend": 349.72,
+        "reach": 13283,
+        "impressions": 20128,
+        "link_clicks": 256,
+        "conversations": 126,
+        "leads": 4
+      },
+      "prev": {
+        "spend": 349.58,
+        "reach": 12655,
+        "impressions": 18479,
+        "link_clicks": 247,
+        "conversations": 102,
+        "leads": 1
+      },
+      "daily": [
+        [
+          "2026-11-29",
+          47.15,
+          24,
+          1,
+          41
+        ],
+        [
+          "2026-11-30",
+          67.77,
+          12,
+          0,
+          44
+        ],
+        [
+          "2026-12-01",
+          60.51,
+          13,
+          0,
+          39
+        ],
+        [
+          "2026-12-02",
+          41.03,
+          16,
+          0,
+          33
+        ],
+        [
+          "2026-12-03",
+          30.93,
+          10,
+          0,
+          24
+        ],
+        [
+          "2026-12-04",
+          41.86,
+          11,
+          0,
+          31
+        ],
+        [
+          "2026-12-05",
+          60.33,
+          16,
+          0,
+          35
+        ],
+        [
+          "2026-12-06",
+          59.33,
+          20,
+          0,
+          49
+        ],
+        [
+          "2026-12-07",
+          52.75,
+          21,
+          2,
+          55
+        ],
+        [
+          "2026-12-08",
+          59.57,
+          20,
+          1,
+          40
+        ],
+        [
+          "2026-12-09",
+          55.62,
+          18,
+          0,
+          33
+        ],
+        [
+          "2026-12-10",
+          42.92,
+          12,
+          1,
+          23
+        ],
+        [
+          "2026-12-11",
+          45.0,
+          20,
+          0,
+          31
+        ],
+        [
+          "2026-12-12",
+          34.53,
+          15,
+          0,
+          25
+        ]
+      ],
+      "campaigns": [
+        [
+          "GO_BLACK_NOVEMBRO",
+          349.72,
+          126,
+          4,
+          256,
+          20128
+        ]
+      ]
+    }
+  ],
+  "google_ads": [],
+  "instagram": [
+    {
+      "account_name": "luisaalvestattoo",
+      "integration_id": 3884277,
+      "cur": {
+        "reach": 11327,
+        "views": 16624
+      },
+      "prev": {
+        "reach": 13746,
+        "views": 20526
+      },
+      "followers_current": 587,
+      "followers_delta": null,
+      "extra": [
+        {
+          "label_pt": "Visitas ao perfil",
+          "cur": 314,
+          "prev": 372
+        },
+        {
+          "label_pt": "Reels publicados",
+          "cur": 0,
+          "prev": 1
+        }
+      ],
+      "reels": [],
+      "posts": []
+    }
+  ],
+  "facebook_page": [
+    {
+      "account_name": "_luisaaalves",
+      "integration_id": 3884283,
+      "cur": {
+        "page_reach": 10037,
+        "media_views": 11902,
+        "posts": 0
+      },
+      "prev": {
+        "page_reach": 5848,
+        "media_views": 6794,
+        "posts": 0
+      }
+    }
+  ],
+  "other": [],
+  "errors": [],
+  "notes": [
+    "Nenhuma publicação no Instagram (feed ou reels) entre 06 e 12/12: as tabelas de reels e posts vieram vazias e 'Reels publicados' = 0. A tabela funciona (para 29/11 a 05/12 retornou o reel e o carrossel de 30/11).",
+    "Instagram não retorna histórico de novos seguidores para a integração reconectada em 07/12 (\"Instagram does not return historical follower data\"); seguidores atuais: 587 (547 no report passado).",
+    "Meta Ads: soma do investimento diário confere com o total das duas semanas (R$ 349,72 e R$ 349,58); campanha única GO_BLACK_NOVEMBRO nas duas semanas.",
+    "Página do Facebook sem posts nas duas semanas (page_posts_count = 0)."
+  ]
+}

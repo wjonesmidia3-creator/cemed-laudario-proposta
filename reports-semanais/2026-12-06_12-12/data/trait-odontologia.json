@@ -1,0 +1,360 @@
+{
+  "client": "Trait Odontologia",
+  "slug": "trait-odontologia",
+  "project_id": 1292584,
+  "period": {
+    "cur": [
+      "2026-12-06",
+      "2026-12-12"
+    ],
+    "prev": [
+      "2026-11-29",
+      "2026-12-05"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "Traito Odontologia (ID3279)",
+      "integration_id": 3672501,
+      "cur": {
+        "spend": 1421.56,
+        "reach": 23228,
+        "impressions": 72100,
+        "link_clicks": 212,
+        "conversations": 40,
+        "leads": 8
+      },
+      "prev": {
+        "spend": 804.46,
+        "reach": 14277,
+        "impressions": 39683,
+        "link_clicks": 105,
+        "conversations": 26,
+        "leads": 3
+      },
+      "daily": [
+        [
+          "2026-11-29",
+          42.28,
+          1,
+          0,
+          10
+        ],
+        [
+          "2026-11-30",
+          195.13,
+          6,
+          2,
+          23
+        ],
+        [
+          "2026-12-01",
+          192.36,
+          9,
+          0,
+          25
+        ],
+        [
+          "2026-12-02",
+          118.86,
+          2,
+          0,
+          16
+        ],
+        [
+          "2026-12-03",
+          94.11,
+          1,
+          0,
+          10
+        ],
+        [
+          "2026-12-04",
+          81.47,
+          4,
+          1,
+          10
+        ],
+        [
+          "2026-12-05",
+          80.25,
+          3,
+          0,
+          11
+        ],
+        [
+          "2026-12-06",
+          100.36,
+          6,
+          1,
+          21
+        ],
+        [
+          "2026-12-07",
+          153.33,
+          3,
+          0,
+          26
+        ],
+        [
+          "2026-12-08",
+          204.66,
+          6,
+          1,
+          30
+        ],
+        [
+          "2026-12-09",
+          247.81,
+          8,
+          0,
+          30
+        ],
+        [
+          "2026-12-10",
+          227.55,
+          7,
+          3,
+          37
+        ],
+        [
+          "2026-12-11",
+          284.27,
+          7,
+          3,
+          39
+        ],
+        [
+          "2026-12-12",
+          203.58,
+          3,
+          0,
+          29
+        ]
+      ],
+      "campaigns": [
+        [
+          "GO_PROTOCOLO_MENSAGEM_WPP_AGOSTO_V3",
+          438.6,
+          14,
+          4,
+          53,
+          24596
+        ],
+        [
+          "GO_GENERICA-teste",
+          253.1,
+          7,
+          1,
+          46,
+          14344
+        ],
+        [
+          "GO_IMPLANTES_MENSAGEM_WPP_AGOSTO_V3",
+          209.21,
+          5,
+          1,
+          34,
+          12927
+        ],
+        [
+          "GO_LENTESEFACETAS_MENSAGEM_AGOSTO",
+          194.83,
+          5,
+          1,
+          26,
+          7462
+        ],
+        [
+          "GO_INSTITUCIONAL_MENSAGEM_WPP_AGOSTO_V3",
+          170.86,
+          4,
+          1,
+          31,
+          7171
+        ],
+        [
+          "GO_LENTESEFACETAS_teste",
+          135.78,
+          4,
+          0,
+          18,
+          4517
+        ],
+        [
+          "GO_ALINHADORES_MENSAGEM_WPP_AGOSTO_V3",
+          19.01,
+          1,
+          0,
+          4,
+          1075
+        ],
+        [
+          "GO_DEPOIMENTOS_MSG_DEZEMBRO",
+          0.17,
+          0,
+          0,
+          0,
+          8
+        ]
+      ]
+    }
+  ],
+  "google_ads": [
+    {
+      "account_name": "Trait Odontologia",
+      "integration_id": 3830336,
+      "cur": {
+        "cost": 0,
+        "clicks": 0,
+        "impressions": 0,
+        "conversions": 0
+      },
+      "prev": {
+        "cost": null,
+        "clicks": null,
+        "impressions": null,
+        "conversions": null
+      }
+    }
+  ],
+  "instagram": [
+    {
+      "account_name": "traitodontologia",
+      "integration_id": 3697302,
+      "cur": {
+        "reach": 17508,
+        "views": 29597
+      },
+      "prev": {
+        "reach": 11662,
+        "views": 21045
+      },
+      "followers_current": 3773,
+      "followers_delta": 4,
+      "reels": [
+        {
+          "title": "Seu sorriso merece terminar 2026 com cuidado (condições 15 e 16/12)",
+          "date": "2026-12-09",
+          "reach": 291,
+          "views": 447,
+          "interactions": 14,
+          "eng_rate": 0.0481,
+          "likes": 12,
+          "comments": 0,
+          "shares": 1,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgvcSFGkaVS/"
+        },
+        {
+          "title": "Na correria do dia a dia, é comum deixar alguns cuidados para depois",
+          "date": "2026-12-08",
+          "reach": 119,
+          "views": 204,
+          "interactions": 4,
+          "eng_rate": 0.0336,
+          "likes": 4,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DgsKvj0iPid/"
+        },
+        {
+          "title": "O ano está chegando ao fim, mas ainda dá tempo de cuidar do sorriso",
+          "date": "2026-12-11",
+          "reach": 50,
+          "views": 81,
+          "interactions": 3,
+          "eng_rate": 0.06,
+          "likes": 3,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/Dg0YF8ajHRM/"
+        }
+      ],
+      "posts": [
+        {
+          "title": "Temos um convite especial para você: condições em 15 e 16/12",
+          "date": "2026-12-10",
+          "reach": 120,
+          "views": 254,
+          "interactions": 5,
+          "eng_rate": 0.0417,
+          "likes": 3,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/Dgx0LzSsN8V/"
+        }
+      ],
+      "extra": [
+        {
+          "label_pt": "Visitas ao perfil",
+          "cur": 111,
+          "prev": 118
+        },
+        {
+          "label_pt": "Novos seguidores",
+          "cur": 4,
+          "prev": 2
+        },
+        {
+          "label_pt": "Reels publicados",
+          "cur": 3,
+          "prev": 3
+        }
+      ]
+    }
+  ],
+  "facebook_page": [],
+  "other": [
+    {
+      "platform": "google_my_business",
+      "account_name": "Clínica Odontológica Trait em Guarapuava",
+      "metrics": [
+        {
+          "label_pt": "Visualizações do perfil",
+          "cur": 65,
+          "prev": 97
+        },
+        {
+          "label_pt": "Visualizações via pesquisa",
+          "cur": 37,
+          "prev": 61
+        },
+        {
+          "label_pt": "Rotas solicitadas",
+          "cur": 8,
+          "prev": 19
+        },
+        {
+          "label_pt": "Ligações",
+          "cur": 2,
+          "prev": 1
+        },
+        {
+          "label_pt": "Cliques no site",
+          "cur": 1,
+          "prev": 0
+        },
+        {
+          "label_pt": "Novas avaliações",
+          "cur": 5,
+          "prev": 7
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "Página do Facebook Trait Odontologia desconectada no Reportei (integração inativa; API retornou integration_expired)"
+  ],
+  "notes": [
+    "Google Ads Trait Odontologia: conta sem veiculação na semana atual (custo, cliques, impressões e conversões zerados; 0 campanhas) e semana anterior sem valores retornados (null).",
+    "Google Meu Negócio: 5 avaliações novas na semana com nota média 5,0 (semana anterior: 7, média 5,0); as 5 estão aguardando resposta (taxa de resposta 0%).",
+    "Google Meu Negócio: visualizações e ações de 11 e 12/12 ainda não disponíveis no Google (gráfico diário zerado nesses dias), então a semana atual está parcial. A semana anterior foi revisada pela API (visualizações 97 em vez de 80; pesquisa 61 em vez de 47; rotas 19 em vez de 13).",
+    "Meta Ads: soma do investimento diário de CUR (R$ 1.421,56) confere com o total da conta. Investimento +77% (R$ 1.421,56 × R$ 804,46), com conversas 40 × 26 e leads 8 × 3; pico em 11/12 (R$ 284,27).",
+    "Meta Ads: novas campanhas na semana: GO_GENERICA-teste (R$ 253,10; 7 conversas; 1 lead), GO_LENTESEFACETAS_teste (R$ 135,78; 4 conversas) e GO_DEPOIMENTOS_MSG_DEZEMBRO (R$ 0,17). GO_ALINHADORES caiu para R$ 19,01. GO_PROTOCOLO concentrou R$ 438,60, 14 conversas e 4 leads.",
+    "Instagram: 3 reels e 1 post de feed na semana (conteúdo sobre as condições especiais de 15 e 16/12); followers_delta = novos seguidores no período (4)."
+  ]
+}

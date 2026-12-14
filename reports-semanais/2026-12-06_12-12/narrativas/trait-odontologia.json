@@ -1,0 +1,35 @@
+{
+  "client_short": "Trait Odontologia",
+  "hide_other": ["google_my_business"],
+  "headline_1": "*40 conversas*, 54% a mais.",
+  "headline_2": "Mais verba e campanhas novas em teste.",
+  "intro": "Resumo da semana de **06 a 12/12** da Trait Odontologia nos **anúncios Meta e Instagram**, comparando com a semana anterior (29/11 a 05/12).",
+  "highlight": {
+    "number": "40",
+    "label": "CONVERSAS",
+    "title": "Com mais investimento, as conversas subiram de 26 para *40*.",
+    "text": "A verba aumentou 77% (R$ 1.422), com duas campanhas novas em teste. Protocolo liderou, com 14 conversas e 4 leads; o custo médio por conversa ficou em R$ 35,54."
+  },
+  "strip": [
+    {"key": "meta.conversations", "desc": "conversas iniciadas pelos anúncios (semana anterior: 26)"},
+    {"value": "23,2 mil", "desc": "pessoas alcançadas pelos anúncios, 63% a mais"},
+    {"value": "17,5 mil", "desc": "contas alcançadas no Instagram, 50% a mais"},
+    {"value": "5 avaliações", "desc": "novas no Google, com média 5,0"}
+  ],
+  "s1_intro": "A Trait aumentou o investimento em **77%** (R$ 1.422) e colocou duas campanhas novas em teste. As conversas subiram de 26 para **40**, e o custo por conversa ficou em **R$ 35,54** (era R$ 30,94). No Instagram, alcance **50% maior**, com posts sobre as condições especiais de 15 e 16/12.",
+  "kpis": [
+    {"key": "meta.conversations", "suffix": "/26", "label": "Conversas iniciadas: esta semana / anterior"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
+    {"key": "meta.spend", "label": "Investimento em anúncios Meta"},
+    {"key": "ig.reach", "label": "Alcance do Instagram na semana"}
+  ],
+  "key_rows": ["meta.conversations", "meta.cpconv", "meta.reach"],
+  "footnote1": "Fonte: Reportei (Meta Ads e Instagram Business). Custos calculados como investimento ÷ resultado. O Perfil da Empresa no Google ficou fora da tabela porque os dados de 11 e 12/12 ainda não chegaram; na semana, foram 5 avaliações novas (média 5,0). O Google Ads não teve veiculação e a página do Facebook segue desconectada.",
+  "s2_intro": "Oito campanhas no ar, duas delas novas em teste (**Genérica** e **Lentes e Facetas teste**). **Protocolo** concentrou 31% da verba e trouxe 14 conversas.",
+  "leitura": "O aumento de verba trouxe mais volume, com custo um pouco maior por conversa. **Protocolo** (R$ 31,33) e o teste de **Lentes e Facetas** (R$ 33,95) foram os mais eficientes; **Implantes**, que liderava na semana anterior, subiu para R$ 41,84. **Alinhadores** quase não rodou (R$ 19,01).",
+  "proximos": [
+    {"title": "Avaliar os testes", "text": "Acompanhar mais uma semana as campanhas novas (Genérica e Lentes e Facetas teste) antes de decidir onde concentrar a verba."},
+    {"title": "Recuperar Implantes", "text": "Implantes ficou mais caro (R$ 41,84 por conversa). Revisar criativo e público."},
+    {"title": "Ação de 15 e 16/12", "text": "Reforçar nos anúncios e nos Stories as condições especiais de 15 e 16/12, divulgadas no Instagram."}
+  ]
+}

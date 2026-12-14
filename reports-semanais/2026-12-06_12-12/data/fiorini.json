@@ -1,0 +1,218 @@
+{
+  "client": "Fiorini",
+  "slug": "fiorini",
+  "project_id": 1289256,
+  "period": {
+    "cur": [
+      "2026-12-06",
+      "2026-12-12"
+    ],
+    "prev": [
+      "2026-11-29",
+      "2026-12-05"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "[ID-088] Fiorini Odontologia - Pix",
+      "integration_id": 3661951,
+      "cur": {
+        "spend": 1187.02,
+        "reach": 22546,
+        "impressions": 78120,
+        "link_clicks": 197,
+        "conversations": 38,
+        "leads": 1
+      },
+      "prev": {
+        "spend": 1502.82,
+        "reach": 26707,
+        "impressions": 90802,
+        "link_clicks": 367,
+        "conversations": 46,
+        "leads": 0
+      },
+      "daily": [
+        [
+          "2026-11-29",
+          158.71,
+          2,
+          0,
+          27
+        ],
+        [
+          "2026-11-30",
+          318.41,
+          11,
+          0,
+          65
+        ],
+        [
+          "2026-12-01",
+          310.11,
+          10,
+          0,
+          83
+        ],
+        [
+          "2026-12-02",
+          232.84,
+          4,
+          0,
+          65
+        ],
+        [
+          "2026-12-03",
+          199.36,
+          10,
+          0,
+          55
+        ],
+        [
+          "2026-12-04",
+          147.87,
+          5,
+          0,
+          30
+        ],
+        [
+          "2026-12-05",
+          135.52,
+          4,
+          0,
+          42
+        ],
+        [
+          "2026-12-06",
+          162.06,
+          7,
+          0,
+          43
+        ],
+        [
+          "2026-12-07",
+          199.33,
+          4,
+          0,
+          35
+        ],
+        [
+          "2026-12-08",
+          208.87,
+          5,
+          0,
+          26
+        ],
+        [
+          "2026-12-09",
+          207.05,
+          10,
+          0,
+          30
+        ],
+        [
+          "2026-12-10",
+          178.78,
+          5,
+          1,
+          30
+        ],
+        [
+          "2026-12-11",
+          143.15,
+          4,
+          0,
+          19
+        ],
+        [
+          "2026-12-12",
+          87.78,
+          3,
+          0,
+          14
+        ]
+      ],
+      "campaigns": [
+        [
+          "GO_PROTOCOLO_MENSAGEM_V2_JUNHO",
+          628.33,
+          12,
+          0,
+          63,
+          36640
+        ],
+        [
+          "GO_INVISALIGN_MENSAGEM_V2_JULHO",
+          139.95,
+          6,
+          0,
+          35,
+          11527
+        ],
+        [
+          "GO_IMPLANTES_MENSAGEM_V2_JULHO",
+          139.27,
+          7,
+          0,
+          34,
+          10225
+        ],
+        [
+          "GO_DEPOIMENTO_MENSAGEM_V3_AGOSTO",
+          139.04,
+          7,
+          1,
+          33,
+          9918
+        ],
+        [
+          "GO_LENTES_MENSAGEM_V2_JULHO",
+          104.64,
+          4,
+          0,
+          17,
+          7338
+        ],
+        [
+          "GO_BLACKFRIDAY_NOVEMBRO",
+          35.79,
+          2,
+          0,
+          15,
+          2472
+        ]
+      ]
+    }
+  ],
+  "google_ads": [
+    {
+      "account_name": "Fiorini Odonto",
+      "integration_id": 3810152,
+      "cur": {
+        "cost": 0,
+        "clicks": 0,
+        "impressions": 0,
+        "conversions": 0
+      },
+      "prev": {
+        "cost": 0,
+        "clicks": 0,
+        "impressions": 0,
+        "conversions": 0
+      }
+    }
+  ],
+  "instagram": [],
+  "facebook_page": [],
+  "other": [],
+  "errors": [
+    "Página do Facebook Fiorini Odonto & Estética desconectada no Reportei (integração inativa; API retornou integration_expired)"
+  ],
+  "notes": [
+    "Google Ads Fiorini Odonto: conta sem veiculação nas duas semanas (custo, cliques, impressões e conversões zerados). A consulta com comparação devolveu a semana anterior vazia; consultada isoladamente, 29/11–05/12 retornou zeros.",
+    "Meta Ads: investimento caiu 21% (R$ 1.187,02 vs R$ 1.502,82), com menos conversas (38 vs 46) e cliques no link (197 vs 367); 1 lead de formulário (10/12, GO_DEPOIMENTO_MENSAGEM_V3_AGOSTO) vs 0.",
+    "A queda do investimento vem quase toda de GO_BLACKFRIDAY_NOVEMBRO: R$ 35,79 e 2 conversas na semana, contra R$ 349,21 e 15 conversas em 29/11–05/12; as demais campanhas mantiveram o gasto.",
+    "GO_PROTOCOLO_MENSAGEM_V2_JUNHO concentrou 53% do investimento (R$ 628,33) e 12 das 38 conversas (16 na semana anterior).",
+    "Soma do gasto diário 06–12/12 e das campanhas confere com o total da semana (R$ 1.187,02)."
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "client_short": "Instituto Sanrire",
+  "hide_other": ["youtube"],
+  "headline_1": "Semana *mais fraca* no Google.",
+  "headline_2": "Oro-facial reagiu na Meta.",
+  "intro": "Resumo da semana de **06 a 12/12** do Instituto Sanrire em **Meta Ads e Google Ads**, comparando com a semana anterior (29/11 a 05/12).",
+  "highlight": {
+    "number": "14",
+    "label": "CONVERSAS",
+    "title": "*Estética Oro-facial* trouxe *14 das 17 conversas* da Meta.",
+    "text": "Na semana anterior, foram 9. O custo por conversa da campanha caiu para R$ 99,95 (era R$ 155,51), enquanto Facetas ficou com 3 conversas."
+  },
+  "strip": [
+    {"value": "47", "desc": "resultados pagos: 18 na Meta e 29 no Google (antes: 55)"},
+    {"key": "google.conversions", "desc": "conversões no Google Ads (antes: 37)"},
+    {"key": "google.cpa", "desc": "custo por conversão no Google (antes: R$ 43,22)"},
+    {"value": "R$ 99,95", "desc": "custo por conversa em Oro-facial, 36% menor"}
+  ],
+  "s1_intro": "Com investimento estável (R$ 3,7 mil em Meta e Google), os resultados pagos caíram de 55 para **47**. O Google Ads teve **29 conversões** (37 na semana anterior), com custo por conversão de **R$ 54,93**. Na Meta, as conversas se mantiveram em 17, agora puxadas por Estética Oro-facial.",
+  "kpis": [
+    {"value": "47", "suffix": "/55", "label": "Resultados pagos (Meta + Google): esta semana / anterior", "delta": "▼ 15% vs. semana anterior", "tone": "bad"},
+    {"key": "google.conversions", "suffix": "/37", "label": "Conversões no Google Ads"},
+    {"key": "google.cpa", "label": "Custo por conversão no Google"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na Meta"}
+  ],
+  "key_rows": ["google.conversions", "google.cpa", "meta.conversations", "meta.cpconv"],
+  "chart": {"source": "google", "metric": "conversions", "subtitle": "Conversões registradas pelo Google Ads de 29/11 a 12/12"},
+  "footnote1": "Fonte: Reportei (Meta Ads e Google Ads). Custos = investimento ÷ resultado. Fora desta semana: YouTube (dados de 12/12 ainda não chegaram) e as páginas do Facebook, que expiraram no Reportei e precisam ser reconectadas. O Instagram segue desconectado (7.405 seguidores).",
+  "s2_intro": "Duas campanhas na Meta. **Estética Oro-facial** levou 67% da verba e trouxe 14 conversas; **Facetas** trouxe 3.",
+  "leitura": "As duas campanhas inverteram de posição: na semana anterior **Facetas** era a mais eficiente; agora **Estética Oro-facial** converteu melhor (R$ 99,95 contra R$ 224,65 por conversa). No Google, cliques e conversões caíram, e o custo por conversão subiu 27%.",
+  "proximos": [
+    {"title": "Reconectar o orgânico", "text": "As páginas do Facebook expiraram no Reportei e o Instagram segue desconectado. Reconectar para voltar a medir."},
+    {"title": "Rever Facetas", "text": "3 conversas a R$ 224,65 cada. Trocar o criativo ou levar parte da verba para Oro-facial."},
+    {"title": "Revisar o Google Ads", "text": "Analisar termos e campanhas da semana para voltar ao custo por conversão de cerca de R$ 43."}
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "client": "EGO Odontologia",
+  "slug": "ego-odontologia",
+  "project_id": 1330234,
+  "period": {
+    "cur": [
+      "2026-12-06",
+      "2026-12-12"
+    ],
+    "prev": [
+      "2026-11-29",
+      "2026-12-05"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "Clínica EGO - 01",
+      "integration_id": 3788548,
+      "cur": {
+        "spend": 843.2,
+        "reach": 17752,
+        "impressions": 28586,
+        "link_clicks": 937,
+        "conversations": 24,
+        "leads": 0
+      },
+      "prev": {
+        "spend": 757.42,
+        "reach": 15523,
+        "impressions": 25692,
+        "link_clicks": 1037,
+        "conversations": 44,
+        "leads": 2
+      },
+      "daily": [
+        [
+          "2026-11-29",
+          94.62,
+          7,
+          0,
+          159
+        ],
+        [
+          "2026-11-30",
+          142.97,
+          6,
+          0,
+          152
+        ],
+        [
+          "2026-12-01",
+          135.81,
+          7,
+          0,
+          178
+        ],
+        [
+          "2026-12-02",
+          127.69,
+          7,
+          1,
+          160
+        ],
+        [
+          "2026-12-03",
+          102.74,
+          6,
+          0,
+          111
+        ],
+        [
+          "2026-12-04",
+          90.53,
+          9,
+          1,
+          164
+        ],
+        [
+          "2026-12-05",
+          63.06,
+          2,
+          0,
+          113
+        ],
+        [
+          "2026-12-06",
+          107.3,
+          2,
+          0,
+          218
+        ],
+        [
+          "2026-12-07",
+          126.9,
+          5,
+          0,
+          140
+        ],
+        [
+          "2026-12-08",
+          139.08,
+          7,
+          0,
+          190
+        ],
+        [
+          "2026-12-09",
+          111.9,
+          4,
+          0,
+          115
+        ],
+        [
+          "2026-12-10",
+          157.8,
+          2,
+          0,
+          100
+        ],
+        [
+          "2026-12-11",
+          155.22,
+          2,
+          0,
+          109
+        ],
+        [
+          "2026-12-12",
+          45.0,
+          2,
+          0,
+          65
+        ]
+      ],
+      "campaigns": [
+        [
+          "GO_OLDADS_TESTEA",
+          276.63,
+          8,
+          0,
+          838,
+          11241
+        ],
+        [
+          "Go_Dark_mensagemnowpp_promo",
+          253.13,
+          8,
+          0,
+          52,
+          7711
+        ],
+        [
+          "GO_DEPOIMENTO",
+          104.83,
+          2,
+          0,
+          24,
+          2092
+        ],
+        [
+          "GO_IMPLANTES",
+          104.39,
+          5,
+          0,
+          14,
+          3001
+        ],
+        [
+          "GO_PROTOCOLO",
+          104.22,
+          1,
+          0,
+          9,
+          4541
+        ]
+      ]
+    }
+  ],
+  "google_ads": [
+    {
+      "account_name": "Odontologia - EGO",
+      "integration_id": 3833501,
+      "cur": {
+        "cost": 0,
+        "clicks": 0,
+        "impressions": 16,
+        "conversions": 0
+      },
+      "prev": {
+        "cost": 36.79,
+        "clicks": 4,
+        "impressions": 368,
+        "conversions": 0
+      },
+      "daily_columns": [
+        "date",
+        "clicks",
+        "conversions"
+      ],
+      "daily": [
+        [
+          "2026-11-29",
+          0,
+          0
+        ],
+        [
+          "2026-11-30",
+          1,
+          0
+        ],
+        [
+          "2026-12-01",
+          0,
+          0
+        ],
+        [
+          "2026-12-02",
+          0,
+          0
+        ],
+        [
+          "2026-12-03",
+          1,
+          0
+        ],
+        [
+          "2026-12-04",
+          2,
+          0
+        ],
+        [
+          "2026-12-05",
+          0,
+          0
+        ],
+        [
+          "2026-12-06",
+          0,
+          0
+        ],
+        [
+          "2026-12-07",
+          0,
+          0
+        ],
+        [
+          "2026-12-08",
+          0,
+          0
+        ],
+        [
+          "2026-12-09",
+          0,
+          0
+        ],
+        [
+          "2026-12-10",
+          0,
+          0
+        ],
+        [
+          "2026-12-11",
+          0,
+          0
+        ],
+        [
+          "2026-12-12",
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "instagram": [
+    {
+      "account_name": "egoclinicaodontologica",
+      "integration_id": 3789787,
+      "cur": {
+        "reach": 15523,
+        "views": 22348
+      },
+      "prev": {
+        "reach": 9853,
+        "views": 13903
+      },
+      "followers_current": 1157,
+      "followers_delta": 10,
+      "reels": [
+        {
+          "title": "As festas de fim de ano estão chegando: cuide do seu sorriso",
+          "date": "2026-12-08",
+          "reach": 93,
+          "views": 161,
+          "interactions": 19,
+          "eng_rate": 0.2043,
+          "likes": 15,
+          "comments": 3,
+          "shares": 0,
+          "saved": 1,
+          "url": "https://www.instagram.com/reel/Dgs1-d3TU5_/"
+        }
+      ],
+      "posts": [
+        {
+          "title": "Uma transformação que vai muito além de um novo sorriso (facetas)",
+          "date": "2026-12-07",
+          "reach": 93,
+          "views": 226,
+          "interactions": 7,
+          "eng_rate": 0.0753,
+          "likes": 7,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/DgqWGkloBzO/"
+        },
+        {
+          "title": "O melhor presente de Natal pode ir muito além de algo material",
+          "date": "2026-12-10",
+          "reach": 65,
+          "views": 138,
+          "interactions": 6,
+          "eng_rate": 0.0923,
+          "likes": 6,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/Dgx9_swzU5t/"
+        }
+      ],
+      "extra": [
+        {
+          "label_pt": "Visitas ao perfil",
+          "cur": 101,
+          "prev": 70
+        },
+        {
+          "label_pt": "Novos seguidores",
+          "cur": 10,
+          "prev": 9
+        },
+        {
+          "label_pt": "Reels publicados",
+          "cur": 1,
+          "prev": 1
+        }
+      ]
+    }
+  ],
+  "facebook_page": [
+    {
+      "account_name": "EGO Odontologia",
+      "integration_id": 3788544,
+      "cur": {
+        "page_reach": 19401,
+        "media_views": 23259,
+        "posts": 3
+      },
+      "prev": {
+        "page_reach": 17450,
+        "media_views": 21120,
+        "posts": 4
+      }
+    }
+  ],
+  "other": [],
+  "errors": [],
+  "notes": [
+    "Meta Ads: soma do investimento diário de CUR (R$ 843,20) confere com o total da conta. Investimento +11% (R$ 843,20 × R$ 757,42), mas conversas caíram de 44 para 24 e não houve leads na semana (2 na anterior).",
+    "Meta Ads: GO_OLDADS_TESTEA (R$ 276,63; 8 conversas; 838 cliques) e Go_Dark_mensagemnowpp_promo (R$ 253,13; 8 conversas) concentraram o investimento; GO_CAMPANHA_SORRISSO2027_ClicktoWpp não veiculou na semana. 12/12 teve só R$ 45,00 de investimento.",
+    "Meta Ads: semana anterior revisada pela API (R$ 757,42 em vez de R$ 757,40; 05/12 = R$ 63,06).",
+    "Google Ads: sem custo na semana atual (R$ 0; 0 campanhas com veiculação no compare_periods), 16 impressões e 0 cliques; semana anterior R$ 36,79 e 4 cliques. Cliques diários via gráfico do Reportei (só traz datas até 07/12; demais dias = 0); gráfico de conversões sem dados (no_data), preenchido com 0.",
+    "Instagram: 1 reel e 2 posts de feed publicados na semana; followers_delta = novos seguidores no período (10). Alcance (soma diária) conferido pelo gráfico diário: 15.523."
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "client_short": "D’Placido Odonto",
+  "headline_1": "*81 conversas* com a mesma verba.",
+  "headline_2": "Instagram sem posts no feed.",
+  "intro": "Resumo da semana de **06 a 12/12** da D’Placido Odonto nos **anúncios Meta e Instagram**, comparando com a semana anterior (29/11 a 05/12).",
+  "highlight": {
+    "number": "26",
+    "label": "CONVERSAS",
+    "title": "*Protocolo* trouxe *26 conversas* e 6 leads, a R$ 5,37 por conversa.",
+    "text": "Segue como a campanha mais eficiente da conta, com 19% da verba. Base Antiga também converteu bem: 15 conversas a R$ 6,97."
+  },
+  "strip": [
+    {
+      "key": "meta.conversations",
+      "desc": "conversas iniciadas pelos anúncios (semana anterior: 76)"
+    },
+    {
+      "key": "meta.cpconv",
+      "desc": "custo médio por conversa, 6% menor"
+    },
+    {
+      "value": "R$ 5,37",
+      "desc": "custo por conversa em Protocolo, a melhor campanha"
+    },
+    {
+      "value": "0 posts",
+      "desc": "no feed e nos Reels nesta semana (42 stories)"
+    }
+  ],
+  "s1_intro": "Com o **mesmo investimento** (R$ 734), as conversas subiram de 76 para **81** e o custo por conversa caiu para **R$ 9,06**. No Instagram, a semana não teve Reels nem posts no feed (só stories), e alcance e visitas ao perfil caíram.",
+  "kpis": [
+    {
+      "key": "meta.conversations",
+      "suffix": "/76",
+      "label": "Conversas iniciadas: esta semana / anterior"
+    },
+    {
+      "key": "meta.cpconv",
+      "label": "Custo por conversa na semana"
+    },
+    {
+      "key": "meta.spend",
+      "label": "Investimento em anúncios Meta"
+    },
+    {
+      "key": "ig.reach",
+      "label": "Alcance do Instagram na semana"
+    }
+  ],
+  "key_rows": [
+    "meta.conversations",
+    "meta.cpconv"
+  ],
+  "footnote1": "Fonte: Reportei (Meta Ads e Instagram Business). Custos = investimento ÷ resultado. O Instagram teve 42 stories na semana (79 na anterior) e nenhum Reels ou post de feed.",
+  "s2_intro": "**Protocolo** e **Base Antiga** tiveram o menor custo por conversa; **Depoimentos** segue com a maior verba.",
+  "leitura": "O melhor dia foi quarta (09/12), com 20 conversas. **Protocolo** (R$ 5,37) e **Base Antiga** (R$ 6,97) convertem bem mais barato que **Depoimentos** (R$ 14,40). No orgânico, a semana sem posts no feed coincidiu com a queda de 43% no alcance do Instagram.",
+  "proximos": [
+    {
+      "title": "Voltar a publicar",
+      "text": "Retomar Reels e posts no feed, intercalando odontologia e os conteúdos que mais engajaram nas últimas semanas."
+    },
+    {
+      "title": "Mais verba para Protocolo",
+      "text": "Seguir reforçando Protocolo e Base Antiga, as campanhas de menor custo por conversa."
+    },
+    {
+      "title": "Rever Depoimentos",
+      "text": "A campanha de maior verba está em R$ 14,40 por conversa. Testar novos criativos."
+    }
+  ]
+}

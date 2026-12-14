@@ -1,0 +1,37 @@
+{
+  "client_short": "Fiorini Odontologia",
+  "hide_campaigns": true,
+  "headline_1": "Menos verba, *custo controlado*.",
+  "headline_2": "38 conversas na semana.",
+  "intro": "Resumo da semana de **06 a 12/12** da Fiorini Odontologia nos **anúncios Meta**, comparando com a semana anterior (29/11 a 05/12).",
+  "highlight": {
+    "number": "38",
+    "label": "CONVERSAS",
+    "title": "*38 conversas* com custo de *R$ 31,24* cada.",
+    "text": "Com investimento 21% menor (R$ 1.187), o custo por conversa caiu um pouco (era R$ 32,67). Quarta-feira (09/12) foi o melhor dia, com 10 conversas."
+  },
+  "strip": [
+    {"key": "meta.conversations", "desc": "conversas iniciadas pelos anúncios (semana anterior: 46)"},
+    {"key": "meta.cpconv", "desc": "custo médio por conversa, 4% menor"},
+    {"key": "meta.spend", "desc": "investidos na Meta Ads na semana (21% a menos)"},
+    {"value": "22,5 mil", "desc": "pessoas alcançadas pelos anúncios"}
+  ],
+  "s1_intro": "A semana teve **investimento 21% menor** (R$ 1.187) e, com ele, menos conversas: **38**, contra 46. O custo por conversa, porém, ficou um pouco menor (**R$ 31,24**). Os cliques no link caíram 46%, o que encareceu o clique.",
+  "kpis": [
+    {"key": "meta.conversations", "suffix": "/46", "label": "Conversas iniciadas: esta semana / anterior"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
+    {"key": "meta.spend", "label": "Investimento em anúncios Meta"},
+    {"key": "meta.reach", "label": "Pessoas alcançadas pelos anúncios"}
+  ],
+  "key_rows": ["meta.conversations", "meta.cpconv"],
+  "footnote1": "Fonte: Reportei (Meta Ads). Custos por conversa e por clique calculados como investimento ÷ resultado. O Google Ads não teve veiculação nas duas semanas e a página do Facebook segue desconectada do Reportei.",
+  "s2_eyebrow": "LEITURA E PRÓXIMOS PASSOS",
+  "s2_title": "O que *fazer* agora",
+  "s2_intro": "",
+  "leitura": "A queda nas conversas acompanhou a redução de verba, e a eficiência se manteve: cada conversa custou R$ 31,24. O ponto de atenção são os **cliques**, que caíram quase pela metade: os anúncios seguem sendo vistos, mas levam menos gente até a conversa. O melhor dia foi quarta (09/12), com 10 conversas.",
+  "proximos": [
+    {"title": "Recompor a verba", "text": "Avaliar voltar ao investimento das semanas anteriores para recuperar o volume de conversas em dezembro."},
+    {"title": "Criativos novos", "text": "Renovar as peças com o tema de fim de ano para recuperar a taxa de clique."},
+    {"title": "Reconectar canais", "text": "Reconectar a página do Facebook no Reportei e decidir se o Google Ads volta a rodar."}
+  ]
+}

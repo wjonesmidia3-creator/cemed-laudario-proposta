@@ -1,0 +1,225 @@
+{
+  "client": "D`placido",
+  "slug": "dplacido",
+  "project_id": 1302453,
+  "period": {
+    "cur": [
+      "2026-12-06",
+      "2026-12-12"
+    ],
+    "prev": [
+      "2026-11-29",
+      "2026-12-05"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "D`Placido Odonto - Principal",
+      "integration_id": 3698205,
+      "cur": {
+        "spend": 733.53,
+        "reach": 12485,
+        "impressions": 21661,
+        "link_clicks": 311,
+        "conversations": 81,
+        "leads": 10
+      },
+      "prev": {
+        "spend": 733.05,
+        "reach": 13901,
+        "impressions": 22193,
+        "link_clicks": 354,
+        "conversations": 76,
+        "leads": 6
+      },
+      "daily": [
+        [
+          "2026-11-29",
+          100.78,
+          7,
+          0,
+          39
+        ],
+        [
+          "2026-11-30",
+          142.54,
+          6,
+          0,
+          56
+        ],
+        [
+          "2026-12-01",
+          167.36,
+          18,
+          2,
+          72
+        ],
+        [
+          "2026-12-02",
+          107.51,
+          17,
+          2,
+          62
+        ],
+        [
+          "2026-12-03",
+          88.29,
+          7,
+          1,
+          32
+        ],
+        [
+          "2026-12-04",
+          65.42,
+          13,
+          0,
+          51
+        ],
+        [
+          "2026-12-05",
+          61.15,
+          8,
+          1,
+          42
+        ],
+        [
+          "2026-12-06",
+          94.81,
+          15,
+          0,
+          38
+        ],
+        [
+          "2026-12-07",
+          132.27,
+          5,
+          0,
+          19
+        ],
+        [
+          "2026-12-08",
+          152.02,
+          10,
+          1,
+          36
+        ],
+        [
+          "2026-12-09",
+          126.6,
+          20,
+          4,
+          68
+        ],
+        [
+          "2026-12-10",
+          101.89,
+          12,
+          1,
+          61
+        ],
+        [
+          "2026-12-11",
+          71.98,
+          10,
+          1,
+          41
+        ],
+        [
+          "2026-12-12",
+          53.96,
+          9,
+          3,
+          48
+        ]
+      ],
+      "campaigns": [
+        [
+          "[OZ] [DEPOIMENTOS] [NOVA]",
+          244.88,
+          17,
+          4,
+          124,
+          5972
+        ],
+        [
+          "[OZ] [INVISALIGN]",
+          139.86,
+          12,
+          0,
+          19,
+          3241
+        ],
+        [
+          "[OZ] [PROTOCOLO]",
+          139.57,
+          26,
+          6,
+          126,
+          4327
+        ],
+        [
+          "[OZ] [SEDAÇÃO]",
+          104.69,
+          11,
+          0,
+          20,
+          3494
+        ],
+        [
+          "[OZ] Base Antiga – Top Leads",
+          104.53,
+          15,
+          0,
+          22,
+          4627
+        ]
+      ]
+    }
+  ],
+  "google_ads": [],
+  "instagram": [
+    {
+      "account_name": "dralucianadeplacido",
+      "integration_id": 3698229,
+      "cur": {
+        "reach": 4963,
+        "views": 10904
+      },
+      "prev": {
+        "reach": 8730,
+        "views": 24002
+      },
+      "followers_current": 2278,
+      "followers_delta": -3,
+      "reels": [],
+      "posts": [],
+      "extra": [
+        {
+          "label_pt": "Visitas ao perfil",
+          "cur": 84,
+          "prev": 232
+        },
+        {
+          "label_pt": "Novos seguidores",
+          "cur": -3,
+          "prev": 16
+        },
+        {
+          "label_pt": "Reels publicados",
+          "cur": 0,
+          "prev": 2
+        }
+      ]
+    }
+  ],
+  "facebook_page": [],
+  "other": [],
+  "errors": [],
+  "notes": [
+    "Instagram: nenhum reel ou post de feed/carrossel publicado em 06–12/12 (tabelas de reels e posts vazias; reels publicados 0 vs 2; a consulta de 29/11–12/12 só traz publicações até 05/12). Houve 42 stories na semana (vs 79).",
+    "Instagram sem publicações no feed: alcance caiu de 8.730 para 4.963 e views de 24.002 para 10.904; visitas ao perfil 84 vs 232; saldo de -3 seguidores (vs +16). Alcance pago = 0 nas duas semanas.",
+    "Meta Ads: investimento estável (R$ 733,53 vs R$ 733,05) com mais conversas (81 vs 76) e mais leads de formulário (10 vs 6); alcance 12.485 vs 13.901 e cliques no link 311 vs 354.",
+    "[OZ] [PROTOCOLO] (R$ 139,57) gerou 26 conversas e 6 leads; [OZ] [DEPOIMENTOS] [NOVA] (R$ 244,88, maior investimento) gerou 17 conversas e 4 leads. Melhor dia: 09/12 (20 conversas e 4 leads).",
+    "Soma do gasto diário 06–12/12 e das campanhas confere com o total da semana (R$ 733,53). Valores de 29/11–05/12 atualizados pela Meta (gasto R$ 733,05; no relatório anterior constava R$ 732,98)."
+  ]
+}

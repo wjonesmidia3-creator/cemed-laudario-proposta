@@ -1,0 +1,87 @@
+{
+  "client_short": "All Star Concept",
+  "hide_data": [
+    "meta_ads",
+    "google_ads",
+    "other",
+    "facebook_page"
+  ],
+  "headline_1": "*37 reservas* pelo site.",
+  "headline_2": "E o perfil passou de 1.000 seguidores.",
+  "intro": "Resumo da semana de **06 a 12/12** da All Star Concept: **reservas pelo site (Pixel)** e **Instagram**, comparando com a semana anterior (29/11 a 05/12).",
+  "highlight": {
+    "number": "37",
+    "label": "RESERVAS",
+    "title": "O Pixel registrou *37 reservas* pelo site, contra 3 na semana anterior.",
+    "text": "Foram 290 visitas à página de reservas, e 12,8% delas viraram reserva. As reservas cresceram ao longo da semana, com pico de 9 no sábado (12/12)."
+  },
+  "strip": [
+    {
+      "value": "37 reservas",
+      "desc": "registradas pelo Pixel no site (antes: 3)"
+    },
+    {
+      "value": "12,8%",
+      "desc": "das visitas à página viraram reserva"
+    },
+    {
+      "value": "11,1 mil",
+      "desc": "contas alcançadas no Instagram, 43% a mais"
+    },
+    {
+      "value": "1.014",
+      "desc": "seguidores no Instagram (+28 na semana)"
+    }
+  ],
+  "s1_intro": "A semana teve **37 reservas** registradas pelo Pixel no site, com **290 visitas** à página de reservas. No Instagram, o alcance subiu **43%** (11,1 mil contas) e o perfil passou de **1.000 seguidores**.",
+  "kpis": [
+    {
+      "key": "pixel.bookings",
+      "suffix": "/3",
+      "label": "Reservas pelo site: esta semana / anterior"
+    },
+    {
+      "key": "pixel.rate",
+      "label": "Visitas à página que viraram reserva"
+    },
+    {
+      "key": "ig.reach",
+      "label": "Contas alcançadas no Instagram"
+    },
+    {
+      "key": "ig.x1",
+      "suffix": "/38",
+      "label": "Novos seguidores: esta semana / anterior (total: 1.014)"
+    }
+  ],
+  "key_rows": [
+    "pixel.bookings",
+    "pixel.rate",
+    "ig.reach"
+  ],
+  "chart": {
+    "source": "pixel",
+    "metric": "bookings",
+    "subtitle": "Reservas registradas pelo Pixel da Meta de 29/11 a 12/12 (a campanha de reservas começou em 04/12)"
+  },
+  "footnote1": "Fonte: Reportei (Pixel da Meta e Instagram Business). Reserva = agendamento no site registrado pelo Pixel e atribuído aos anúncios. A campanha de reservas começou em 04/12.",
+  "s2_eyebrow": "CONTEÚDO",
+  "s2_title": "O que *engajou* na semana",
+  "s2_intro": "Cinco Reels e dois posts. O Reels de apresentação do **Ricardo** teve 270 interações e 87 comentários.",
+  "content_max": 3,
+  "leitura": "As reservas cresceram ao longo da semana e a taxa de reserva quase dobrou (de 6,5% para 12,8%). No Instagram, apresentar a equipe segue engajando mais: o Reels do **Ricardo** teve 24% de engajamento.",
+  "proximos": [
+    {
+      "title": "Acompanhar as reservas",
+      "text": "Cruzar as reservas do Pixel com a agenda do salão para confirmar comparecimento e os serviços mais procurados."
+    },
+    {
+      "title": "Equipe em destaque",
+      "text": "Seguir apresentando as profissionais, o formato que mais gerou comentários e interações."
+    },
+    {
+      "title": "Reels de resultado",
+      "text": "Manter os Reels de transformação (tratamento, loiro, cor) para sustentar o alcance."
+    }
+  ]
+}
