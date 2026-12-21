@@ -1,0 +1,47 @@
+{
+  "client": "Studio A",
+  "slug": "studio-a",
+  "project_id": 1363742,
+  "period": {
+    "cur": [
+      "2026-12-13",
+      "2026-12-19"
+    ],
+    "prev": [
+      "2026-12-06",
+      "2026-12-12"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "Studio A",
+      "integration_id": 3893282,
+      "cur": {
+        "spend": 0,
+        "reach": 0,
+        "impressions": 0,
+        "link_clicks": 0,
+        "conversations": 0,
+        "leads": 0
+      },
+      "prev": {
+        "spend": 0,
+        "reach": 0,
+        "impressions": 0,
+        "link_clicks": 0,
+        "conversations": 0,
+        "leads": 0
+      }
+    }
+  ],
+  "google_ads": [],
+  "instagram": [],
+  "facebook_page": [],
+  "other": [],
+  "errors": [],
+  "notes": [
+    "Projeto novo no Reportei: a única integração é a conta Meta Ads \"Studio A\" (act_1430104457014459), conectada em 16/12/2026 (list_integrations conferido: sem Instagram, Página do Facebook, Google Ads ou outras plataformas).",
+    "Meta Ads: conta sem veiculação nas duas semanas (API sem dados de 06/12 a 19/12; nenhuma campanha com entrega em nenhuma das semanas). Valores zerados; diário e campanhas não coletados.",
+    "Meta Ads (histórico, para contexto): a única campanha com entrega é \"[OZ] [INSTA] | GERAL\" (resultado = conversas iniciadas por mensagem): R$ 674,53, 39 conversas e 41.449 impressões entre 01/09 e 31/10/2026, sendo R$ 66,82 em outubro. Nenhum investimento desde 01/11/2026."
+  ]
+}

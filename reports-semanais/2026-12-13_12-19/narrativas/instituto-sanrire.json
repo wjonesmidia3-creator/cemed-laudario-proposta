@@ -1,0 +1,152 @@
+{
+  "client_short": "Instituto Sanrire",
+  "hide_other": [
+    "youtube"
+  ],
+  "hide_campaigns": true,
+  "group_first": "Google",
+  "group_titles": {
+    "Anúncios · Meta Ads": "Meta Ads · visão geral"
+  },
+  "table_exclude": [
+    "meta.link_clicks",
+    "meta.cpc",
+    "meta.reach",
+    "meta.impressions"
+  ],
+  "headline_1": "Google com *39 conversões*.",
+  "headline_2": "Mês com 75% mais contatos no WhatsApp.",
+  "intro": "Análise do **Google Ads** do Instituto Sanrire na semana de **13 a 19/12**, comparando com a semana anterior (06 a 12/12), com resumo do mês e visão geral da **Meta**.",
+  "highlight": {
+    "number": "28",
+    "label": "CONTATOS",
+    "title": "*28 contatos pelo WhatsApp* em dezembro, contra 16 no mesmo período de novembro.",
+    "text": "No mês (01 a 19/12), o Google Ads gastou 3% menos e o custo por contato caiu de R$ 288,92 para R$ 160,84. Na semana, foram 9 contatos (8 na anterior)."
+  },
+  "strip": [
+    {
+      "value": "39",
+      "desc": "conversões no Google na semana (antes: 29)"
+    },
+    {
+      "value": "9",
+      "desc": "contatos pelo WhatsApp na semana (antes: 8)"
+    },
+    {
+      "value": "33 de 39",
+      "desc": "conversões vieram da campanha PMax"
+    },
+    {
+      "value": "21 conversas",
+      "desc": "na Meta (17 na semana anterior)"
+    }
+  ],
+  "s1_intro": "No Google Ads, a semana teve investimento **10% maior** (R$ 1.755) e **39 conversões**, contra 29. Desse total, **9 são contatos pelo WhatsApp** (8 na semana anterior) e 30 são visitas às páginas. Na Meta, as conversas subiram de 17 para 21.",
+  "kpis": [
+    {
+      "key": "google.x0",
+      "suffix": "/8",
+      "label": "Contatos pelo WhatsApp (Google): esta semana / anterior"
+    },
+    {
+      "key": "google.conversions",
+      "suffix": "/29",
+      "label": "Conversões no Google (WhatsApp + visitas)"
+    },
+    {
+      "key": "google.x2",
+      "label": "Custo por contato no WhatsApp"
+    },
+    {
+      "key": "google.cost",
+      "label": "Investimento no Google Ads"
+    }
+  ],
+  "key_rows": [
+    "google.x0",
+    "google.x2",
+    "google.conversions"
+  ],
+  "chart": {
+    "source": "google",
+    "metric": "conversions",
+    "title": "Conversões no Google Ads por dia",
+    "subtitle": "Contatos pelo WhatsApp + visitas às páginas, de 06 a 19/12"
+  },
+  "footnote1": "Fonte: Reportei (Google Ads e Meta Ads). No Google, “conversões” somam contatos pelo WhatsApp e visitas às páginas de procedimento. Custos = investimento ÷ resultado. Fora desta semana: YouTube (falta 19/12) e Facebook/Instagram (desconectados no Reportei).",
+  "extra_blocks": [
+    {
+      "type": "section",
+      "num": "02",
+      "eyebrow": "GOOGLE ADS · SEMANA",
+      "title": "Campanhas e *conversões*",
+      "intro": "**PMax** trouxe 33 das 39 conversões com 20% da verba (R$ 10,60 por conversão). A pesquisa de **Implante** quase dobrou o investimento (R$ 754) e trouxe 5 conversões; **Termos Gerais**, **Endodontia** e **BM** somaram R$ 470 sem conversão."
+    },
+    {
+      "type": "table",
+      "table": "campaigns"
+    },
+    {
+      "type": "table",
+      "table": "procedures"
+    },
+    {
+      "type": "table",
+      "table": "keywords"
+    },
+    {
+      "type": "section",
+      "num": "03",
+      "eyebrow": "RESUMO DO MÊS",
+      "title": "Dezembro *até agora*",
+      "intro": "De **01 a 19/12**, comparado com o mesmo período de novembro (01 a 19/11). O Google gastou **3% menos** e trouxe **97 conversões** (80 em novembro), com os contatos pelo WhatsApp passando de 16 para **28**."
+    },
+    {
+      "type": "kpis",
+      "kpis": [
+        {
+          "value": "28",
+          "suffix": "/16",
+          "label": "Contatos pelo WhatsApp no mês: dezembro / novembro",
+          "delta": "▲ 75% vs. novembro",
+          "tone": "good"
+        },
+        {
+          "value": "R$ 160,84",
+          "label": "Custo por contato no WhatsApp (novembro: R$ 288,92)",
+          "delta": "▼ 44% vs. novembro",
+          "tone": "good"
+        },
+        {
+          "value": "97",
+          "suffix": "/80",
+          "label": "Conversões no mês (WhatsApp + visitas)",
+          "delta": "▲ 21% vs. novembro",
+          "tone": "good"
+        },
+        {
+          "value": "R$ 4.503,39",
+          "label": "Investimento no Google no mês (novembro: R$ 4.622,69)",
+          "delta": "▼ 3% vs. novembro",
+          "tone": "neutral"
+        }
+      ]
+    }
+  ],
+  "skip_s2": true,
+  "leitura": "A **PMax** segue sustentando o resultado (R$ 10,60 por conversão), enquanto a pesquisa de **Implante** ganhou verba e ficou cara (R$ 150,84 por conversão). O que mais importa são os contatos pelo **WhatsApp**: no mês, o custo por contato caiu 44%, mas na semana ficou em R$ 194,95, ainda alto.",
+  "proximos": [
+    {
+      "title": "Mais verba na PMax",
+      "text": "Seguir levando verba das campanhas de pesquisa sem conversão para a PMax."
+    },
+    {
+      "title": "Rever Implante",
+      "text": "A pesquisa de Implante quase dobrou a verba e trouxe 5 conversões. Revisar lances e termos."
+    },
+    {
+      "title": "Medir o que importa",
+      "text": "Usar o contato pelo WhatsApp como conversão principal e deixar as visitas às páginas como secundárias."
+    }
+  ]
+}

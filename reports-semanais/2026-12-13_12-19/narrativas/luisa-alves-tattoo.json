@@ -1,0 +1,73 @@
+{
+  "client_short": "Luisa Alves Tattoo",
+  "headline_1": "*111 conversas* a R$ 3,15.",
+  "headline_2": "E o Instagram voltou a postar.",
+  "intro": "Resumo da semana de **13 a 19/12** da Luisa Alves Tattoo nos **anúncios Meta, Instagram e Facebook**, comparando com a semana anterior (06 a 12/12).",
+  "highlight": {
+    "number": "111",
+    "label": "CONVERSAS",
+    "title": "*111 conversas* com o mesmo investimento, a *R$ 3,15* cada.",
+    "text": "Um pouco abaixo da semana anterior (126), com média de 16 por dia. A campanha de Black de Novembro segue no ar em dezembro."
+  },
+  "strip": [
+    {
+      "key": "meta.conversations",
+      "desc": "conversas iniciadas pelos anúncios (semana anterior: 126)"
+    },
+    {
+      "key": "meta.cpconv",
+      "desc": "custo médio por conversa (antes: R$ 2,78)"
+    },
+    {
+      "value": "+40",
+      "desc": "novos seguidores no Instagram (623 no total)"
+    },
+    {
+      "value": "6 posts",
+      "desc": "5 trabalhos no feed e 1 Reels de agenda aberta"
+    }
+  ],
+  "s1_intro": "Com o **mesmo investimento** (R$ 350), foram **111 conversas** (126 na semana anterior), a R$ 3,15 cada. Com a volta das publicações, o Instagram teve alcance **16% maior** e 40 novos seguidores, e o Facebook, alcance 46% maior.",
+  "kpis": [
+    {
+      "key": "meta.conversations",
+      "suffix": "/126",
+      "label": "Conversas iniciadas: esta semana / anterior"
+    },
+    {
+      "key": "meta.cpconv",
+      "label": "Custo por conversa na semana"
+    },
+    {
+      "key": "ig.x1",
+      "label": "Novos seguidores no Instagram"
+    },
+    {
+      "key": "fb.page_reach",
+      "label": "Alcance da página no Facebook"
+    }
+  ],
+  "key_rows": [
+    "meta.conversations",
+    "meta.cpconv",
+    "ig.reach"
+  ],
+  "footnote1": "Fonte: Reportei (Meta Ads, Instagram Business e Página do Facebook). Custos = investimento ÷ resultado. Números dos posts acumulados até 21/12.",
+  "s2_intro": "Toda a verba segue na campanha **Black de Novembro**. No Instagram, 5 posts de trabalhos e o Reels de agenda aberta.",
+  "content_max": 1,
+  "leitura": "A campanha segue com custo baixo, mas o volume caiu no fim da semana (9 conversas na sexta). A campanha é a mesma desde novembro, e a nova linha de criativos deve ajudar a manter o ritmo. No Instagram, os posts de trabalhos tiveram engajamento acima de 10%.",
+  "proximos": [
+    {
+      "title": "Fotos das tattoos",
+      "text": "Usar as fotos dos trabalhos recentes, como as do feed desta semana, na nova linha de criativos."
+    },
+    {
+      "title": "Teste A/B de criativos",
+      "text": "Carrossel, estático, vídeo animado e outros formatos, rodando em teste A/B na campanha."
+    },
+    {
+      "title": "Constância no feed",
+      "text": "Manter a frequência de posts desta semana, que teve 40 novos seguidores."
+    }
+  ]
+}

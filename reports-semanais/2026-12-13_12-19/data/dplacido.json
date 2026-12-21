@@ -1,0 +1,240 @@
+{
+  "client": "D`placido",
+  "slug": "dplacido",
+  "project_id": 1302453,
+  "period": {
+    "cur": [
+      "2026-12-13",
+      "2026-12-19"
+    ],
+    "prev": [
+      "2026-12-06",
+      "2026-12-12"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "D`Placido Odonto - Principal",
+      "integration_id": 3698205,
+      "cur": {
+        "spend": 732.74,
+        "reach": 13174,
+        "impressions": 22205,
+        "link_clicks": 425,
+        "conversations": 84,
+        "leads": 13
+      },
+      "prev": {
+        "spend": 733.55,
+        "reach": 12485,
+        "impressions": 21665,
+        "link_clicks": 311,
+        "conversations": 81,
+        "leads": 10
+      },
+      "daily": [
+        [
+          "2026-12-06",
+          94.81,
+          15,
+          0,
+          38
+        ],
+        [
+          "2026-12-07",
+          132.27,
+          5,
+          0,
+          19
+        ],
+        [
+          "2026-12-08",
+          152.02,
+          10,
+          1,
+          36
+        ],
+        [
+          "2026-12-09",
+          126.6,
+          20,
+          4,
+          68
+        ],
+        [
+          "2026-12-10",
+          101.89,
+          12,
+          1,
+          61
+        ],
+        [
+          "2026-12-11",
+          71.99,
+          10,
+          1,
+          41
+        ],
+        [
+          "2026-12-12",
+          53.97,
+          9,
+          3,
+          48
+        ],
+        [
+          "2026-12-13",
+          90.8,
+          15,
+          3,
+          60
+        ],
+        [
+          "2026-12-14",
+          168.03,
+          15,
+          5,
+          80
+        ],
+        [
+          "2026-12-15",
+          161.46,
+          15,
+          1,
+          70
+        ],
+        [
+          "2026-12-16",
+          119.34,
+          16,
+          4,
+          95
+        ],
+        [
+          "2026-12-17",
+          83.71,
+          9,
+          0,
+          52
+        ],
+        [
+          "2026-12-18",
+          52.69,
+          10,
+          0,
+          47
+        ],
+        [
+          "2026-12-19",
+          56.71,
+          4,
+          0,
+          21
+        ]
+      ],
+      "campaigns": [
+        [
+          "[OZ] [DEPOIMENTOS] [NOVA]",
+          244.51,
+          26,
+          7,
+          191,
+          5844
+        ],
+        [
+          "[OZ] [INVISALIGN]",
+          139.73,
+          12,
+          1,
+          45,
+          4038
+        ],
+        [
+          "[OZ] [PROTOCOLO]",
+          139.28,
+          28,
+          4,
+          151,
+          5122
+        ],
+        [
+          "[OZ] Base Antiga – Top Leads",
+          104.64,
+          9,
+          1,
+          22,
+          3906
+        ],
+        [
+          "[OZ] [SEDAÇÃO]",
+          104.58,
+          9,
+          0,
+          16,
+          3295
+        ]
+      ]
+    }
+  ],
+  "google_ads": [],
+  "instagram": [
+    {
+      "account_name": "dralucianadeplacido",
+      "integration_id": 3698229,
+      "cur": {
+        "reach": 1912,
+        "views": 8448
+      },
+      "prev": {
+        "reach": 4963,
+        "views": 10904
+      },
+      "followers_current": 2280,
+      "followers_delta": 1,
+      "reels": [
+        {
+          "title": "Dica boa é aquela que a gente compartilha!",
+          "date": "2026-12-19",
+          "reach": 1023,
+          "views": 1538,
+          "interactions": 183,
+          "eng_rate": 0.1789,
+          "likes": 40,
+          "comments": 25,
+          "shares": 110,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DhIBN0OB0Oc/"
+        }
+      ],
+      "posts": [],
+      "extra": [
+        {
+          "label_pt": "Visitas ao perfil",
+          "cur": 58,
+          "prev": 84
+        },
+        {
+          "label_pt": "Novos seguidores",
+          "cur": 1,
+          "prev": -3
+        },
+        {
+          "label_pt": "Reels publicados",
+          "cur": 1,
+          "prev": 0
+        }
+      ]
+    }
+  ],
+  "facebook_page": [],
+  "other": [],
+  "errors": [],
+  "notes": [
+    "Instagram: 1 reel publicado na semana (sábado 19/12, \"Dica boa é aquela que a gente compartilha!\"), contra nenhum em 06–12/12; nenhum post de feed/carrossel. O reel teve 1.023 de alcance, 1.538 views, 183 interações e 110 compartilhamentos (números acumulados informados pela plataforma na coleta, em 21/12). Stories: 58 na semana (vs 42).",
+    "Mesmo com o reel e mais stories, o alcance do perfil na semana caiu de 4.963 para 1.912 (-61%) e as views de 10.904 para 8.448 (-23%); visitas ao perfil 58 vs 84; saldo de +1 seguidor (vs -3), total 2.280. O reel saiu no último dia da semana, então quase todo o seu alcance fica fora de 13–19/12. Alcance pago = 0 nas duas semanas.",
+    "Meta Ads: investimento estável (R$ 732,74 vs R$ 733,55) com mais conversas (84 vs 81) e mais leads de formulário (13 vs 10); cliques no link subiram 37% (425 vs 311) e o alcance 5,5% (13.174 vs 12.485). Custo por conversa R$ 8,72 (vs R$ 9,06).",
+    "[OZ] [PROTOCOLO] (R$ 139,28) gerou 28 conversas e 4 leads; [OZ] [DEPOIMENTOS] [NOVA] (R$ 244,51, maior investimento) gerou 26 conversas e 7 leads; [OZ] [INVISALIGN] 12 conversas e 1 lead; [OZ] [SEDAÇÃO] e [OZ] Base Antiga – Top Leads 9 conversas cada.",
+    "Melhor dia: segunda 14/12 (R$ 168,03, 15 conversas e 5 leads); quarta 16/12 teve 16 conversas e 4 leads. Sábado 19/12 foi o dia mais fraco (4 conversas).",
+    "Soma do gasto diário 13–19/12 e das campanhas confere com o total da semana (R$ 732,74). Valores de 06–12/12 atualizados pela Meta (gasto R$ 733,55, impressões 21.665; no relatório anterior constavam R$ 733,53 e 21.661)."
+  ]
+}

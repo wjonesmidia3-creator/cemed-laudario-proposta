@@ -1,0 +1,818 @@
+{
+  "client": "Instituto Sanrire",
+  "slug": "instituto-sanrire",
+  "project_id": 1292582,
+  "period": {
+    "cur": [
+      "2026-12-13",
+      "2026-12-19"
+    ],
+    "prev": [
+      "2026-12-06",
+      "2026-12-12"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "CA 03 - SANRIRE",
+      "integration_id": 3845075,
+      "cur": {
+        "spend": 2073.5,
+        "reach": 16459,
+        "impressions": 32409,
+        "link_clicks": 292,
+        "conversations": 21,
+        "leads": 2
+      },
+      "prev": {
+        "spend": 2073.3,
+        "reach": 16685,
+        "impressions": 29461,
+        "link_clicks": 232,
+        "conversations": 17,
+        "leads": 1
+      },
+      "daily": [
+        [
+          "2026-12-06",
+          265.4,
+          2,
+          0,
+          31
+        ],
+        [
+          "2026-12-07",
+          482.09,
+          5,
+          1,
+          43
+        ],
+        [
+          "2026-12-08",
+          294.12,
+          2,
+          0,
+          35
+        ],
+        [
+          "2026-12-09",
+          295.6,
+          1,
+          0,
+          23
+        ],
+        [
+          "2026-12-10",
+          228.83,
+          1,
+          0,
+          43
+        ],
+        [
+          "2026-12-11",
+          274.32,
+          4,
+          0,
+          30
+        ],
+        [
+          "2026-12-12",
+          232.94,
+          2,
+          0,
+          27
+        ],
+        [
+          "2026-12-13",
+          243.77,
+          4,
+          1,
+          39
+        ],
+        [
+          "2026-12-14",
+          292.54,
+          0,
+          0,
+          28
+        ],
+        [
+          "2026-12-15",
+          404.81,
+          5,
+          0,
+          62
+        ],
+        [
+          "2026-12-16",
+          293.96,
+          1,
+          0,
+          32
+        ],
+        [
+          "2026-12-17",
+          300.32,
+          3,
+          0,
+          47
+        ],
+        [
+          "2026-12-18",
+          261.39,
+          4,
+          0,
+          29
+        ],
+        [
+          "2026-12-19",
+          276.71,
+          4,
+          1,
+          55
+        ]
+      ],
+      "campaigns": [
+        [
+          "[ESTÉTICA ORO-FACIAL] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+          1399.17,
+          14,
+          2,
+          190,
+          25251
+        ],
+        [
+          "[FACETAS] [ANDRÔMEDA] [ABERTA] [ENGAJAMENTO]",
+          674.33,
+          7,
+          0,
+          102,
+          7158
+        ]
+      ]
+    },
+    {
+      "account_name": "CONTA DE ANÚNCIO 02 - SANRIRE - 20/10/23",
+      "integration_id": 3845074,
+      "cur": {
+        "spend": 0,
+        "reach": 0,
+        "impressions": 0,
+        "link_clicks": 0,
+        "conversations": 0,
+        "leads": 0
+      },
+      "prev": {
+        "spend": 0,
+        "reach": 0,
+        "impressions": 0,
+        "link_clicks": 0,
+        "conversations": 0,
+        "leads": 0
+      },
+      "daily": [],
+      "campaigns": []
+    }
+  ],
+  "google_ads": [
+    {
+      "account_name": "Dra. Ingrid Aquino",
+      "integration_id": 3672498,
+      "cur": {
+        "cost": 1754.54,
+        "clicks": 4775,
+        "impressions": 200415,
+        "conversions": 39.0
+      },
+      "prev": {
+        "cost": 1593.03,
+        "clicks": 4384,
+        "impressions": 174747,
+        "conversions": 29.0
+      },
+      "daily": [
+        [
+          "2026-12-06",
+          828,
+          6.0
+        ],
+        [
+          "2026-12-07",
+          675,
+          6.0
+        ],
+        [
+          "2026-12-08",
+          620,
+          2.0
+        ],
+        [
+          "2026-12-09",
+          544,
+          3.0
+        ],
+        [
+          "2026-12-10",
+          532,
+          7.0
+        ],
+        [
+          "2026-12-11",
+          594,
+          3.0
+        ],
+        [
+          "2026-12-12",
+          591,
+          2.0
+        ],
+        [
+          "2026-12-13",
+          609,
+          2.0
+        ],
+        [
+          "2026-12-14",
+          538,
+          2.0
+        ],
+        [
+          "2026-12-15",
+          712,
+          5.0
+        ],
+        [
+          "2026-12-16",
+          723,
+          10.0
+        ],
+        [
+          "2026-12-17",
+          726,
+          9.0
+        ],
+        [
+          "2026-12-18",
+          692,
+          3.0
+        ],
+        [
+          "2026-12-19",
+          775,
+          8.0
+        ]
+      ],
+      "daily_columns": [
+        "date",
+        "clicks",
+        "conversions"
+      ],
+      "extra": [
+        {
+          "label_pt": "Contatos pelo WhatsApp",
+          "cur": 9,
+          "prev": 8
+        },
+        {
+          "label_pt": "Visitas às páginas (conversão)",
+          "cur": 30,
+          "prev": 21
+        },
+        {
+          "label_pt": "Custo por contato",
+          "cur": 194.95,
+          "prev": 199.13,
+          "fmt": "brl",
+          "good": "down"
+        }
+      ]
+    }
+  ],
+  "google_detail": {
+    "campaigns_columns": [
+      "campanha",
+      "tipo",
+      "investimento",
+      "cliques",
+      "impressoes",
+      "conversoes"
+    ],
+    "campaigns_cur": [
+      [
+        "[GO] - [SEARCH] - IMPLANTE/ PRÓTESE - LP + LIGAÇÃO",
+        "Search",
+        754.18,
+        55,
+        1218,
+        5.0
+      ],
+      [
+        "[GO] - [PMAX] - INSTITUTO SANRIRE - LEADS",
+        "Performance_max",
+        349.71,
+        2406,
+        47143,
+        33.0
+      ],
+      [
+        "[GO] - [SEARCH] [TERMOS GERAIS] CLÍNICA ODONTO",
+        "Search",
+        207.9,
+        59,
+        834,
+        0.0
+      ],
+      [
+        "[GO] - [SEARCH] - ENDODONTIA - LP e LIGAÇÃO",
+        "Search",
+        196.24,
+        11,
+        150,
+        0.0
+      ],
+      [
+        "[GO] - [DEMAND GEN] - INSTITUTO SANRIRE - IMPLANTES",
+        "Demand_gen",
+        176.97,
+        2232,
+        150945,
+        1.0
+      ],
+      [
+        "[GO] - BM | Search | Instituto Sanrire",
+        "Search",
+        65.69,
+        11,
+        65,
+        0.0
+      ],
+      [
+        "[GO] - [SEARCH] - LENTE DE CONTATO - LP + LIGAÇÃO",
+        "Search",
+        3.85,
+        1,
+        60,
+        0.0
+      ]
+    ],
+    "campaigns_prev": [
+      [
+        "[GO] - [SEARCH] - IMPLANTE/ PRÓTESE - LP + LIGAÇÃO",
+        "Search",
+        408.1,
+        41,
+        1117,
+        4.0
+      ],
+      [
+        "[GO] - [PMAX] - INSTITUTO SANRIRE - LEADS",
+        "Performance_max",
+        348.38,
+        2123,
+        35224,
+        25.0
+      ],
+      [
+        "[GO] - [SEARCH] [TERMOS GERAIS] CLÍNICA ODONTO",
+        "Search",
+        220.64,
+        53,
+        871,
+        0.0
+      ],
+      [
+        "[GO] - [SEARCH] - ENDODONTIA - LP e LIGAÇÃO",
+        "Search",
+        197.97,
+        11,
+        143,
+        0.0
+      ],
+      [
+        "[GO] - [SEARCH] - LENTE DE CONTATO - LP + LIGAÇÃO",
+        "Search",
+        193.0,
+        11,
+        124,
+        0.0
+      ],
+      [
+        "[GO] - [DEMAND GEN] - INSTITUTO SANRIRE - IMPLANTES",
+        "Demand_gen",
+        180.32,
+        2140,
+        137205,
+        0.0
+      ],
+      [
+        "[GO] - BM | Search | Instituto Sanrire",
+        "Search",
+        44.62,
+        5,
+        63,
+        0.0
+      ]
+    ],
+    "actions_columns": [
+      "acao",
+      "todas_conversoes",
+      "conversoes"
+    ],
+    "actions_cur": [
+      [
+        "Vis. Pág. | Endodotia Microscópica",
+        17.0,
+        6.0
+      ],
+      [
+        "Vis. Pág. | Harmonização Facial",
+        5.0,
+        5.0
+      ],
+      [
+        "Vis. Pág. | Implante",
+        59.0,
+        8.0
+      ],
+      [
+        "Vis. Pág. | Lentes de Contato",
+        8.0,
+        7.0
+      ],
+      [
+        "Vis. Pág. | Sorriso Gengival",
+        4.0,
+        4.0
+      ],
+      [
+        "[Whats] Endodontia Microscópica",
+        1.0,
+        0.0
+      ],
+      [
+        "[Whats] Implante",
+        6.0,
+        6.0
+      ],
+      [
+        "[Whats] Lente de Contato",
+        2.0,
+        2.0
+      ],
+      [
+        "[Whats] Sorriso Gengival",
+        1.0,
+        1.0
+      ]
+    ],
+    "actions_prev": [
+      [
+        "Vis. Pág. | Endodotia Microscópica",
+        16.0,
+        6.0
+      ],
+      [
+        "Vis. Pág. | Harmonização Facial",
+        3.0,
+        3.0
+      ],
+      [
+        "Vis. Pág. | Implante",
+        41.0,
+        6.0
+      ],
+      [
+        "Vis. Pág. | Lentes de Contato",
+        17.0,
+        5.0
+      ],
+      [
+        "Vis. Pág. | Sorriso Gengival",
+        1.0,
+        1.0
+      ],
+      [
+        "[Whats] Endodontia Microscópica",
+        4.0,
+        2.0
+      ],
+      [
+        "[Whats] Harmonização Facial",
+        1.0,
+        1.0
+      ],
+      [
+        "[Whats] Implante",
+        6.0,
+        5.0
+      ]
+    ],
+    "actions_month": [
+      [
+        "Vis. Pág. | Endodotia Microscópica",
+        47.0,
+        14.0
+      ],
+      [
+        "Vis. Pág. | Harmonização Facial",
+        10.0,
+        10.0
+      ],
+      [
+        "Vis. Pág. | Implante",
+        128.0,
+        18.0
+      ],
+      [
+        "Vis. Pág. | Lentes de Contato",
+        42.0,
+        18.0
+      ],
+      [
+        "Vis. Pág. | Sorriso Gengival",
+        9.0,
+        9.0
+      ],
+      [
+        "[Whats] Endodontia Microscópica",
+        6.0,
+        3.0
+      ],
+      [
+        "[Whats] Harmonização Facial",
+        1.0,
+        1.0
+      ],
+      [
+        "[Whats] Implante",
+        17.0,
+        16.0
+      ],
+      [
+        "[Whats] Lente de Contato",
+        6.0,
+        6.0
+      ],
+      [
+        "[Whats] Sorriso Gengival",
+        2.0,
+        2.0
+      ]
+    ],
+    "actions_month_prev": [
+      [
+        "Calls from ads",
+        2.0,
+        0.0
+      ],
+      [
+        "Vis. Pág. | Endodotia Microscópica",
+        60.0,
+        15.0
+      ],
+      [
+        "Vis. Pág. | Harmonização Facial",
+        21.0,
+        20.0
+      ],
+      [
+        "Vis. Pág. | Implante",
+        130.0,
+        9.0
+      ],
+      [
+        "Vis. Pág. | Lentes de Contato",
+        60.0,
+        16.0
+      ],
+      [
+        "Vis. Pág. | Sorriso Gengival",
+        4.0,
+        4.0
+      ],
+      [
+        "[Whats] Endodontia Microscópica",
+        4.0,
+        0.0
+      ],
+      [
+        "[Whats] Harmonização Facial",
+        2.0,
+        2.0
+      ],
+      [
+        "[Whats] Implante",
+        9.0,
+        9.0
+      ],
+      [
+        "[Whats] Lente de Contato",
+        4.0,
+        4.0
+      ],
+      [
+        "[Whats] Sorriso Gengival",
+        1.0,
+        1.0
+      ]
+    ],
+    "keywords_columns": [
+      "palavra",
+      "cliques",
+      "investimento",
+      "impressoes",
+      "conversoes"
+    ],
+    "keywords_cur": [
+      [
+        "clinica de protese dentaria",
+        15,
+        198.7,
+        272,
+        1.0
+      ],
+      [
+        "protese dentaria de silicone",
+        12,
+        159.07,
+        361,
+        0.0
+      ],
+      [
+        "implantes dentários brasília",
+        8,
+        108.2,
+        158,
+        1.0
+      ],
+      [
+        "implante dental",
+        8,
+        107.69,
+        218,
+        1.0
+      ],
+      [
+        "implantes dentários",
+        6,
+        100.83,
+        119,
+        1.0
+      ],
+      [
+        "\"dentista especialista em canal\"",
+        3,
+        79.35,
+        40,
+        0.0
+      ],
+      [
+        "\"endodontista\"",
+        5,
+        79.33,
+        53,
+        0.0
+      ],
+      [
+        "\"odontologia brasília\"",
+        19,
+        78.98,
+        254,
+        0.0
+      ]
+    ],
+    "devices_columns": [
+      "dispositivo",
+      "investimento",
+      "cliques",
+      "conversoes"
+    ],
+    "devices_cur": [
+      [
+        "DESKTOP",
+        171.26,
+        41,
+        0.0
+      ],
+      [
+        "MOBILE",
+        1571.38,
+        4643,
+        39.0
+      ],
+      [
+        "TABLET",
+        10.68,
+        74,
+        0.0
+      ],
+      [
+        "CONNECTED_TV",
+        1.22,
+        17,
+        0.0
+      ]
+    ],
+    "month": {
+      "cur_period": [
+        "2026-12-01",
+        "2026-12-19"
+      ],
+      "prev_period": [
+        "2026-11-01",
+        "2026-11-19"
+      ],
+      "cur": {
+        "cost": 4503.39,
+        "clicks": 13087,
+        "impressions": 530863,
+        "conversions": 97.0
+      },
+      "prev": {
+        "cost": 4622.69,
+        "clicks": 13795,
+        "impressions": 541948,
+        "conversions": 80.0
+      }
+    }
+  },
+  "google_month": {
+    "cur_period": [
+      "2026-12-01",
+      "2026-12-19"
+    ],
+    "prev_period": [
+      "2026-11-01",
+      "2026-11-19"
+    ],
+    "cur": {
+      "cost": 4503.39,
+      "clicks": 13087,
+      "impressions": 530863,
+      "conversions": 97.0,
+      "whatsapp": 28,
+      "page_views": 69
+    },
+    "prev": {
+      "cost": 4622.69,
+      "clicks": 13795,
+      "impressions": 541948,
+      "conversions": 80.0,
+      "whatsapp": 16,
+      "page_views": 64
+    }
+  },
+  "instagram": [],
+  "facebook_page": [],
+  "other": [
+    {
+      "platform": "youtube",
+      "account_name": "Instituto Sanrire",
+      "metrics": [
+        {
+          "label_pt": "Visualizações",
+          "cur": 4463,
+          "prev": 5512
+        },
+        {
+          "label_pt": "Tempo assistido (min)",
+          "cur": 1077,
+          "prev": 1128
+        },
+        {
+          "label_pt": "Inscritos ganhos",
+          "cur": 0,
+          "prev": 1
+        },
+        {
+          "label_pt": "Inscritos perdidos",
+          "cur": 0,
+          "prev": 0
+        },
+        {
+          "label_pt": "Compartilhamentos",
+          "cur": 0,
+          "prev": 2
+        }
+      ]
+    }
+  ],
+  "errors": [
+    "Páginas do Facebook 'Sanrire' (3845078) e 'Instituto Sanrire' (3845077): o Reportei continua retornando \"integration_expired\" (\"This integration has expired. Please reintegrate this network\"); alcance, visualizações e posts da página indisponíveis nas duas semanas. É preciso reintegrar as páginas no Reportei.",
+    "Instagram instituto.sanrire desconectado no Reportei (integração inativa): alcance negado (\"Instagram denied access to this account's insights\"), tabela de posts/reels vazia e novos seguidores indisponíveis (\"Instagram does not return historical follower data\").",
+    "ChatGPT Ads (3844790): sem dados no Reportei nas duas semanas (no_data)."
+  ],
+  "notes": [
+    "Meta Ads 'CONTA DE ANÚNCIO 02 - SANRIRE - 20/10/23' sem veiculação nas duas semanas (Reportei: sem dados no período); daily e campanhas não consultados.",
+    "Meta Ads CA 03: soma do investimento diário confere com o total das duas semanas (R$ 2.073,50 e R$ 2.073,30); as mesmas 2 campanhas nas duas semanas. Maior investimento diário da semana em 15/12 (R$ 404,81, 5 conversas, 62 cliques); 14/12 teve R$ 292,54 e 0 conversas.",
+    "Google Ads: conversões arredondadas para 2 casas (38,9997 e 28,9985); todas as conversões (all_conversions) 103,0 vs 89,0; 7 campanhas nas duas semanas e 10 anúncios vs 12. Semana anterior atualizada pelo Google: custo R$ 1.593,03 (era R$ 1.593,06) e 174.747 impressões (eram 174.757).",
+    "Google Ads (conferência): soma das campanhas = totais da semana (R$ 1.754,54; 38,9997 conv. e R$ 1.593,03; 28,9985 conv.); soma das ações de conversão = conversões totais; soma por dispositivo = investimento e cliques da semana.",
+    "Google Ads, ações de conversão (coluna conversões): WhatsApp 8,9997 vs 7,9985; visitas às páginas 30 vs 21. Na semana atual '[Whats] Endodontia Microscópica' teve 1 em todas as conversões e 0 em conversões. Mês (01–19/12 × 01–19/11): WhatsApp 27,9981 vs 16,0002; visitas às páginas 69 vs 64.",
+    "Google Ads, mês anterior (01–19/11): inclui a ação 'Calls from ads' (2 em todas as conversões, 0 conversões), ausente em dezembro; soma das ações 80,0002 vs total 80,0005 (arredondamento).",
+    "Google Ads: campanha 'LENTE DE CONTATO - LP + LIGAÇÃO' quase sem investimento na semana (R$ 3,85, 1 clique, vs R$ 193,00 na anterior); 'IMPLANTE/ PRÓTESE - LP + LIGAÇÃO' subiu de R$ 408,10 para R$ 754,18 (5 conv. vs 4). Demand Gen teve 1 conversão (0 na anterior).",
+    "Google Ads: palavras-chave = top 8 por investimento de 654 linhas (tabela truncada); dispositivos: celular R$ 1.571,38 e todas as 38,9997 conversões; computador R$ 171,26 e 0 conversões.",
+    "YouTube: na semana atual o Reportei só tem dados de 13/12 a 18/12 (6 de 7 dias; 19/12 ainda sem dados, defasagem do YouTube Analytics). A semana anterior agora está completa (12/12 preenchido: 903 visualizações e 226 min) e o YouTube revisou 10/12 e 11/12 (1.598 e 1.063 visualizações, eram 1.649 e 1.095). Média diária de visualizações: 744 (atual, 6 dias) vs 787 (anterior, 7 dias). Visualizações diárias da semana atual: 732, 651, 960, 1.087, 685 e 348.",
+    "Instagram instituto.sanrire (integração inativa): o Reportei ainda retornou seguidores atuais 7.437 (7.405 no report passado). Plataforma deixada vazia por falta de alcance/visualizações.",
+    "Google Ads: detalhamento por campanha, ação de conversão, palavra-chave e dispositivo, e resumo do mês (01–19/12 × 01–19/11), coletados em 21/12."
+  ]
+}

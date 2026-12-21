@@ -1,0 +1,73 @@
+{
+  "client_short": "Trait Odontologia",
+  "headline_1": "*63 conversas*, 58% a mais.",
+  "headline_2": "A ação de 15 e 16/12 puxou a semana.",
+  "intro": "Resumo da semana de **13 a 19/12** da Trait Odontologia nos **anúncios Meta, Instagram e perfil da empresa no Google**, comparando com a semana anterior (06 a 12/12).",
+  "highlight": {
+    "number": "19",
+    "label": "CONVERSAS",
+    "title": "*19 conversas* na quarta (16/12), o melhor dia da semana.",
+    "text": "A semana da ação de 15 e 16/12 teve 63 conversas (40 na anterior), com custo por conversa 23% menor (R$ 27,46)."
+  },
+  "strip": [
+    {
+      "key": "meta.conversations",
+      "desc": "conversas iniciadas pelos anúncios (semana anterior: 40)"
+    },
+    {
+      "key": "meta.cpconv",
+      "desc": "custo médio por conversa, 23% menor"
+    },
+    {
+      "value": "22,3 mil",
+      "desc": "contas alcançadas no Instagram, 27% a mais"
+    },
+    {
+      "value": "+56%",
+      "desc": "visualizações do perfil no Google via pesquisa"
+    }
+  ],
+  "s1_intro": "Com investimento **22% maior** (R$ 1.730), as conversas subiram de 40 para **63** e o custo por conversa caiu para **R$ 27,46**. O orgânico acompanhou: Instagram com alcance **27% maior** e 71% mais visitas ao perfil, e o perfil no Google com mais buscas e pedidos de rota.",
+  "kpis": [
+    {
+      "key": "meta.conversations",
+      "suffix": "/40",
+      "label": "Conversas iniciadas: esta semana / anterior"
+    },
+    {
+      "key": "meta.cpconv",
+      "label": "Custo por conversa na semana"
+    },
+    {
+      "key": "ig.reach",
+      "label": "Alcance do Instagram na semana"
+    },
+    {
+      "key": "ig.x0",
+      "label": "Visitas ao perfil no Instagram"
+    }
+  ],
+  "key_rows": [
+    "meta.conversations",
+    "meta.cpconv",
+    "ig.reach"
+  ],
+  "footnote1": "Fonte: Reportei (Meta Ads, Instagram Business e Perfil da Empresa no Google). Custos = investimento ÷ resultado. Os dados do Google de 19/12 ainda podem ser atualizados. O Google Ads não teve veiculação e a página do Facebook segue desconectada.",
+  "s2_intro": "Sete campanhas no ar, com a nova **Promocional**. **Protocolo** concentrou 37% da verba e trouxe 24 conversas; **Institucional** e **Genérica** tiveram o menor custo.",
+  "leitura": "A semana da ação de **15 e 16/12** foi a melhor das últimas semanas, com pico de 19 conversas na quarta. **Institucional** (R$ 20,97) e **Genérica** (R$ 21,54) foram as mais eficientes; os dois anúncios de **Lentes e Facetas** ficaram caros (R$ 47 a R$ 58 por conversa). No Google, 2 avaliações novas aguardam resposta.",
+  "proximos": [
+    {
+      "title": "Repetir a ação",
+      "text": "A ação com data marcada puxou as conversas. Planejar a próxima para janeiro."
+    },
+    {
+      "title": "Rever Lentes e Facetas",
+      "text": "Unificar os dois anúncios de Lentes e Facetas e testar novo criativo; os dois passaram de R$ 47 por conversa."
+    },
+    {
+      "title": "Responder avaliações",
+      "text": "Responder as 2 avaliações novas no Google, que ainda aguardam resposta."
+    }
+  ],
+  "content_max": 1
+}

@@ -498,6 +498,122 @@ def build_campaigns(data, n=8):
     }
 
 
+# --------------------------------------------------------------------------- Google detalhado
+
+GTYPE = {"Search": "Pesquisa", "Performance_max": "PMax", "Demand_gen": "Demand Gen", "Display": "Display", "Video": "Vídeo"}
+
+
+def _proc_name(action):
+    """'[Whats] Implante' / 'Vis. Pág. | Implante' -> ('whats'|'visit', 'Implante')."""
+    a = action.strip()
+    if a.lower().startswith("[whats]"):
+        return "whats", a[7:].strip()
+    if a.lower().startswith("vis. pág."):
+        return "visit", a.split("|", 1)[-1].strip()
+    return None, a
+
+
+def _norm(n):
+    n = n.replace("Endodotia", "Endodontia").replace("Lentes de Contato", "Lente de Contato")
+    return n[:1].upper() + n[1:].lower() if n.isupper() else n
+
+
+def split_actions(rows):
+    """Soma a coluna de conversões por tipo (WhatsApp x visita) e procedimento."""
+    out = {}
+    tot = {"whats": 0.0, "visit": 0.0}
+    for r in rows or []:
+        kind, proc = _proc_name(r[0])
+        if kind is None:
+            continue
+        v = float(r[2] or 0)
+        out.setdefault(_norm(proc), {"whats": 0.0, "visit": 0.0})[kind] += v
+        tot[kind] += v
+    return out, {k: round(v) for k, v in tot.items()}
+
+
+def build_google_detail(data):
+    """Gera as tabelas e as métricas extras do Google a partir de data['google_detail']."""
+    gd = data.get("google_detail")
+    if not gd or data.get("tables"):
+        return
+    g = data["google_ads"][0]
+    cur_cost, prev_cost = g["cur"]["cost"], g["prev"]["cost"]
+    pc, pp = data["period"]["cur"], data["period"]["prev"]
+
+    # campanhas
+    prev_conv = {r[0]: r[5] for r in gd.get("campaigns_prev", [])}
+    clean = lambda n: re.sub(r"^\[GO\]\s*-\s*", "", n).replace("[SEARCH] - ", "").replace("[SEARCH] ", "") \
+        .replace("[PMAX] - ", "").replace("[DEMAND GEN] - ", "").strip()
+    rows, zero = [], 0.0
+    for name, tp, cost, clk, imp, conv in sorted(gd["campaigns_cur"], key=lambda r: -r[2]):
+        cv, pv = round(conv or 0), round(prev_conv.get(name, 0) or 0)
+        if not cv:
+            zero += cost
+        rows.append({"cells": [clean(name), GTYPE.get(tp, tp), fmt_brl(cost), fmt_num(clk),
+                               {"v": fmt_num(cv), "cls": "o" if cv else "m"},
+                               {"v": fmt_brl(cost / conv) if conv else "—", "cls": "" if conv else "m"},
+                               {"v": fmt_num(pv), "cls": "m"}]})
+    tc = round(sum(r[5] or 0 for r in gd["campaigns_cur"]))
+    tp_ = round(sum(r[5] or 0 for r in gd.get("campaigns_prev", [])))
+    rows.append({"cls": "tot", "cells": ["Total", "", fmt_brl(cur_cost), fmt_num(sum(int(r[3]) for r in gd["campaigns_cur"])),
+                                         {"v": fmt_num(tc), "cls": "o"}, fmt_brl(cur_cost / tc) if tc else "—", fmt_num(tp_)]})
+    tables = {"campaigns": {
+        "title": "Campanhas do Google Ads na semana", "subtitle": "Ordenadas por investimento · conversões da semana anterior na última coluna",
+        "columns": ["Campanha", "Tipo", "Investimento", "Cliques", "Conversões", "Custo/conv.", "Sem. ant."],
+        "col_widths": ["30%", "12%", "13%", "9%", "11%", "13%", "12%"], "rows": rows,
+        "note": f"Campanhas sem conversão na semana somaram {fmt_brl(zero)} ({fmt_num(zero / cur_cost * 100, 0)}% do investimento)."}}
+
+    # conversões por procedimento
+    pcur, tcur = split_actions(gd.get("actions_cur"))
+    pprev, tprev = split_actions(gd.get("actions_prev"))
+    procs = sorted(set(pcur) | set(pprev), key=lambda k: -(pcur.get(k, {}).get("whats", 0) + pcur.get(k, {}).get("visit", 0)))
+    prow = []
+    for k in procs:
+        wc, vc = round(pcur.get(k, {}).get("whats", 0)), round(pcur.get(k, {}).get("visit", 0))
+        wp, vp = round(pprev.get(k, {}).get("whats", 0)), round(pprev.get(k, {}).get("visit", 0))
+        prow.append({"cells": [k, {"v": str(wc), "cls": "o" if wc else "m"}, {"v": str(wp), "cls": "m"}, str(vc), {"v": str(vp), "cls": "m"}]})
+    prow.append({"cls": "tot", "cells": ["Total", {"v": str(tcur["whats"]), "cls": "o"}, str(tprev["whats"]), str(tcur["visit"]), str(tprev["visit"])]})
+    tables["procedures"] = {
+        "title": "Conversões por procedimento", "subtitle": "Contatos pelo WhatsApp e visitas às páginas · semana e semana anterior",
+        "columns": ["Procedimento", "WhatsApp", "Sem. ant.", "Visitas à página", "Sem. ant."], "first_col_width": "36%", "rows": prow,
+        "note": f"Das {tcur['whats'] + tcur['visit']} conversões da semana, {tcur['whats']} são contatos pelo WhatsApp e {tcur['visit']} são visitas às páginas de procedimento."}
+
+    # palavras-chave
+    krow = []
+    for kw, clk, cost, imp, conv in (gd.get("keywords_cur") or [])[:6]:
+        krow.append({"cells": [kw.replace('"', ""), fmt_num(int(clk)), fmt_brl(cost), fmt_brl(cost / int(clk)) if int(clk) else "—",
+                               {"v": fmt_num(round(conv or 0)), "cls": "o" if conv else "m"}]})
+    dev = {r[0]: r for r in gd.get("devices_cur") or []}
+    note = ""
+    if "MOBILE" in dev:
+        mob = dev["MOBILE"]
+        note = f"Por dispositivo: celular ficou com {fmt_num(mob[1] / cur_cost * 100, 0)}% da verba e {fmt_num(round(mob[3]))} das {tc} conversões"
+        if "DESKTOP" in dev:
+            dk = dev["DESKTOP"]
+            n = round(dk[3])
+            note += f"; computador gastou {fmt_brl(dk[1])} para {fmt_num(n)} {'conversão' if n == 1 else 'conversões'}"
+        note += "."
+    tables["keywords"] = {
+        "title": "Palavras-chave com mais investimento", "subtitle": "Top 6 da semana nas campanhas de pesquisa",
+        "columns": ["Palavra-chave", "Cliques", "Investimento", "Custo/clique", "Conversões"], "first_col_width": "38%", "rows": krow, "note": note}
+    data["tables"] = tables
+
+    # métricas extras na tabela comparativa
+    g["extra"] = [{"label_pt": "Contatos pelo WhatsApp", "cur": tcur["whats"], "prev": tprev["whats"]},
+                  {"label_pt": "Visitas às páginas (conversão)", "cur": tcur["visit"], "prev": tprev["visit"]},
+                  {"label_pt": "Custo por contato", "cur": round(cur_cost / tcur["whats"], 2) if tcur["whats"] else None,
+                   "prev": round(prev_cost / tprev["whats"], 2) if tprev["whats"] else None, "fmt": "brl", "good": "down"}]
+    # mês
+    mo = gd.get("month") or data.get("google_month")
+    if mo:
+        _, mw = split_actions(gd.get("actions_month"))
+        _, mpw = split_actions(gd.get("actions_month_prev"))
+        mo["cur"]["whatsapp"], mo["prev"]["whatsapp"] = mw["whats"], mpw["whats"]
+        mo["cur"]["page_views"], mo["prev"]["page_views"] = mw["visit"], mpw["visit"]
+        data["google_month"] = mo
+
+
 # --------------------------------------------------------------------------- KPIs
 
 
@@ -579,9 +695,10 @@ def build_client(week_dir: Path, slug: str, env):
         data[key] = []
     if nar.get("hide_other"):  # plataformas com dados incompletos na semana
         data["other"] = [o for o in data.get("other", []) if o.get("platform") not in nar["hide_other"]]
+    build_google_detail(data)
     M, groups = build_metrics(data)
     chart = build_chart(data, nar.get("chart"))
-    content = build_content(data, nar.get("content_max", 8))
+    content = None if nar.get("hide_content") else build_content(data, nar.get("content_max", 8))
     campaigns = None if nar.get("hide_campaigns") else build_campaigns(data)  # só números macro
 
     pc, pp = data["period"]["cur"], data["period"]["prev"]

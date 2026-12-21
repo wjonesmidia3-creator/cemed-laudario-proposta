@@ -1,0 +1,37 @@
+{
+  "client_short": "Fiorini Odontologia",
+  "hide_campaigns": true,
+  "headline_1": "Semana de *menos conversas*.",
+  "headline_2": "Hora de renovar as peças.",
+  "intro": "Resumo da semana de **13 a 19/12** da Fiorini Odontologia nos **anúncios Meta**, comparando com a semana anterior (06 a 12/12).",
+  "highlight": {
+    "number": "25",
+    "label": "CONVERSAS",
+    "title": "*25 conversas* na semana, contra 38, a *R$ 46,00* cada.",
+    "text": "Com investimento parecido (R$ 1.150), o custo por conversa subiu 47%. Quarta-feira (16/12) foi o melhor dia, com 7 conversas; a sexta (18/12) não teve nenhuma."
+  },
+  "strip": [
+    {"key": "meta.conversations", "desc": "conversas iniciadas pelos anúncios (semana anterior: 38)"},
+    {"key": "meta.cpconv", "desc": "custo médio por conversa (antes: R$ 31,24)"},
+    {"key": "meta.spend", "desc": "investidos na Meta Ads na semana"},
+    {"value": "21,1 mil", "desc": "pessoas alcançadas pelos anúncios"}
+  ],
+  "s1_intro": "Com investimento parecido (R$ 1.150), as conversas caíram de 38 para **25** e o custo por conversa subiu para **R$ 46,00**. Alcance e cliques também recuaram, o que pode indicar desgaste dos anúncios atuais.",
+  "kpis": [
+    {"key": "meta.conversations", "suffix": "/38", "label": "Conversas iniciadas: esta semana / anterior"},
+    {"key": "meta.cpconv", "label": "Custo por conversa na semana"},
+    {"key": "meta.spend", "label": "Investimento em anúncios Meta"},
+    {"key": "meta.link_clicks", "label": "Cliques no link dos anúncios"}
+  ],
+  "key_rows": ["meta.conversations", "meta.cpconv"],
+  "footnote1": "Fonte: Reportei (Meta Ads). Custos = investimento ÷ resultado. O Google Ads não teve veiculação nas duas semanas e a página do Facebook segue desconectada do Reportei.",
+  "s2_eyebrow": "LEITURA E PRÓXIMOS PASSOS",
+  "s2_title": "O que *fazer* agora",
+  "s2_intro": "",
+  "leitura": "Pela segunda semana, o volume de conversas caiu. Com a verba estável, a queda vem da resposta aos anúncios: menos cliques (174, contra 197) e mais caros. As conversas se concentraram de segunda a quinta (21 das 25), e a sexta (18/12) teve R$ 147 investidos sem nenhuma conversa.",
+  "proximos": [
+    {"title": "Criativos novos", "text": "Renovar as peças dos anúncios, que estão no ar há meses, com o tema de fim de ano."},
+    {"title": "Dias fortes", "text": "Reduzir o orçamento de sexta a domingo e concentrar de segunda a quinta, quando saem as conversas."},
+    {"title": "Reconectar canais", "text": "Reconectar a página do Facebook no Reportei e decidir se o Google Ads volta a rodar."}
+  ]
+}

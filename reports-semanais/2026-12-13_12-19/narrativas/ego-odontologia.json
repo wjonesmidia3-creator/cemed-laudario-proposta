@@ -1,0 +1,72 @@
+{
+  "client_short": "EGO Odontologia",
+  "headline_1": "Conversas *voltaram a subir*.",
+  "headline_2": "38 conversas, custo 32% menor.",
+  "intro": "Resumo da semana de **13 a 19/12** da EGO Odontologia nos **anúncios Meta, Instagram e Facebook**, comparando com a semana anterior (06 a 12/12).",
+  "highlight": {
+    "number": "38",
+    "label": "CONVERSAS",
+    "title": "*38 conversas*, contra 24, a *R$ 23,90* cada.",
+    "text": "Com investimento 8% maior (R$ 908), as conversas subiram 58%. Sexta-feira (18/12) foi o melhor dia, com 11 conversas."
+  },
+  "strip": [
+    {
+      "key": "meta.conversations",
+      "desc": "conversas iniciadas pelos anúncios (semana anterior: 24)"
+    },
+    {
+      "key": "meta.cpconv",
+      "desc": "custo médio por conversa, 32% menor"
+    },
+    {
+      "value": "R$ 13,45",
+      "desc": "custo por conversa em Oldads TesteA, a melhor campanha"
+    },
+    {
+      "value": "+13",
+      "desc": "novos seguidores no Instagram"
+    }
+  ],
+  "s1_intro": "Com investimento **8% maior** (R$ 908), as conversas subiram de 24 para **38** e o custo por conversa caiu para **R$ 23,90**. Domingo e segunda (13 e 14/12) tiveram pouca verba (cerca de R$ 36 por dia) e só 5 conversas; de terça a sexta, foram 31.",
+  "kpis": [
+    {
+      "key": "meta.conversations",
+      "suffix": "/24",
+      "label": "Conversas iniciadas: esta semana / anterior"
+    },
+    {
+      "key": "meta.cpconv",
+      "label": "Custo por conversa na semana"
+    },
+    {
+      "key": "meta.reach",
+      "label": "Pessoas alcançadas pelos anúncios"
+    },
+    {
+      "key": "ig.x1",
+      "label": "Novos seguidores no Instagram"
+    }
+  ],
+  "key_rows": [
+    "meta.conversations",
+    "meta.cpconv"
+  ],
+  "footnote1": "Fonte: Reportei (Meta Ads, Instagram Business e Página do Facebook). Custos = investimento ÷ resultado. O Google Ads não teve veiculação nas duas semanas.",
+  "s2_intro": "**Dark Promo** levou 46% da verba e trouxe 15 conversas; **Oldads TesteA** e **Implantes** foram as mais eficientes.",
+  "leitura": "A recuperação veio de **Dark Promo** e **Oldads TesteA** (28 das 38 conversas). **Implantes** segue convertendo bem (R$ 14,89), enquanto **Depoimento** gastou R$ 104,79 sem conversa e **Protocolo** ficou em R$ 34,91. No orgânico, o Reels da confraternização foi o destaque do Instagram.",
+  "proximos": [
+    {
+      "title": "Verba todos os dias",
+      "text": "Evitar a queda de verba de domingo e segunda (cerca de R$ 36 por dia)."
+    },
+    {
+      "title": "Pausar Depoimento",
+      "text": "Pausar ou trocar o criativo de Depoimento e reforçar Implantes."
+    },
+    {
+      "title": "Fim de ano no feed",
+      "text": "Retomar posts no feed e no Facebook com o tema de fim de ano."
+    }
+  ],
+  "hide_content": true
+}

@@ -102,6 +102,25 @@ dimensions=["date_start"], limit=20)` → no JSON do cliente:
 (somas por semana a partir do diário; conferir com `fb_ads:actions_by_type` → "schedule website").
 Na narrativa: `"hide_data": ["meta_ads","google_ads","other","facebook_page"]` e `"chart": {"source": "pixel", "metric": "bookings"}`.
 
+## 6. Google Ads completo (Instituto Sanrire)
+O report do Sanrire é focado em Google (análise completa da semana + resumo do mês) e traz a Meta só como visão geral.
+Conta Google Ads "Dra. Ingrid Aquino" (3672498). Além dos itens 1 a 3, coletar e gravar em `"google_detail"` no JSON:
+- `campaigns_cur` e `campaigns_prev`: `get_custom_table_data(3672498, start, end, referenceKey="gads:top_campaigns",
+  metrics=["campaign.advertising_channel_type","metrics.cost_micros","metrics.clicks","metrics.impressions","metrics.conversions"],
+  dimensions=["campaign"], sort=["-metrics.cost_micros"], limit=12)` para CUR e para PREV →
+  `[nome, tipo, investimento, cliques, impressões, conversões]`.
+- `actions_cur`, `actions_prev`, `actions_month`, `actions_month_prev`: `referenceKey="gads:custom_conversion_actions"`,
+  metrics=["metrics.all_conversions","metrics.conversions"], dimensions=["conversion_action_name"]` para CUR, PREV,
+  mês até o fim de CUR (dia 1 a CUR1) e mesmos dias do mês anterior → `[ação, todas, conversões]`
+  (ações "[Whats] …" = contato pelo WhatsApp; "Vis. Pág. …" = visita à página).
+- `keywords_cur`: `referenceKey="gads:summary_per_keywords"`, metrics clicks, cost_micros, impressions, conversions,
+  dimensions ["keyword_view"], sort ["-metrics.cost_micros"], limit 8 → `[palavra, cliques, investimento, impressões, conversões]`.
+- `devices_cur`: `referenceKey="gads:top_campaigns"`, metrics cost_micros, clicks, conversions, dimensions ["device"]
+  → `[dispositivo, investimento, cliques, conversões]`.
+- `month`: get_metrics_data (cost, clicks, impressions, conversions) do dia 1 do mês a CUR1, com comparação nos mesmos
+  dias do mês anterior → `{"cur_period", "prev_period", "cur": {...}, "prev": {...}}`.
+Conferir: soma das campanhas = totais da semana; soma das ações (coluna conversões) = conversões totais.
+
 ## Integrações inativas
 Tentar buscar mesmo assim (somente leitura). Se não vier dado, registrar em `errors`, p. ex.
 "Instagram <nome> desconectado no Reportei (integração inativa)", e deixar a plataforma vazia.

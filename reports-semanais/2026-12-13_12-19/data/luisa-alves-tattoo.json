@@ -1,0 +1,288 @@
+{
+  "client": "Luisa Alves Tattoo",
+  "slug": "luisa-alves-tattoo",
+  "project_id": 1350513,
+  "period": {
+    "cur": [
+      "2026-12-13",
+      "2026-12-19"
+    ],
+    "prev": [
+      "2026-12-06",
+      "2026-12-12"
+    ]
+  },
+  "meta_ads": [
+    {
+      "account_name": "LA Tattoo",
+      "integration_id": 3884284,
+      "cur": {
+        "spend": 349.84,
+        "reach": 14335,
+        "impressions": 22281,
+        "link_clicks": 213,
+        "conversations": 111,
+        "leads": 1
+      },
+      "prev": {
+        "spend": 349.72,
+        "reach": 13283,
+        "impressions": 20128,
+        "link_clicks": 256,
+        "conversations": 126,
+        "leads": 4
+      },
+      "daily": [
+        [
+          "2026-12-06",
+          59.33,
+          20,
+          0,
+          49
+        ],
+        [
+          "2026-12-07",
+          52.75,
+          21,
+          2,
+          55
+        ],
+        [
+          "2026-12-08",
+          59.57,
+          20,
+          1,
+          40
+        ],
+        [
+          "2026-12-09",
+          55.62,
+          18,
+          0,
+          33
+        ],
+        [
+          "2026-12-10",
+          42.92,
+          12,
+          1,
+          23
+        ],
+        [
+          "2026-12-11",
+          45.0,
+          20,
+          0,
+          31
+        ],
+        [
+          "2026-12-12",
+          34.53,
+          15,
+          0,
+          25
+        ],
+        [
+          "2026-12-13",
+          59.61,
+          19,
+          0,
+          35
+        ],
+        [
+          "2026-12-14",
+          52.15,
+          21,
+          0,
+          35
+        ],
+        [
+          "2026-12-15",
+          60.81,
+          18,
+          0,
+          35
+        ],
+        [
+          "2026-12-16",
+          50.66,
+          16,
+          0,
+          34
+        ],
+        [
+          "2026-12-17",
+          42.62,
+          16,
+          0,
+          28
+        ],
+        [
+          "2026-12-18",
+          44.73,
+          9,
+          1,
+          19
+        ],
+        [
+          "2026-12-19",
+          39.26,
+          12,
+          0,
+          27
+        ]
+      ],
+      "campaigns": [
+        [
+          "GO_BLACK_NOVEMBRO",
+          349.84,
+          111,
+          1,
+          213,
+          22281
+        ]
+      ]
+    }
+  ],
+  "google_ads": [],
+  "instagram": [
+    {
+      "account_name": "luisaalvestattoo",
+      "integration_id": 3884277,
+      "cur": {
+        "reach": 13174,
+        "views": 19159
+      },
+      "prev": {
+        "reach": 11327,
+        "views": 16624
+      },
+      "followers_current": 623,
+      "followers_delta": 40,
+      "extra": [
+        {
+          "label_pt": "Visitas ao perfil",
+          "cur": 314,
+          "prev": 314
+        },
+        {
+          "label_pt": "Novos seguidores",
+          "cur": 40,
+          "prev": 28
+        },
+        {
+          "label_pt": "Reels publicados",
+          "cur": 1,
+          "prev": 0
+        }
+      ],
+      "reels": [
+        {
+          "title": "Agenda aberta",
+          "date": "2026-12-18",
+          "reach": 372,
+          "views": 515,
+          "interactions": 17,
+          "eng_rate": 0.0457,
+          "likes": 16,
+          "comments": 0,
+          "shares": 1,
+          "saved": 0,
+          "url": "https://www.instagram.com/reel/DhG1x6oNAo2/"
+        }
+      ],
+      "posts": [
+        {
+          "title": "Jesus Vive: lettering gótico em blackwork",
+          "date": "2026-12-13",
+          "reach": 251,
+          "views": 531,
+          "interactions": 26,
+          "eng_rate": 0.1036,
+          "likes": 25,
+          "comments": 1,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/Dg6Um8sxG96/"
+        },
+        {
+          "title": "Projeto floral com borboleta no antebraço",
+          "date": "2026-12-13",
+          "reach": 172,
+          "views": 368,
+          "interactions": 20,
+          "eng_rate": 0.1163,
+          "likes": 18,
+          "comments": 2,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/Dg6VAo-R0YN/"
+        },
+        {
+          "title": "Dois trabalhos: borboleta ornamental e fine line com cor",
+          "date": "2026-12-13",
+          "reach": 169,
+          "views": 477,
+          "interactions": 20,
+          "eng_rate": 0.1183,
+          "likes": 20,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/Dg6VeNEEfst/"
+        },
+        {
+          "title": "Balança da justiça em traços finos e sombreado delicado",
+          "date": "2026-12-13",
+          "reach": 160,
+          "views": 450,
+          "interactions": 20,
+          "eng_rate": 0.125,
+          "likes": 20,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/Dg6WJpkkWza/"
+        },
+        {
+          "title": "Alguns trabalhos recentes",
+          "date": "2026-12-18",
+          "reach": 112,
+          "views": 312,
+          "interactions": 17,
+          "eng_rate": 0.1518,
+          "likes": 17,
+          "comments": 0,
+          "shares": 0,
+          "saved": 0,
+          "url": "https://www.instagram.com/p/DhG1WaPH7Ku/"
+        }
+      ]
+    }
+  ],
+  "facebook_page": [
+    {
+      "account_name": "_luisaaalves",
+      "integration_id": 3884283,
+      "cur": {
+        "page_reach": 14655,
+        "media_views": 17632,
+        "posts": 0
+      },
+      "prev": {
+        "page_reach": 10037,
+        "media_views": 11902,
+        "posts": 0
+      }
+    }
+  ],
+  "other": [],
+  "errors": [],
+  "notes": [
+    "Meta Ads: soma do investimento diário confere com o total das duas semanas (R$ 349,84 e R$ 349,72); campanha única GO_BLACK_NOVEMBRO nas duas semanas. Conversas caíram em 18/12 (9) e 19/12 (12).",
+    "Instagram: 6 publicações entre 13 e 19/12 (1 reel e 3 carrosséis + 2 imagens no feed): 4 posts em 13/12 e 1 reel + 1 carrossel em 18/12. O reel 'Agenda aberta' teve o maior alcance (372). Visitas ao perfil (por publicação): 6, 4, 3, 2 e 2 nos posts do feed.",
+    "Instagram: 'Visitas ao perfil' = 314 nas duas semanas (conferido com chamada separada para 13–19/12; o report passado também tinha 314 para 06–12/12).",
+    "Instagram: novos seguidores agora disponíveis também para a semana anterior (28; no report passado vieram nulos). Seguidores atuais: 623 (587 no report passado).",
+    "Página do Facebook sem posts nas duas semanas (page_posts_count = 0); alcance e visualizações da página sobem com os anúncios."
+  ]
+}
